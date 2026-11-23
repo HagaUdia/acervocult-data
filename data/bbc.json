@@ -63,7 +63,9 @@
     "source_url": "https://www.justwatch.com/uk/tv-series/the-hunt-for-peter-tobin",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:46:21.366Z",
-    "last_seen": "2026-11-16T06:46:21.366Z"
+    "last_seen": "2026-11-16T06:46:21.366Z",
+    "poster_metahub": false,
+    "poster_checked_at": "2026-11-23T06:46:19.343Z"
   },
   {
     "id": "acervocult:bbc:serie-glan-fhein",
@@ -78,7 +80,9 @@
     "source_url": "https://www.justwatch.com/uk/tv-series/glan-fhein",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:46:21.366Z",
-    "last_seen": "2026-11-16T06:46:21.366Z"
+    "last_seen": "2026-11-16T06:46:21.366Z",
+    "poster_metahub": false,
+    "poster_checked_at": "2026-11-23T06:46:19.343Z"
   },
   {
     "id": "acervocult:bbc:serie-street-gangs",
@@ -4727,7 +4731,7 @@
     "source_url": "https://www.imdb.com/title/tt38661252/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -17701,7 +17705,7 @@
     "source_url": "https://www.imdb.com/title/tt6083778/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -19276,7 +19280,7 @@
     "source_url": "https://www.imdb.com/title/tt4636870/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -19631,7 +19635,7 @@
     "source_url": "https://www.imdb.com/title/tt3440718/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -20717,7 +20721,7 @@
     "source_url": "https://www.imdb.com/title/tt2071460/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -20938,7 +20942,7 @@
     "source_url": "https://www.imdb.com/title/tt2083695/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -21157,7 +21161,7 @@
     "source_url": "https://www.imdb.com/title/tt1588194/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -21514,7 +21518,7 @@
     "source_url": "https://www.imdb.com/title/tt1674741/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -21869,7 +21873,7 @@
     "source_url": "https://www.imdb.com/title/tt1675198/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -22222,7 +22226,7 @@
     "source_url": "https://www.imdb.com/title/tt1173021/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },
@@ -26807,7 +26811,7 @@
     "source_url": "https://www.imdb.com/title/tt0318224/",
     "enrich_status": "matched",
     "first_seen": "2026-10-25T15:36:12.842Z",
-    "last_seen": "2026-11-16T06:46:21.366Z",
+    "last_seen": "2026-11-23T06:46:19.331Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-25T15:36:12.917Z"
   },

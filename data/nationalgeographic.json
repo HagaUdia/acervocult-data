@@ -1,5 +1,178 @@
 [
   {
+    "id": "acervocult:nationalgeographic:1636147",
+    "source": "nationalgeographic",
+    "name": "Rome Underground",
+    "year": 2025,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1636147,
+    "poster": "https://image.tmdb.org/t/p/w500/6sf91UkRqE1kT0ENtu6V1yXnBKO.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1636147",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:1077000",
+    "source": "nationalgeographic",
+    "name": "Pablo Escobar: Homem vs. Mito",
+    "year": 2022,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1077000,
+    "poster": "https://image.tmdb.org/t/p/w500/tOA5kPmVTfX1QPpktpqP6ucMRlQ.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1077000",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:988342",
+    "source": "nationalgeographic",
+    "name": "Rainha Tubarão",
+    "year": 2022,
+    "director": "Tamira Connolly",
+    "type": "movie",
+    "imdb_id": "tt21428462",
+    "tmdb_id": 988342,
+    "poster": "https://image.tmdb.org/t/p/w500/e2al5VmGMpqJaxCnXOw3KnriToH.jpg",
+    "source_url": "https://www.themoviedb.org/movie/988342",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:841680",
+    "source": "nationalgeographic",
+    "name": "Crocodilo vs. Tubarão: O Confronto",
+    "year": 2021,
+    "director": "Mark Woodward",
+    "type": "movie",
+    "imdb_id": "tt14811602",
+    "tmdb_id": 841680,
+    "poster": "https://image.tmdb.org/t/p/w500/gdI3uW5ZrAgYIHc32Fz66zjo37S.jpg",
+    "source_url": "https://www.themoviedb.org/movie/841680",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:849709",
+    "source": "nationalgeographic",
+    "name": "Pristine Seas: O Poder da Proteção",
+    "year": 2021,
+    "director": "Alexandra Verville, Scott Ressler",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 849709,
+    "poster": "https://image.tmdb.org/t/p/w500/pHIaDZPhMyoJkgUXtui0c6BaEFy.jpg",
+    "source_url": "https://www.themoviedb.org/movie/849709",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:1030174",
+    "source": "nationalgeographic",
+    "name": "The March on Washington - Keepers of the Dream",
+    "year": 2021,
+    "director": "Marquis Daisy",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1030174,
+    "poster": "https://image.tmdb.org/t/p/w500/uDH6KlBGlD5pYvr2E2F7uOvkrz4.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1030174",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:1209886",
+    "source": "nationalgeographic",
+    "name": "Breakthrough: Virus Fighters Update",
+    "year": 2020,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1209886,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/1209886",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:789215",
+    "source": "nationalgeographic",
+    "name": "Corrida Contra o Vírus",
+    "year": 2020,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 789215,
+    "poster": "https://image.tmdb.org/t/p/w500/lkUOSSQqv63splhpxNg6vI1QqcL.jpg",
+    "source_url": "https://www.themoviedb.org/movie/789215",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:851012",
+    "source": "nationalgeographic",
+    "name": "Tubarão-Touro: A Caçada",
+    "year": 2020,
+    "director": null,
+    "type": "movie",
+    "imdb_id": "tt13130602",
+    "tmdb_id": 851012,
+    "poster": "https://image.tmdb.org/t/p/w500/kJGzbJ5ywPqcuXYyvF1GMTCwyT7.jpg",
+    "source_url": "https://www.themoviedb.org/movie/851012",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:863798",
+    "source": "nationalgeographic",
+    "name": "Tubarões: Disputa de Forças",
+    "year": 2020,
+    "director": null,
+    "type": "movie",
+    "imdb_id": "tt12857012",
+    "tmdb_id": 863798,
+    "poster": "https://image.tmdb.org/t/p/w500/dTMzwjaUbMUlOmJV45ZUDCohiTL.jpg",
+    "source_url": "https://www.themoviedb.org/movie/863798",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:851809",
+    "source": "nationalgeographic",
+    "name": "Tubarões: Quando o Predador se Torna Presa",
+    "year": 2019,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 851809,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/851809",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:46:11.467Z",
+    "last_seen": "2026-11-23T06:46:11.467Z"
+  },
+  {
     "id": "acervocult:nationalgeographic:expedition-saving-our-seas",
     "source": "nationalgeographic",
     "name": "Expedition: Saving Our Seas",
@@ -12,9 +185,12 @@
     "source_url": "https://www.justwatch.com/us/movie/expedition-saving-our-seas",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:45:43.459Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-16T06:45:43.464Z"
+    "poster_checked_at": "2026-11-16T06:45:43.464Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1826442"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-megastorm",
@@ -97,9 +273,12 @@
     "source_url": "https://www.justwatch.com/us/movie/wolves-up-close-with-bertie-gregory",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:35.317Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-09T17:00:35.335Z"
+    "poster_checked_at": "2026-11-09T17:00:35.335Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1798383"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-africa-earths-wild-home",
@@ -138,7 +317,7 @@
   {
     "id": "acervocult:nationalgeographic:super-scam-me",
     "source": "nationalgeographic",
-    "name": "Super Scam Me",
+    "name": "Me Engane: Golpes Amorosos",
     "year": 2026,
     "director": "Jeff Plunkett",
     "type": "movie",
@@ -148,9 +327,12 @@
     "source_url": "https://www.justwatch.com/us/movie/super-scam-me",
     "enrich_status": "matched",
     "first_seen": "2026-10-19T06:38:14.198Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-19T06:38:14.200Z"
+    "poster_checked_at": "2026-10-19T06:38:14.200Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1771323"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-queens",
@@ -216,9 +398,12 @@
     "source_url": "https://www.justwatch.com/us/movie/cheetahs-up-close-with-bertie-gregory",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1601082"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-chilean-mine-rescue-race-against-time",
@@ -350,7 +535,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-voyagers-exploring-pacific-waters",
@@ -435,7 +620,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-deep-dive-north-america",
@@ -503,7 +688,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:jaws-at-50-the-definitive-inside-story",
@@ -518,9 +703,12 @@
     "source_url": "https://www.justwatch.com/us/movie/jaws-at-50-the-definitive-inside-story",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1308619"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-lost-treasures-of-ancient-civilizations",
@@ -605,7 +793,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:sharks-of-the-north",
@@ -620,9 +808,12 @@
     "source_url": "https://www.justwatch.com/us/movie/sharks-of-the-north",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1503834"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:the-last-rhinos-a-new-hope",
@@ -637,9 +828,12 @@
     "source_url": "https://www.justwatch.com/us/movie/the-last-rhinos-a-new-hope",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1528167"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-titanic-sinks-tonight",
@@ -710,6 +904,26 @@
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
   },
   {
+    "id": "acervocult:nationalgeographic:the-devils-climb",
+    "source": "nationalgeographic",
+    "name": "Devil's Thumb: Escalada Perigosa",
+    "year": 2024,
+    "director": "Renan Öztürk",
+    "type": "movie",
+    "imdb_id": "tt33406376",
+    "tmdb_id": 1360677,
+    "poster": "https://images.justwatch.com/poster/321552009/s332/the-devils-climb.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/the-devils-climb",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1360677"
+    ]
+  },
+  {
     "id": "acervocult:nationalgeographic:serie-inside-the-enchanted-forests",
     "source": "nationalgeographic",
     "name": "Inside the Enchanted Forests",
@@ -741,7 +955,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-lost-treasures-of-the-bible",
@@ -839,23 +1053,6 @@
     "tmdb_id": 157200,
     "poster": "https://images.justwatch.com/poster/316021889/s332/secrets-of-the-octopus.jpg",
     "source_url": "https://www.justwatch.com/us/tv-show/secrets-of-the-octopus",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:the-devils-climb",
-    "source": "nationalgeographic",
-    "name": "The Devil's Climb",
-    "year": 2024,
-    "director": "Renan Öztürk",
-    "type": "movie",
-    "imdb_id": "tt33406376",
-    "tmdb_id": 1360677,
-    "poster": "https://images.justwatch.com/poster/321552009/s332/the-devils-climb.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/the-devils-climb",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
@@ -1064,7 +1261,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:the-space-race",
@@ -1079,9 +1276,12 @@
     "source_url": "https://www.justwatch.com/us/movie/the-space-race",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1107136"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-investigating-the-unknown",
@@ -1147,9 +1347,12 @@
     "source_url": "https://www.justwatch.com/us/movie/maui-shark-mystery",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:988368"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:nazis-at-nuremberg-the-lost-testimony",
@@ -1164,9 +1367,12 @@
     "source_url": "https://www.justwatch.com/us/movie/nazis-at-nuremberg-the-lost-testimony",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:1063779"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-wildlife-rescue-australia",
@@ -1183,7 +1389,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-9-11-one-day-in-america",
@@ -1203,6 +1409,46 @@
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
   },
   {
+    "id": "acervocult:nationalgeographic:the-new-air-force-one-flying-fortress",
+    "source": "nationalgeographic",
+    "name": "Air Force One: A Nova Fortaleza Voadora",
+    "year": 2021,
+    "director": "Scott Bateman",
+    "type": "movie",
+    "imdb_id": "tt14087698",
+    "tmdb_id": 797755,
+    "poster": "https://images.justwatch.com/poster/255464412/s332/the-new-air-force-one-flying-fortress.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/the-new-air-force-one-flying-fortress",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:797755"
+    ]
+  },
+  {
+    "id": "acervocult:nationalgeographic:rogue-shark",
+    "source": "nationalgeographic",
+    "name": "Mandíbulas Sangrentas",
+    "year": 2021,
+    "director": "Mark Woodward",
+    "type": "movie",
+    "imdb_id": "tt14791580",
+    "tmdb_id": 841674,
+    "poster": "https://images.justwatch.com/poster/247928592/s332/rogue-shark.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/rogue-shark",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:841674"
+    ]
+  },
+  {
     "id": "acervocult:nationalgeographic:north-korea-inside-the-mind-of-a-dictator",
     "source": "nationalgeographic",
     "name": "North Korea: Inside The Mind of a Dictator",
@@ -1215,9 +1461,12 @@
     "source_url": "https://www.justwatch.com/us/movie/north-korea-inside-the-mind-of-a-dictator",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:788544"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:orca-vs-great-white",
@@ -1232,9 +1481,12 @@
     "source_url": "https://www.justwatch.com/us/movie/orca-vs-great-white",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:841673"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:pristine-seas-the-power-of-protection",
@@ -1251,7 +1503,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:rise-again-tulsa-and-the-red-summer",
@@ -1266,43 +1518,32 @@
     "source_url": "https://www.justwatch.com/us/movie/rise-again-tulsa-and-the-red-summer",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:795411"
+    ]
   },
   {
-    "id": "acervocult:nationalgeographic:rogue-shark",
+    "id": "acervocult:nationalgeographic:bin-ladens-hard-drive",
     "source": "nationalgeographic",
-    "name": "Rogue Shark",
-    "year": 2021,
-    "director": "Mark Woodward",
+    "name": "As Informações Secretas de Bin Laden",
+    "year": 2020,
+    "director": "Aaron Kunkel",
     "type": "movie",
-    "imdb_id": "tt14791580",
-    "tmdb_id": 841674,
-    "poster": "https://images.justwatch.com/poster/247928592/s332/rogue-shark.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/rogue-shark",
+    "imdb_id": "tt14456932",
+    "tmdb_id": 746807,
+    "poster": "https://images.justwatch.com/poster/311438586/s332/bin-ladens-hard-drive.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/bin-ladens-hard-drive",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:the-new-air-force-one-flying-fortress",
-    "source": "nationalgeographic",
-    "name": "The New Air Force One: Flying Fortress",
-    "year": 2021,
-    "director": "Scott Bateman",
-    "type": "movie",
-    "imdb_id": "tt14087698",
-    "tmdb_id": 797755,
-    "poster": "https://images.justwatch.com/poster/255464412/s332/the-new-air-force-one-flying-fortress.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/the-new-air-force-one-flying-fortress",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:746807"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-atlas-of-cursed-places",
@@ -1315,40 +1556,6 @@
     "tmdb_id": 114125,
     "poster": "https://images.justwatch.com/poster/253598471/s332/atlas-of-cursed-places.jpg",
     "source_url": "https://www.justwatch.com/us/tv-show/atlas-of-cursed-places",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:bin-ladens-hard-drive",
-    "source": "nationalgeographic",
-    "name": "Bin Laden's Hard Drive",
-    "year": 2020,
-    "director": "Aaron Kunkel",
-    "type": "movie",
-    "imdb_id": "tt14456932",
-    "tmdb_id": 746807,
-    "poster": "https://images.justwatch.com/poster/311438586/s332/bin-ladens-hard-drive.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/bin-ladens-hard-drive",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:blood-on-the-wall",
-    "source": "nationalgeographic",
-    "name": "Blood on the Wall",
-    "year": 2020,
-    "director": "Sebastian Junger, Nick Quested",
-    "type": "movie",
-    "imdb_id": "tt12648578",
-    "tmdb_id": 712841,
-    "poster": "https://images.justwatch.com/poster/261670500/s332/blood-on-the-wall.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/blood-on-the-wall",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
@@ -1402,14 +1609,17 @@
     "source_url": "https://www.justwatch.com/us/movie/inside-north-korea-the-next-leader",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:775779"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:jane-goodall-the-hope",
     "source": "nationalgeographic",
-    "name": "Jane Goodall: The Hope",
+    "name": "Jane Goodall: A Esperança",
     "year": 2020,
     "director": "Elizabeth Leiter, Kim Woodard",
     "type": "movie",
@@ -1419,9 +1629,12 @@
     "source_url": "https://www.justwatch.com/us/movie/jane-goodall-the-hope",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:694059"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-life-below-zero-next-generation",
@@ -1458,9 +1671,29 @@
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
   },
   {
+    "id": "acervocult:nationalgeographic:blood-on-the-wall",
+    "source": "nationalgeographic",
+    "name": "México: Muro Sangrento",
+    "year": 2020,
+    "director": "Sebastian Junger, Nick Quested",
+    "type": "movie",
+    "imdb_id": "tt12648578",
+    "tmdb_id": 712841,
+    "poster": "https://images.justwatch.com/poster/261670500/s332/blood-on-the-wall.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/blood-on-the-wall",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:712841"
+    ]
+  },
+  {
     "id": "acervocult:nationalgeographic:rebuilding-paradise",
     "source": "nationalgeographic",
-    "name": "Rebuilding Paradise",
+    "name": "Paradise Incêndios na Califórnia",
     "year": 2020,
     "director": "Ron Howard",
     "type": "movie",
@@ -1470,9 +1703,12 @@
     "source_url": "https://www.justwatch.com/us/movie/rebuilding-paradise",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:653751"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-secrets-of-the-zoo-down-under",
@@ -1504,26 +1740,12 @@
     "source_url": "https://www.justwatch.com/us/movie/shark-attack-investigation-the-paige-winter-story",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:shark-vs-whale",
-    "source": "nationalgeographic",
-    "name": "Shark vs. Whale",
-    "year": 2020,
-    "director": null,
-    "type": "movie",
-    "imdb_id": "tt12820178",
-    "tmdb_id": 843979,
-    "poster": "https://images.justwatch.com/poster/248296315/s332/shark-vs-whale.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/shark-vs-whale",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:842007"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:sharks-vs-dolphins-blood-battle",
@@ -1538,9 +1760,12 @@
     "source_url": "https://www.justwatch.com/us/movie/sharks-vs-dolphins-blood-battle",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:845522"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-to-catch-a-smuggler",
@@ -1575,6 +1800,26 @@
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:shark-vs-whale",
+    "source": "nationalgeographic",
+    "name": "Tubarão vs. Baleia",
+    "year": 2020,
+    "director": null,
+    "type": "movie",
+    "imdb_id": "tt12820178",
+    "tmdb_id": 843979,
+    "poster": "https://images.justwatch.com/poster/248296315/s332/shark-vs-whale.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/shark-vs-whale",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:843979"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-apollo-back-to-the-moon",
@@ -1662,6 +1907,26 @@
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
   },
   {
+    "id": "acervocult:nationalgeographic:sea-of-shadows",
+    "source": "nationalgeographic",
+    "name": "Perseguição em Alto Mar - Espécies em Risco",
+    "year": 2019,
+    "director": "Richard Ladkani",
+    "type": "movie",
+    "imdb_id": "tt9326056",
+    "tmdb_id": 566219,
+    "poster": "https://images.justwatch.com/poster/156350648/s332/sea-of-shadows.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/sea-of-shadows",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:566219"
+    ]
+  },
+  {
     "id": "acervocult:nationalgeographic:serie-predator-land",
     "source": "nationalgeographic",
     "name": "Predator Land",
@@ -1675,23 +1940,6 @@
     "enrich_status": "unmatched",
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z"
-  },
-  {
-    "id": "acervocult:nationalgeographic:sea-of-shadows",
-    "source": "nationalgeographic",
-    "name": "Sea of Shadows",
-    "year": 2019,
-    "director": "Richard Ladkani",
-    "type": "movie",
-    "imdb_id": "tt9326056",
-    "tmdb_id": 566219,
-    "poster": "https://images.justwatch.com/poster/156350648/s332/sea-of-shadows.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/sea-of-shadows",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-superstructures-engineering-marvels",
@@ -1740,9 +1988,12 @@
     "source_url": "https://www.justwatch.com/us/movie/worlds-biggest-great-white-shark",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:851814"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-youre-called-what",
@@ -1759,7 +2010,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-africas-wild-side",
@@ -1776,7 +2027,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-chain-of-command",
@@ -1825,9 +2076,12 @@
     "source_url": "https://www.justwatch.com/us/movie/free-solo",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:515042"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-inside-north-koreas-dynasty",
@@ -1849,7 +2103,7 @@
   {
     "id": "acervocult:nationalgeographic:9-11-2017",
     "source": "nationalgeographic",
-    "name": "9/11",
+    "name": "11 de Setembro: O Resgate",
     "year": 2017,
     "director": "Martin Guigui",
     "type": "movie",
@@ -1859,9 +2113,12 @@
     "source_url": "https://www.justwatch.com/us/movie/9-11-2017",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:455558"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-mysterious-islands",
@@ -1877,8 +2134,8 @@
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-the-adventures-of-dr-buckeye-bottoms",
@@ -1895,7 +2152,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-the-story-of-us-with-morgan-freeman",
@@ -2032,23 +2289,6 @@
     "last_seen": "2026-10-26T06:43:54.234Z"
   },
   {
-    "id": "acervocult:nationalgeographic:9-10-the-final-hours",
-    "source": "nationalgeographic",
-    "name": "9/10: The Final Hours",
-    "year": 2014,
-    "director": "Erik Nelson",
-    "type": "movie",
-    "imdb_id": "tt25431094",
-    "tmdb_id": 416250,
-    "poster": "https://images.justwatch.com/poster/306064836/s332/9-10-the-final-hours.jpg",
-    "source_url": "https://www.justwatch.com/us/movie/9-10-the-final-hours",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
-  },
-  {
     "id": "acervocult:nationalgeographic:serie-animals-gone-wild",
     "source": "nationalgeographic",
     "name": "Animals Gone Wild",
@@ -2064,6 +2304,26 @@
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-17T21:34:09.483Z"
+  },
+  {
+    "id": "acervocult:nationalgeographic:9-10-the-final-hours",
+    "source": "nationalgeographic",
+    "name": "Antes do Desastre de 11/09",
+    "year": 2014,
+    "director": "Erik Nelson",
+    "type": "movie",
+    "imdb_id": "tt25431094",
+    "tmdb_id": 416250,
+    "poster": "https://images.justwatch.com/poster/306064836/s332/9-10-the-final-hours.jpg",
+    "source_url": "https://www.justwatch.com/us/movie/9-10-the-final-hours",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-17T21:34:09.447Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:416250"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-science-of-stupid",
@@ -2131,7 +2391,7 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   },
   {
     "id": "acervocult:nationalgeographic:serie-doomsday-preppers",
@@ -2180,9 +2440,12 @@
     "source_url": "https://www.justwatch.com/us/movie/our-america",
     "enrich_status": "matched",
     "first_seen": "2026-10-17T21:34:09.447Z",
-    "last_seen": "2026-11-16T06:45:43.459Z",
+    "last_seen": "2026-11-23T06:46:11.467Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-10-17T21:34:09.483Z",
+    "aliases": [
+      "acervocult:nationalgeographic:185550"
+    ]
   },
   {
     "id": "acervocult:nationalgeographic:serie-built-for-the-kill",
@@ -2216,6 +2479,6 @@
     "first_seen": "2026-10-17T21:34:09.447Z",
     "last_seen": "2026-11-16T06:45:43.459Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-17T21:34:09.483Z"
+    "poster_checked_at": "2026-11-23T06:46:11.483Z"
   }
 ]

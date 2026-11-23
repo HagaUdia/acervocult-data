@@ -1,5 +1,376 @@
 [
   {
+    "id": "acervocult:tvbrasilplay:1378329",
+    "source": "tvbrasilplay",
+    "name": "Mar Brasileiro",
+    "year": 2024,
+    "director": "Luciano Oreggia",
+    "type": "movie",
+    "imdb_id": "tt31855143",
+    "tmdb_id": 1378329,
+    "poster": "https://image.tmdb.org/t/p/w500/5iw25OupnBpEFoaOGVL3LJzDKur.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1378329",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:1226532",
+    "source": "tvbrasilplay",
+    "name": "Viventes",
+    "year": 2024,
+    "director": "Fabrício Basílio",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1226532,
+    "poster": "https://image.tmdb.org/t/p/w500/c1rT49dErfNF6qtXFTYeIIOYgbr.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1226532",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:1187480",
+    "source": "tvbrasilplay",
+    "name": "Hiato",
+    "year": 2023,
+    "director": "Gabriel Bôtto",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1187480,
+    "poster": "https://image.tmdb.org/t/p/w500/8b5sakyncpp84tb65Yovj54C3iY.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1187480",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:882985",
+    "source": "tvbrasilplay",
+    "name": "Transversais",
+    "year": 2022,
+    "director": "Émerson Maranhão",
+    "type": "movie",
+    "imdb_id": "tt13875562",
+    "tmdb_id": 882985,
+    "poster": "https://image.tmdb.org/t/p/w500/4SOT9FbmPna3z7ve8u9LgbF264p.jpg",
+    "source_url": "https://www.themoviedb.org/movie/882985",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:809674",
+    "source": "tvbrasilplay",
+    "name": "Memória de quem (não) fui",
+    "year": 2021,
+    "director": "Thiago Kistenmacker",
+    "type": "movie",
+    "imdb_id": "tt14214566",
+    "tmdb_id": 809674,
+    "poster": "https://image.tmdb.org/t/p/w500/y1kzR4Q5unlbmK7XT4q4LuyHK5j.jpg",
+    "source_url": "https://www.themoviedb.org/movie/809674",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:882973",
+    "source": "tvbrasilplay",
+    "name": "Poropopó",
+    "year": 2021,
+    "director": "Luís Igreja",
+    "type": "movie",
+    "imdb_id": "tt15094520",
+    "tmdb_id": 882973,
+    "poster": "https://image.tmdb.org/t/p/w500/h8BArXgNdlOwm21P3aF5OoNgvcQ.jpg",
+    "source_url": "https://www.themoviedb.org/movie/882973",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:718914",
+    "source": "tvbrasilplay",
+    "name": "As Cores do Divino",
+    "year": 2020,
+    "director": "Victor Costa Lopes",
+    "type": "movie",
+    "imdb_id": "tt12714570",
+    "tmdb_id": 718914,
+    "poster": "https://image.tmdb.org/t/p/w500/oCiOv1FIF54Qu7CcQAbLDJEc1VL.jpg",
+    "source_url": "https://www.themoviedb.org/movie/718914",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:719596",
+    "source": "tvbrasilplay",
+    "name": "Como Vivem os Bravos",
+    "year": 2020,
+    "director": "Daniell Abrew",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 719596,
+    "poster": "https://image.tmdb.org/t/p/w500/8mydocslj2f1QCXMO07XidKWWTJ.jpg",
+    "source_url": "https://www.themoviedb.org/movie/719596",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:866024",
+    "source": "tvbrasilplay",
+    "name": "Fluxos",
+    "year": 2019,
+    "director": "Marcelo Luna",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 866024,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/866024",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:715883",
+    "source": "tvbrasilplay",
+    "name": "Quero Botar Meu Bloco Na Rua",
+    "year": 2018,
+    "director": "Adriana Dutra",
+    "type": "movie",
+    "imdb_id": "tt10616544",
+    "tmdb_id": 715883,
+    "poster": "https://image.tmdb.org/t/p/w500/xgeguQGutwoy4veUJ2sbiHCucIv.jpg",
+    "source_url": "https://www.themoviedb.org/movie/715883",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:512815",
+    "source": "tvbrasilplay",
+    "name": "Verão em Rildas",
+    "year": 2018,
+    "director": "Daniel Caetano",
+    "type": "movie",
+    "imdb_id": "tt7871340",
+    "tmdb_id": 512815,
+    "poster": "https://image.tmdb.org/t/p/w500/pTrfwnUY4D33aNGFummT7GpCQJx.jpg",
+    "source_url": "https://www.themoviedb.org/movie/512815",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:774293",
+    "source": "tvbrasilplay",
+    "name": "O Mundo Sem Nós",
+    "year": 2016,
+    "director": "Noá Bonoba",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 774293,
+    "poster": "https://image.tmdb.org/t/p/w500/8bI2sERXK2wzGT20MUThkDZX2lG.jpg",
+    "source_url": "https://www.themoviedb.org/movie/774293",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:363269",
+    "source": "tvbrasilplay",
+    "name": "Ralé",
+    "year": 2016,
+    "director": "Helena Ignez",
+    "type": "movie",
+    "imdb_id": "tt5695842",
+    "tmdb_id": 363269,
+    "poster": "https://image.tmdb.org/t/p/w500/opqxa9bmPTzH2WpDUWuUMfVHTEF.jpg",
+    "source_url": "https://www.themoviedb.org/movie/363269",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:791491",
+    "source": "tvbrasilplay",
+    "name": "De Terça Pra Quarta",
+    "year": 2015,
+    "director": "Victor Costa Lopes",
+    "type": "movie",
+    "imdb_id": "tt13428650",
+    "tmdb_id": 791491,
+    "poster": "https://image.tmdb.org/t/p/w500/5DZlfApLX3cqG8gWzlgvldEFaKH.jpg",
+    "source_url": "https://www.themoviedb.org/movie/791491",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:380887",
+    "source": "tvbrasilplay",
+    "name": "Por Um Punhado de Dólares – Os Novos Emigrados",
+    "year": 2015,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 380887,
+    "poster": "https://image.tmdb.org/t/p/w500/5mEP6acdCsuIMWRFQ2pzcAIANWy.jpg",
+    "source_url": "https://www.themoviedb.org/movie/380887",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:323652",
+    "source": "tvbrasilplay",
+    "name": "Galáxias",
+    "year": 2014,
+    "director": "Fabiano Maciel",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 323652,
+    "poster": "https://image.tmdb.org/t/p/w500/371QHNwofYEv0c7BE5mTnMq1dxr.jpg",
+    "source_url": "https://www.themoviedb.org/movie/323652",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:311171",
+    "source": "tvbrasilplay",
+    "name": "Vailamideus",
+    "year": 2014,
+    "director": "Ticiana Augusto Lima",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 311171,
+    "poster": "https://image.tmdb.org/t/p/w500/dhhFMzZUZFBXGxpgGmTLF6g9d2F.jpg",
+    "source_url": "https://www.themoviedb.org/movie/311171",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:212267",
+    "source": "tvbrasilplay",
+    "name": "Na Quadrada das Águas Perdidas",
+    "year": 2013,
+    "director": "Marcos Carvalho, Wagner Miranda",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 212267,
+    "poster": "https://image.tmdb.org/t/p/w500/dK7Mp8ssQeE3npyxh04SjKhNBsW.jpg",
+    "source_url": "https://www.themoviedb.org/movie/212267",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:1707857",
+    "source": "tvbrasilplay",
+    "name": "Entre, Lua, A Casa é Sua",
+    "year": 2012,
+    "director": "Marcos Carvalho, Edineia Campos",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1707857,
+    "poster": "https://image.tmdb.org/t/p/w500/8cVhtgXglsPLXJPtpBRdfrLJo8C.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1707857",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:171597",
+    "source": "tvbrasilplay",
+    "name": "Rânia",
+    "year": 2012,
+    "director": "Roberta Marques",
+    "type": "movie",
+    "imdb_id": "tt1941632",
+    "tmdb_id": 171597,
+    "poster": "https://image.tmdb.org/t/p/w500/ck6BWd527bY07e8yiPvY3MV5sTz.jpg",
+    "source_url": "https://www.themoviedb.org/movie/171597",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:627388",
+    "source": "tvbrasilplay",
+    "name": "Doce de Coco",
+    "year": 2010,
+    "director": "Allan Deberton",
+    "type": "movie",
+    "imdb_id": "tt1859479",
+    "tmdb_id": 627388,
+    "poster": "https://image.tmdb.org/t/p/w500/poA1xJ57Mvq3XbwXuwur33ynu0A.jpg",
+    "source_url": "https://www.themoviedb.org/movie/627388",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:347928",
+    "source": "tvbrasilplay",
+    "name": "Doce de coco",
+    "year": 2008,
+    "director": "Penna Filho",
+    "type": "movie",
+    "imdb_id": "tt1314272",
+    "tmdb_id": 347928,
+    "poster": "https://image.tmdb.org/t/p/w500/3NKUSxnfj1xdcvbubrDyEEJQ2kF.jpg",
+    "source_url": "https://www.themoviedb.org/movie/347928",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
+    "id": "acervocult:tvbrasilplay:68225",
+    "source": "tvbrasilplay",
+    "name": "A Pessoa é Para o Que Nasce",
+    "year": 2003,
+    "director": "Leonardo Domingues, Roberto Berliner",
+    "type": "movie",
+    "imdb_id": "tt0390942",
+    "tmdb_id": 68225,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/68225",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:45.212Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
+    "poster_metahub": false,
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
+  },
+  {
     "id": "acervocult:tvbrasilplay:serie-sementes-da-educacao",
     "source": "tvbrasilplay",
     "name": "Sementes da Educação",
@@ -44,9 +415,12 @@
     "source_url": "https://www.justwatch.com/br/filme/panteras",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:16.254Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-09T17:00:16.276Z"
+    "poster_checked_at": "2026-11-09T17:00:16.276Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:975755"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:amores-de-chumbo",
@@ -61,9 +435,12 @@
     "source_url": "https://www.justwatch.com/br/filme/amores-de-chumbo",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:16.254Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-09T17:00:16.276Z"
+    "poster_checked_at": "2026-11-09T17:00:16.276Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:480408"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:vazio-do-lado-de-fora",
@@ -78,9 +455,12 @@
     "source_url": "https://www.justwatch.com/br/filme/vazio-do-lado-de-fora",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:16.254Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-09T17:00:16.276Z"
+    "poster_checked_at": "2026-11-09T17:00:16.276Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:472180"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:marcia-haydee-uma-vida-pela-danca",
@@ -95,9 +475,12 @@
     "source_url": "https://www.justwatch.com/br/filme/marcia-haydee-uma-vida-pela-danca",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:44:01.929Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-02T06:44:01.948Z"
+    "poster_checked_at": "2026-11-02T06:44:01.948Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:555799"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:serie-alem-da-lenda",
@@ -114,7 +497,7 @@
     "first_seen": "2026-10-19T06:38:03.312Z",
     "last_seen": "2026-11-16T06:45:23.520Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-10-19T06:38:03.314Z"
+    "poster_checked_at": "2026-11-23T06:45:45.215Z"
   },
   {
     "id": "acervocult:tvbrasilplay:uma-jornada-pelo-design-thinking",
@@ -146,9 +529,12 @@
     "source_url": "https://www.justwatch.com/br/filme/brasil-visto-do-alto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:1291397"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:ensinando-como-apreciar-vinhos",
@@ -163,9 +549,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ensinando-como-apreciar-vinhos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:1360065"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:a-praia-do-fim-do-mundo",
@@ -180,9 +569,12 @@
     "source_url": "https://www.justwatch.com/br/filme/a-praia-do-fim-do-mundo",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:885443"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:alipio",
@@ -197,9 +589,12 @@
     "source_url": "https://www.justwatch.com/br/filme/alipio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-11-16T06:45:23.522Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:846264"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:amor-rebelde",
@@ -214,9 +609,12 @@
     "source_url": "https://www.justwatch.com/br/filme/amor-rebelde",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:911845"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:poropopo",
@@ -282,9 +680,12 @@
     "source_url": "https://www.justwatch.com/br/filme/mulher-oceano",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:752640"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:swingueira",
@@ -299,9 +700,12 @@
     "source_url": "https://www.justwatch.com/br/filme/swingueira",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:770769"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:distorcao",
@@ -316,9 +720,12 @@
     "source_url": "https://www.justwatch.com/br/filme/distorcao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:697117"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:pajeu",
@@ -333,9 +740,12 @@
     "source_url": "https://www.justwatch.com/br/filme/pajeu",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:726860"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:araby",
@@ -367,9 +777,12 @@
     "source_url": "https://www.justwatch.com/br/filme/che-memorias-de-um-ano-secreto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:515490"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:o-desmonte-do-monte",
@@ -384,9 +797,12 @@
     "source_url": "https://www.justwatch.com/br/filme/o-desmonte-do-monte",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:515190"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:serie-os-chocolix",
@@ -442,7 +858,7 @@
   {
     "id": "acervocult:tvbrasilplay:dolores",
     "source": "tvbrasilplay",
-    "name": "Dolores",
+    "name": "Dolores - Uma Mulher, Dois Amores",
     "year": 2016,
     "director": "Juan Dickinson",
     "type": "movie",
@@ -452,9 +868,12 @@
     "source_url": "https://www.justwatch.com/br/filme/dolores",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:417505"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:o-mundo-sem-nos",
@@ -518,9 +937,12 @@
     "source_url": "https://www.justwatch.com/br/filme/um-filme-de-cinema",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:360113"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:a-misteriosa-morte-de-perola",
@@ -535,9 +957,12 @@
     "source_url": "https://www.justwatch.com/br/filme/a-misteriosa-morte-de-perola",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:308704"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:serie-brasil-visto-de-cima",
@@ -652,9 +1077,12 @@
     "source_url": "https://www.justwatch.com/br/filme/retrato-de-uma-paisagem",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:872149"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:serie-trunk-train",
@@ -720,9 +1148,12 @@
     "source_url": "https://www.justwatch.com/br/filme/devocao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:660044"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:transversais-2008",
@@ -805,9 +1236,12 @@
     "source_url": "https://www.justwatch.com/br/filme/separacoes",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:241182"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:lua-cambara-nas-escadarias-do-palacio",
@@ -822,9 +1256,12 @@
     "source_url": "https://www.justwatch.com/br/filme/lua-cambara-nas-escadarias-do-palacio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:507797"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:corisco-and-dada",
@@ -839,9 +1276,12 @@
     "source_url": "https://www.justwatch.com/br/filme/corisco-and-dada",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:67610"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:nem-tudo-e-verdade",
@@ -873,9 +1313,12 @@
     "source_url": "https://www.justwatch.com/br/filme/o-beijo-no-asfalto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:183855"
+    ]
   },
   {
     "id": "acervocult:tvbrasilplay:ladroes-de-cinema",
@@ -907,8 +1350,11 @@
     "source_url": "https://www.justwatch.com/br/filme/o-bandido-da-luz-vermelha",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-11-16T06:45:23.520Z",
+    "last_seen": "2026-11-23T06:45:45.212Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:44.356Z"
+    "poster_checked_at": "2026-10-16T03:48:44.356Z",
+    "aliases": [
+      "acervocult:tvbrasilplay:186738"
+    ]
   }
 ]

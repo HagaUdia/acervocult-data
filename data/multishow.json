@@ -1,5 +1,274 @@
 [
   {
+    "id": "acervocult:multishow:1773619",
+    "source": "multishow",
+    "name": "Blogueirinha Entrevista: O Documentário",
+    "year": 2026,
+    "director": "Vlad Nascimento",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1773619,
+    "poster": "https://image.tmdb.org/t/p/w500/yzEP4WrdLMfwVwnnxwiLVXcWtTI.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1773619",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1305712",
+    "source": "multishow",
+    "name": "Born to Be Wild - Eine Band namens Steppenwolf",
+    "year": 2024,
+    "director": "Oliver Schwehm",
+    "type": "movie",
+    "imdb_id": "tt32758854",
+    "tmdb_id": 1305712,
+    "poster": "https://image.tmdb.org/t/p/w500/xlSrjWGD5q6vIE7wCB9k0YfuzDZ.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1305712",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:1212044",
+    "source": "multishow",
+    "name": "PJ Harvey @ L'Olympia, Paris",
+    "year": 2024,
+    "director": "Antoine Carlier",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1212044,
+    "poster": "https://image.tmdb.org/t/p/w500/5ZQHBKNp5dmooRUkbudfZVP7mjV.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1212044",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1311284",
+    "source": "multishow",
+    "name": "Suicidal Tendencies - Hellfest 2024",
+    "year": 2024,
+    "director": "Laurent Hasse",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1311284,
+    "poster": "https://image.tmdb.org/t/p/w500/o1Jyiwz6HFEC4xwx4MioNJaGcb4.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1311284",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1235166",
+    "source": "multishow",
+    "name": "Def Leppard - Live at The Leadmill",
+    "year": 2023,
+    "director": null,
+    "type": "movie",
+    "imdb_id": "tt34587829",
+    "tmdb_id": 1235166,
+    "poster": "https://image.tmdb.org/t/p/w500/frnVJwflqhgJKBhg5wkkSjArUq2.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1235166",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:1148448",
+    "source": "multishow",
+    "name": "Queens of the Stone Age - Nuits de Fourvière 2023",
+    "year": 2023,
+    "director": "Fabien Raymond",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1148448,
+    "poster": "https://image.tmdb.org/t/p/w500/3u92H5uxSRcEIMuh6K77YZUgFEM.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1148448",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1087324",
+    "source": "multishow",
+    "name": "Sam Smith: Live at the Royal Albert Hall",
+    "year": 2022,
+    "director": "Paul Dugdale",
+    "type": "movie",
+    "imdb_id": "tt23016300",
+    "tmdb_id": 1087324,
+    "poster": "https://image.tmdb.org/t/p/w500/7bRHZcu1BEsaQJiBFDgGHu9dXBH.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1087324",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:1385223",
+    "source": "multishow",
+    "name": "The True Story of Lady Gaga",
+    "year": 2022,
+    "director": "Carsten Oblaender",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1385223,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/1385223",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1533960",
+    "source": "multishow",
+    "name": "220 VOLTS",
+    "year": 2021,
+    "director": "Tom Daniel, Lilian L'haridon",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1533960,
+    "poster": "https://image.tmdb.org/t/p/w500/iyG3dUYEqt9IVmI1NmAeMUIOsOs.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1533960",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:966458",
+    "source": "multishow",
+    "name": "Lady Gaga: Glory",
+    "year": 2021,
+    "director": "Danielle Winter",
+    "type": "movie",
+    "imdb_id": "tt15299410",
+    "tmdb_id": 966458,
+    "poster": "https://image.tmdb.org/t/p/w500/dXzb5mgYQkan8s0qe9HxfzhHNXe.jpg",
+    "source_url": "https://www.themoviedb.org/movie/966458",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:760163",
+    "source": "multishow",
+    "name": "220 Volts: Especial de Fim de Ano",
+    "year": 2020,
+    "director": "Susana Garcia",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 760163,
+    "poster": "https://image.tmdb.org/t/p/w500/lC3EJ5CiLtNa8NH3Ti21hzH5Zd2.jpg",
+    "source_url": "https://www.themoviedb.org/movie/760163",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:199676",
+    "source": "multishow",
+    "name": "Judas Priest: Epitaph",
+    "year": 2013,
+    "director": "Alex Walker",
+    "type": "movie",
+    "imdb_id": "tt2965192",
+    "tmdb_id": 199676,
+    "poster": "https://image.tmdb.org/t/p/w500/u6uOyiCB6auFDA1foD4sgZL3ciT.jpg",
+    "source_url": "https://www.themoviedb.org/movie/199676",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:969228",
+    "source": "multishow",
+    "name": "The Rolling Stones",
+    "year": 2013,
+    "director": "Krzysztof Kiwerski",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 969228,
+    "poster": "https://image.tmdb.org/t/p/w500/1ASicJizk5Og96pOgwkCtNURR5m.jpg",
+    "source_url": "https://www.themoviedb.org/movie/969228",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:100876",
+    "source": "multishow",
+    "name": "Alicia Keys - Live in New York",
+    "year": 2009,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 100876,
+    "poster": "https://image.tmdb.org/t/p/w500/oEekxDbnO43JTxjgBZAZyLcAu0n.jpg",
+    "source_url": "https://www.themoviedb.org/movie/100876",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
+    "id": "acervocult:multishow:1389681",
+    "source": "multishow",
+    "name": "The Rolling Stones: Welcome to Shepherd's Bush",
+    "year": 1999,
+    "director": "Maurice Linnane",
+    "type": "movie",
+    "imdb_id": "tt35230930",
+    "tmdb_id": 1389681,
+    "poster": "https://image.tmdb.org/t/p/w500/bfqOpwXwyZpVfN7mfYsYBfYw2OA.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1389681",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:35043",
+    "source": "multishow",
+    "name": "Fantasy: Mariah Carey at Madison Square Garden",
+    "year": 1995,
+    "director": "Lawrence Jordan",
+    "type": "movie",
+    "imdb_id": "tt0275474",
+    "tmdb_id": 35043,
+    "poster": "https://image.tmdb.org/t/p/w500/z4V1QEeBjjU9mh07OkgNljhgOQT.jpg",
+    "source_url": "https://www.themoviedb.org/movie/35043",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:59.812Z"
+  },
+  {
+    "id": "acervocult:multishow:810930",
+    "source": "multishow",
+    "name": "Whitney Houston Live in Johannesburg 1994",
+    "year": 1994,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 810930,
+    "poster": "https://image.tmdb.org/t/p/w500/xgX4rX1sN4ALZjvQrDt1LE2PG7B.jpg",
+    "source_url": "https://www.themoviedb.org/movie/810930",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:59.810Z",
+    "last_seen": "2026-11-23T06:45:59.810Z"
+  },
+  {
     "id": "acervocult:multishow:serie-voz-da-consciencia",
     "source": "multishow",
     "name": "Voz da Consciência",
@@ -27,9 +296,12 @@
     "source_url": "https://www.justwatch.com/br/filme/chorao-marginal-alado",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:44:04.821Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-02T06:44:04.906Z"
+    "poster_checked_at": "2026-11-02T06:44:04.906Z",
+    "aliases": [
+      "acervocult:multishow:637612"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-alerta-sessions",
@@ -126,6 +398,26 @@
     "last_seen": "2026-11-16T06:45:28.199Z"
   },
   {
+    "id": "acervocult:multishow:apple-music-live-bjork-cornucopia",
+    "source": "multishow",
+    "name": "Björk: Cornucopia",
+    "year": 2025,
+    "director": "Ísold Uggadóttir",
+    "type": "movie",
+    "imdb_id": "tt35534649",
+    "tmdb_id": 1201149,
+    "poster": "https://images.justwatch.com/poster/341792472/s332/apple-music-live-bjork-cornucopia.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/apple-music-live-bjork-cornucopia",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-16T03:49:14.100Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1201149"
+    ]
+  },
+  {
     "id": "acervocult:multishow:cazuza-boas-novas",
     "source": "multishow",
     "name": "Cazuza: Boas Novas",
@@ -138,9 +430,12 @@
     "source_url": "https://www.justwatch.com/br/filme/cazuza-boas-novas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1460390"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-chapolin-e-os-colorados-2025",
@@ -153,23 +448,6 @@
     "tmdb_id": null,
     "poster": "https://images.justwatch.com/poster/340757423/s332/chapolin-e-os-colorados-2025.jpg",
     "source_url": "https://www.justwatch.com/br/serie/chapolin-e-os-colorados-2025",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
-  },
-  {
-    "id": "acervocult:multishow:apple-music-live-bjork-cornucopia",
-    "source": "multishow",
-    "name": "Cornucopia",
-    "year": 2025,
-    "director": "Ísold Uggadóttir",
-    "type": "movie",
-    "imdb_id": "tt35534649",
-    "tmdb_id": 1201149,
-    "poster": "https://images.justwatch.com/poster/341792472/s332/apple-music-live-bjork-cornucopia.jpg",
-    "source_url": "https://www.justwatch.com/br/filme/apple-music-live-bjork-cornucopia",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
     "last_seen": "2026-11-16T06:45:28.199Z",
@@ -223,9 +501,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ritas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1444695"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-volte-sempre",
@@ -308,9 +589,12 @@
     "source_url": "https://www.justwatch.com/br/filme/hate-to-love-nickelback",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1155815"
+    ]
   },
   {
     "id": "acervocult:multishow:one-hand-clapping",
@@ -325,9 +609,12 @@
     "source_url": "https://www.justwatch.com/br/filme/one-hand-clapping",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:769325"
+    ]
   },
   {
     "id": "acervocult:multishow:shawn-mendes-for-friends-and-family-only-a-live-concert-film",
@@ -342,9 +629,12 @@
     "source_url": "https://www.justwatch.com/br/filme/shawn-mendes-for-friends-and-family-only-a-live-concert-film",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1370383"
+    ]
   },
   {
     "id": "acervocult:multishow:suicidal-tendencies-hellfest-2024",
@@ -374,9 +664,12 @@
     "source_url": "https://www.justwatch.com/br/filme/bono-waiting-on-a-saviour",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1324387"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-tem-que-suar",
@@ -408,9 +701,12 @@
     "source_url": "https://www.justwatch.com/br/filme/the-stones-and-brian-jones",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:1127578"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-familia-paraiso",
@@ -797,9 +1093,12 @@
     "source_url": "https://www.justwatch.com/br/filme/the-who-the-kids-are-alright-1979",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-11-16T06:45:28.199Z",
+    "last_seen": "2026-11-23T06:45:59.810Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:49:14.136Z"
+    "poster_checked_at": "2026-10-16T03:49:14.136Z",
+    "aliases": [
+      "acervocult:multishow:22984"
+    ]
   },
   {
     "id": "acervocult:multishow:serie-o-xavier",

@@ -1,5 +1,231 @@
 [
   {
+    "id": "acervocult:arte1:1467111",
+    "source": "arte1",
+    "name": "Made in Dafen",
+    "year": 2025,
+    "director": "Eduardo Rajabally",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1467111,
+    "poster": "https://image.tmdb.org/t/p/w500/xgA54tw4rGaqQIFcAuSw60IkvrV.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1467111",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
+    "id": "acervocult:arte1:1276225",
+    "source": "arte1",
+    "name": "Casmurro: Uma Releitura",
+    "year": 2023,
+    "director": "Gisele Kato",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1276225,
+    "poster": "https://image.tmdb.org/t/p/w500/aIbybdNXSG6OCzFM4Ne7usvdJ2p.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1276225",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
+    "id": "acervocult:arte1:1201384",
+    "source": "arte1",
+    "name": "Mark Rothko - La peinture vous regarde",
+    "year": 2023,
+    "director": "Pascale Bouhénic",
+    "type": "movie",
+    "imdb_id": "tt29965083",
+    "tmdb_id": 1201384,
+    "poster": "https://image.tmdb.org/t/p/w500/izZxFIRN2rJoq6SuXOHDSwQtYh2.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1201384",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:950741",
+    "source": "arte1",
+    "name": "Polkupyörävaras",
+    "year": 2023,
+    "director": "Pekka Ollula",
+    "type": "movie",
+    "imdb_id": "tt17591976",
+    "tmdb_id": 950741,
+    "poster": "https://image.tmdb.org/t/p/w500/mnO5OntI0pyFbvhiFgrskeF27yh.jpg",
+    "source_url": "https://www.themoviedb.org/movie/950741",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:1482281",
+    "source": "arte1",
+    "name": "Paulo Autran 100 Anos",
+    "year": 2022,
+    "director": "Gisele Kato",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1482281,
+    "poster": "https://image.tmdb.org/t/p/w500/kyOtNHNWUCAWddmSwyIbmYR18Kc.jpg",
+    "source_url": "https://www.themoviedb.org/movie/1482281",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
+    "id": "acervocult:arte1:1174590",
+    "source": "arte1",
+    "name": "日以作夜",
+    "year": 2021,
+    "director": "Zheng Qing Yi",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1174590,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/1174590",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
+    "id": "acervocult:arte1:480065",
+    "source": "arte1",
+    "name": "Basquiat: Rage to Riches",
+    "year": 2017,
+    "director": "David Shulman",
+    "type": "movie",
+    "imdb_id": "tt7550334",
+    "tmdb_id": 480065,
+    "poster": "https://image.tmdb.org/t/p/w500/dIJyTw4kUORZcz318wGFkHOPJhy.jpg",
+    "source_url": "https://www.themoviedb.org/movie/480065",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:460587",
+    "source": "arte1",
+    "name": "British Museum Presents: Hokusai",
+    "year": 2017,
+    "director": "Patricia Wheatley",
+    "type": "movie",
+    "imdb_id": "tt7181498",
+    "tmdb_id": 460587,
+    "poster": "https://image.tmdb.org/t/p/w500/mPreBGywPZ2xwn62dKrdorlkd1a.jpg",
+    "source_url": "https://www.themoviedb.org/movie/460587",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:459138",
+    "source": "arte1",
+    "name": "Roberto Bolle: The Art of the Dance",
+    "year": 2017,
+    "director": "Francesca Pedroni",
+    "type": "movie",
+    "imdb_id": "tt6864538",
+    "tmdb_id": 459138,
+    "poster": "https://image.tmdb.org/t/p/w500/a4j7yaUKGlMym1jiUndhlxkpkIq.jpg",
+    "source_url": "https://www.themoviedb.org/movie/459138",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:154494",
+    "source": "arte1",
+    "name": "João Carlos Martins - Sonho (Reverie)",
+    "year": 2016,
+    "director": null,
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 154494,
+    "poster": null,
+    "source_url": "https://www.themoviedb.org/movie/154494",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
+    "id": "acervocult:arte1:236886",
+    "source": "arte1",
+    "name": "Noite de Sexta, Manhã de Sábado",
+    "year": 2006,
+    "director": "Kleber Mendonça Filho",
+    "type": "movie",
+    "imdb_id": "tt4480946",
+    "tmdb_id": 236886,
+    "poster": "https://image.tmdb.org/t/p/w500/6f5BXQvEmZnyIR7T5PNR30UIdYh.jpg",
+    "source_url": "https://www.themoviedb.org/movie/236886",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:136646",
+    "source": "arte1",
+    "name": "Lautrec",
+    "year": 1998,
+    "director": "Roger Planchon",
+    "type": "movie",
+    "imdb_id": "tt0123952",
+    "tmdb_id": 136646,
+    "poster": "https://image.tmdb.org/t/p/w500/fyT1BkYdxHsCdnWhVvnTmHq89S9.jpg",
+    "source_url": "https://www.themoviedb.org/movie/136646",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:84946",
+    "source": "arte1",
+    "name": "Diário para Meus Filhos",
+    "year": 1984,
+    "director": "Mészáros Márta",
+    "type": "movie",
+    "imdb_id": "tt0084388",
+    "tmdb_id": 84946,
+    "poster": "https://image.tmdb.org/t/p/w500/cZHjEIYrhU7ctt1eagcX7n0YoDp.jpg",
+    "source_url": "https://www.themoviedb.org/movie/84946",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-23T06:45:32.632Z"
+  },
+  {
+    "id": "acervocult:arte1:887998",
+    "source": "arte1",
+    "name": "A Vaidosa",
+    "year": 1968,
+    "director": "Walter George Durst",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 887998,
+    "poster": "https://image.tmdb.org/t/p/w500/v9NAKzPrd9oqz2p99Ra6j3Y7NcF.jpg",
+    "source_url": "https://www.themoviedb.org/movie/887998",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-23T06:45:32.609Z",
+    "last_seen": "2026-11-23T06:45:32.609Z"
+  },
+  {
     "id": "acervocult:arte1:felinos-em-preto-e-branco",
     "source": "arte1",
     "name": "Felinos em Preto e Branco",
@@ -29,9 +255,12 @@
     "source_url": "https://www.justwatch.com/br/filme/walking-on-water-2019",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:45:20.327Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-11-16T06:45:20.335Z"
+    "poster_checked_at": "2026-11-16T06:45:20.335Z",
+    "aliases": [
+      "acervocult:arte1:541579"
+    ]
   },
   {
     "id": "acervocult:arte1:theeye-anish-kapoor",
@@ -110,14 +339,17 @@
     "source_url": "https://www.justwatch.com/br/filme/brazilian-beats-2",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1517552"
+    ]
   },
   {
     "id": "acervocult:arte1:jeste-nejsem-kym-chci-byt",
     "source": "arte1",
-    "name": "Eu Não Sou Tudo o Que Quero Ser",
+    "name": "Eu Não Sou Tudo O Que Eu Quero Ser",
     "year": 2024,
     "director": "Klára Tasovská",
     "type": "movie",
@@ -127,9 +359,12 @@
     "source_url": "https://www.justwatch.com/br/filme/jeste-nejsem-kym-chci-byt",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:883126"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-kafka",
@@ -161,9 +396,12 @@
     "source_url": "https://www.justwatch.com/br/filme/saudosa-maloca",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1187762"
+    ]
   },
   {
     "id": "acervocult:arte1:ce-ancora-domani",
@@ -178,9 +416,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ce-ancora-domani",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1026227"
+    ]
   },
   {
     "id": "acervocult:arte1:brazilian-beats",
@@ -195,9 +436,12 @@
     "source_url": "https://www.justwatch.com/br/filme/brazilian-beats",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1097987"
+    ]
   },
   {
     "id": "acervocult:arte1:la-parle",
@@ -212,9 +456,12 @@
     "source_url": "https://www.justwatch.com/br/filme/la-parle",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1006928"
+    ]
   },
   {
     "id": "acervocult:arte1:loving-highsmith",
@@ -229,9 +476,12 @@
     "source_url": "https://www.justwatch.com/br/filme/loving-highsmith",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:915939"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-reel-britannia-a-historia-do-cinema-britanico-moderno",
@@ -263,9 +513,12 @@
     "source_url": "https://www.justwatch.com/br/filme/godland",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:960206"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-wonderland-from-jm-barrie-to-jrr-tolkien",
@@ -297,9 +550,12 @@
     "source_url": "https://www.justwatch.com/br/filme/introduction-2021",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:795797"
+    ]
   },
   {
     "id": "acervocult:arte1:eskapist",
@@ -314,9 +570,12 @@
     "source_url": "https://www.justwatch.com/br/filme/eskapist",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1088876"
+    ]
   },
   {
     "id": "acervocult:arte1:keith-haring-street-art-boy",
@@ -331,9 +590,12 @@
     "source_url": "https://www.justwatch.com/br/filme/keith-haring-street-art-boy",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:713318"
+    ]
   },
   {
     "id": "acervocult:arte1:pao-e-gente",
@@ -348,9 +610,12 @@
     "source_url": "https://www.justwatch.com/br/filme/pao-e-gente",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:667418"
+    ]
   },
   {
     "id": "acervocult:arte1:the-birth-of-luxury",
@@ -365,9 +630,12 @@
     "source_url": "https://www.justwatch.com/br/filme/the-birth-of-luxury",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:770238"
+    ]
   },
   {
     "id": "acervocult:arte1:vinyl-nation",
@@ -382,9 +650,12 @@
     "source_url": "https://www.justwatch.com/br/filme/vinyl-nation",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:692962"
+    ]
   },
   {
     "id": "acervocult:arte1:aos-olhos-de-ernesto",
@@ -399,9 +670,32 @@
     "source_url": "https://www.justwatch.com/br/filme/aos-olhos-de-ernesto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:631188"
+    ]
+  },
+  {
+    "id": "acervocult:arte1:hermitage-the-power-of-art",
+    "source": "arte1",
+    "name": "Ermitage: il potere dell'arte",
+    "year": 2019,
+    "director": "Michele Mally",
+    "type": "movie",
+    "imdb_id": "tt11097488",
+    "tmdb_id": 619401,
+    "poster": "https://images.justwatch.com/poster/239202509/s332/hermitage-the-power-of-art.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/hermitage-the-power-of-art",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-16T03:48:13.010Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:619401"
+    ]
   },
   {
     "id": "acervocult:arte1:gauguin-no-taiti-o-paraiso-perdido",
@@ -421,23 +715,6 @@
     "poster_checked_at": "2026-10-16T03:48:13.041Z"
   },
   {
-    "id": "acervocult:arte1:hermitage-the-power-of-art",
-    "source": "arte1",
-    "name": "Hermitage - O Poder da Arte",
-    "year": 2019,
-    "director": "Michele Mally",
-    "type": "movie",
-    "imdb_id": "tt11097488",
-    "tmdb_id": 619401,
-    "poster": "https://images.justwatch.com/poster/239202509/s332/hermitage-the-power-of-art.jpg",
-    "source_url": "https://www.justwatch.com/br/filme/hermitage-the-power-of-art",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
-  },
-  {
     "id": "acervocult:arte1:margaret-atwood-a-word-after-a-word-after-a-word-is-power",
     "source": "arte1",
     "name": "Margaret Atwood: A Word After a Word is Power",
@@ -450,9 +727,12 @@
     "source_url": "https://www.justwatch.com/br/filme/margaret-atwood-a-word-after-a-word-after-a-word-is-power",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:642224"
+    ]
   },
   {
     "id": "acervocult:arte1:house-of-cardin",
@@ -467,9 +747,12 @@
     "source_url": "https://www.justwatch.com/br/filme/house-of-cardin",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:617736"
+    ]
   },
   {
     "id": "acervocult:arte1:it-must-be-heaven",
@@ -484,9 +767,12 @@
     "source_url": "https://www.justwatch.com/br/filme/it-must-be-heaven",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:539531"
+    ]
   },
   {
     "id": "acervocult:arte1:vaga-carne",
@@ -501,9 +787,12 @@
     "source_url": "https://www.justwatch.com/br/filme/vaga-carne",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:576880"
+    ]
   },
   {
     "id": "acervocult:arte1:3-faces",
@@ -518,14 +807,17 @@
     "source_url": "https://www.justwatch.com/br/filme/3-faces",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:517731"
+    ]
   },
   {
     "id": "acervocult:arte1:hitler-versus-picasso-e-os-outros",
     "source": "arte1",
-    "name": "Hitler Versus Picasso e os Outros",
+    "name": "Hitler vs Picasso: A Obsessão Nazista pela Arte",
     "year": 2018,
     "director": "Poli Claudio",
     "type": "movie",
@@ -535,9 +827,12 @@
     "source_url": "https://www.justwatch.com/br/filme/hitler-versus-picasso-e-os-outros",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:509893"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-insight",
@@ -557,7 +852,7 @@
   {
     "id": "acervocult:arte1:van-gogh-entre-o-trigo-e-o-ceu",
     "source": "arte1",
-    "name": "Van Gogh: Entre o Trigo e o Céu",
+    "name": "Van Gogh - Tra il grano e il cielo",
     "year": 2018,
     "director": "Giovanni Piscaglia",
     "type": "movie",
@@ -567,9 +862,12 @@
     "source_url": "https://www.justwatch.com/br/filme/van-gogh-entre-o-trigo-e-o-ceu",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:517510"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-invencoes-da-alma",
@@ -601,14 +899,17 @@
     "source_url": "https://www.justwatch.com/br/filme/the-day-after",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:451957"
+    ]
   },
   {
     "id": "acervocult:arte1:the-square-2017",
     "source": "arte1",
-    "name": "O Quadrado",
+    "name": "The Square: A Arte da Discórdia",
     "year": 2017,
     "director": "Ruben Östlund",
     "type": "movie",
@@ -618,31 +919,17 @@
     "source_url": "https://www.justwatch.com/br/filme/the-square-2017",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
-  },
-  {
-    "id": "acervocult:arte1:o-vendedor",
-    "source": "arte1",
-    "name": "O Vendedor",
-    "year": 2016,
-    "director": "Asghar Farhadi",
-    "type": "movie",
-    "imdb_id": "tt5186714",
-    "tmdb_id": 375315,
-    "poster": "https://images.justwatch.com/poster/347405553/s332/o-vendedor.jpg",
-    "source_url": "https://www.justwatch.com/br/filme/o-vendedor",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:401246"
+    ]
   },
   {
     "id": "acervocult:arte1:tao-so-o-fim-do-mundo",
     "source": "arte1",
-    "name": "Tão Só o Fim do Mundo",
+    "name": "É Apenas o Fim do Mundo",
     "year": 2016,
     "director": "Xavier Dolan",
     "type": "movie",
@@ -652,14 +939,37 @@
     "source_url": "https://www.justwatch.com/br/filme/tao-so-o-fim-do-mundo",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:338189"
+    ]
+  },
+  {
+    "id": "acervocult:arte1:o-vendedor",
+    "source": "arte1",
+    "name": "O Apartamento",
+    "year": 2016,
+    "director": "Asghar Farhadi",
+    "type": "movie",
+    "imdb_id": "tt5186714",
+    "tmdb_id": 375315,
+    "poster": "https://images.justwatch.com/poster/347405553/s332/o-vendedor.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/o-vendedor",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-16T03:48:13.010Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:375315"
+    ]
   },
   {
     "id": "acervocult:arte1:francofonia",
     "source": "arte1",
-    "name": "Francofonia: Louvre Sob Ocupação",
+    "name": "Francofonia - Louvre Sob Ocupação",
     "year": 2015,
     "director": "Aleksandr Sokurov",
     "type": "movie",
@@ -669,9 +979,12 @@
     "source_url": "https://www.justwatch.com/br/filme/francofonia",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:296449"
+    ]
   },
   {
     "id": "acervocult:arte1:mystr-gg",
@@ -686,9 +999,12 @@
     "source_url": "https://www.justwatch.com/br/filme/mystr-gg",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:361474"
+    ]
   },
   {
     "id": "acervocult:arte1:an-bian-nolu",
@@ -703,26 +1019,12 @@
     "source_url": "https://www.justwatch.com/br/filme/an-bian-nolu",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
-  },
-  {
-    "id": "acervocult:arte1:o-segredo-das-aguas",
-    "source": "arte1",
-    "name": "A Quietude da Água",
-    "year": 2014,
-    "director": "Naomi Kawase",
-    "type": "movie",
-    "imdb_id": "tt3230162",
-    "tmdb_id": 265193,
-    "poster": "https://images.justwatch.com/poster/191624760/s332/o-segredo-das-aguas.jpg",
-    "source_url": "https://www.justwatch.com/br/filme/o-segredo-das-aguas",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:334991"
+    ]
   },
   {
     "id": "acervocult:arte1:acima-das-nuvens",
@@ -737,9 +1039,32 @@
     "source_url": "https://www.justwatch.com/br/filme/acima-das-nuvens",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:246860"
+    ]
+  },
+  {
+    "id": "acervocult:arte1:o-segredo-das-aguas",
+    "source": "arte1",
+    "name": "O Segredo das Águas",
+    "year": 2014,
+    "director": "Naomi Kawase",
+    "type": "movie",
+    "imdb_id": "tt3230162",
+    "tmdb_id": 265193,
+    "poster": "https://images.justwatch.com/poster/191624760/s332/o-segredo-das-aguas.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/o-segredo-das-aguas",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-16T03:48:13.010Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:265193"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-ana-e-karenina",
@@ -761,7 +1086,7 @@
   {
     "id": "acervocult:arte1:eu-e-voce",
     "source": "arte1",
-    "name": "Eu e Tu",
+    "name": "Eu e Você",
     "year": 2012,
     "director": "Bernardo Bertolucci",
     "type": "movie",
@@ -771,9 +1096,12 @@
     "source_url": "https://www.justwatch.com/br/filme/eu-e-voce",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:119360"
+    ]
   },
   {
     "id": "acervocult:arte1:recife-frio",
@@ -788,9 +1116,12 @@
     "source_url": "https://www.justwatch.com/br/filme/recife-frio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:181539"
+    ]
   },
   {
     "id": "acervocult:arte1:eletrodomestica",
@@ -805,9 +1136,12 @@
     "source_url": "https://www.justwatch.com/br/filme/eletrodomestica",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:236881"
+    ]
   },
   {
     "id": "acervocult:arte1:serie-joey",
@@ -839,9 +1173,12 @@
     "source_url": "https://www.justwatch.com/br/filme/vinil-verde",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:172513"
+    ]
   },
   {
     "id": "acervocult:arte1:underground-era-uma-vez-um-pais",
@@ -856,14 +1193,17 @@
     "source_url": "https://www.justwatch.com/br/filme/underground-era-uma-vez-um-pais",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:11902"
+    ]
   },
   {
     "id": "acervocult:arte1:twilight-1990",
     "source": "arte1",
-    "name": "Twilight",
+    "name": "O Crepúsculo",
     "year": 1990,
     "director": "György Fehér",
     "type": "movie",
@@ -873,9 +1213,12 @@
     "source_url": "https://www.justwatch.com/br/filme/twilight-1990",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:110379"
+    ]
   },
   {
     "id": "acervocult:arte1:ginger-e-fred",
@@ -890,9 +1233,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ginger-e-fred",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:42021"
+    ]
   },
   {
     "id": "acervocult:arte1:class-relations",
@@ -907,9 +1253,12 @@
     "source_url": "https://www.justwatch.com/br/filme/class-relations",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:117479"
+    ]
   },
   {
     "id": "acervocult:arte1:bizalom",
@@ -924,9 +1273,12 @@
     "source_url": "https://www.justwatch.com/br/filme/bizalom",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:49139"
+    ]
   },
   {
     "id": "acervocult:arte1:apocalypse-now",
@@ -941,9 +1293,12 @@
     "source_url": "https://www.justwatch.com/br/filme/apocalypse-now",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:28"
+    ]
   },
   {
     "id": "acervocult:arte1:cildo-meireles",
@@ -958,14 +1313,17 @@
     "source_url": "https://www.justwatch.com/br/filme/cildo-meireles",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:536838"
+    ]
   },
   {
     "id": "acervocult:arte1:il-casanova-di-federico-fellini",
     "source": "arte1",
-    "name": "Casanova",
+    "name": "Casanova de Fellini",
     "year": 1976,
     "director": "Federico Fellini",
     "type": "movie",
@@ -975,9 +1333,12 @@
     "source_url": "https://www.justwatch.com/br/filme/il-casanova-di-federico-fellini",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:42236"
+    ]
   },
   {
     "id": "acervocult:arte1:adocao",
@@ -992,9 +1353,12 @@
     "source_url": "https://www.justwatch.com/br/filme/adocao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:61703"
+    ]
   },
   {
     "id": "acervocult:arte1:dersu-uzala-a-agua-das-estepes",
@@ -1009,9 +1373,12 @@
     "source_url": "https://www.justwatch.com/br/filme/dersu-uzala-a-agua-das-estepes",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:9764"
+    ]
   },
   {
     "id": "acervocult:arte1:profissao-reporter",
@@ -1026,14 +1393,17 @@
     "source_url": "https://www.justwatch.com/br/filme/profissao-reporter",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:9652"
+    ]
   },
   {
     "id": "acervocult:arte1:a-conversacao",
     "source": "arte1",
-    "name": "O Vigilante",
+    "name": "A Conversação",
     "year": 1974,
     "director": "Francis Ford Coppola",
     "type": "movie",
@@ -1043,9 +1413,12 @@
     "source_url": "https://www.justwatch.com/br/filme/a-conversacao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:592"
+    ]
   },
   {
     "id": "acervocult:arte1:a-noite-americana",
@@ -1060,9 +1433,12 @@
     "source_url": "https://www.justwatch.com/br/filme/a-noite-americana",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1675"
+    ]
   },
   {
     "id": "acervocult:arte1:amarcord",
@@ -1077,9 +1453,12 @@
     "source_url": "https://www.justwatch.com/br/filme/amarcord",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:7857"
+    ]
   },
   {
     "id": "acervocult:arte1:gritos-e-sussurros",
@@ -1094,14 +1473,17 @@
     "source_url": "https://www.justwatch.com/br/filme/gritos-e-sussurros",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:10238"
+    ]
   },
   {
     "id": "acervocult:arte1:o-poderoso-chefao",
     "source": "arte1",
-    "name": "O Padrinho",
+    "name": "O Poderoso Chefão",
     "year": 1972,
     "director": "Francis Ford Coppola",
     "type": "movie",
@@ -1111,9 +1493,12 @@
     "source_url": "https://www.justwatch.com/br/filme/o-poderoso-chefao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:238"
+    ]
   },
   {
     "id": "acervocult:arte1:roma-de-fellini",
@@ -1128,9 +1513,12 @@
     "source_url": "https://www.justwatch.com/br/filme/roma-de-fellini",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:11035"
+    ]
   },
   {
     "id": "acervocult:arte1:um-breve-encontro",
@@ -1145,26 +1533,12 @@
     "source_url": "https://www.justwatch.com/br/filme/um-breve-encontro",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
-  },
-  {
-    "id": "acervocult:arte1:quando-duas-mulheres-pecam",
-    "source": "arte1",
-    "name": "A Máscara",
-    "year": 1966,
-    "director": "Ingmar Bergman",
-    "type": "movie",
-    "imdb_id": "tt0060827",
-    "tmdb_id": 797,
-    "poster": "https://images.justwatch.com/poster/318332760/s332/quando-duas-mulheres-pecam.jpg",
-    "source_url": "https://www.justwatch.com/br/filme/quando-duas-mulheres-pecam",
-    "enrich_status": "matched",
-    "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
-    "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:818180"
+    ]
   },
   {
     "id": "acervocult:arte1:fahrenheit-451",
@@ -1179,9 +1553,32 @@
     "source_url": "https://www.justwatch.com/br/filme/fahrenheit-451",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:1714"
+    ]
+  },
+  {
+    "id": "acervocult:arte1:quando-duas-mulheres-pecam",
+    "source": "arte1",
+    "name": "Quando Duas Mulheres Pecam",
+    "year": 1966,
+    "director": "Ingmar Bergman",
+    "type": "movie",
+    "imdb_id": "tt0060827",
+    "tmdb_id": 797,
+    "poster": "https://images.justwatch.com/poster/318332760/s332/quando-duas-mulheres-pecam.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/quando-duas-mulheres-pecam",
+    "enrich_status": "matched",
+    "first_seen": "2026-10-16T03:48:13.010Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:797"
+    ]
   },
   {
     "id": "acervocult:arte1:doutor-jivago",
@@ -1196,9 +1593,12 @@
     "source_url": "https://www.justwatch.com/br/filme/doutor-jivago",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:907"
+    ]
   },
   {
     "id": "acervocult:arte1:ieri-oggi-domani",
@@ -1213,9 +1613,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ieri-oggi-domani",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:42801"
+    ]
   },
   {
     "id": "acervocult:arte1:duas-mulheres-1960",
@@ -1230,9 +1633,12 @@
     "source_url": "https://www.justwatch.com/br/filme/duas-mulheres-1960",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:24167"
+    ]
   },
   {
     "id": "acervocult:arte1:os-incompreendidos",
@@ -1247,9 +1653,12 @@
     "source_url": "https://www.justwatch.com/br/filme/os-incompreendidos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:147"
+    ]
   },
   {
     "id": "acervocult:arte1:o-setimo-selo",
@@ -1264,9 +1673,12 @@
     "source_url": "https://www.justwatch.com/br/filme/o-setimo-selo",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:490"
+    ]
   },
   {
     "id": "acervocult:arte1:il-bidone",
@@ -1281,9 +1693,12 @@
     "source_url": "https://www.justwatch.com/br/filme/il-bidone",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:36102"
+    ]
   },
   {
     "id": "acervocult:arte1:os-sete-samurais",
@@ -1298,14 +1713,17 @@
     "source_url": "https://www.justwatch.com/br/filme/os-sete-samurais",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:346"
+    ]
   },
   {
     "id": "acervocult:arte1:era-uma-vez-em-toquio",
     "source": "arte1",
-    "name": "Viagem a Tóquio",
+    "name": "Era Uma Vez em Tóquio",
     "year": 1953,
     "director": "Yasujirō Ozu",
     "type": "movie",
@@ -1315,9 +1733,12 @@
     "source_url": "https://www.justwatch.com/br/filme/era-uma-vez-em-toquio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:18148"
+    ]
   },
   {
     "id": "acervocult:arte1:umberto-d",
@@ -1332,9 +1753,12 @@
     "source_url": "https://www.justwatch.com/br/filme/umberto-d",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:833"
+    ]
   },
   {
     "id": "acervocult:arte1:tambem-fomos-felizes",
@@ -1349,9 +1773,12 @@
     "source_url": "https://www.justwatch.com/br/filme/tambem-fomos-felizes",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:50247"
+    ]
   },
   {
     "id": "acervocult:arte1:rashomon-as-portas-do-inferno",
@@ -1366,9 +1793,12 @@
     "source_url": "https://www.justwatch.com/br/filme/rashomon-as-portas-do-inferno",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:548"
+    ]
   },
   {
     "id": "acervocult:arte1:banshun",
@@ -1383,9 +1813,12 @@
     "source_url": "https://www.justwatch.com/br/filme/banshun",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:20530"
+    ]
   },
   {
     "id": "acervocult:arte1:ladroes-de-bicicleta",
@@ -1400,9 +1833,12 @@
     "source_url": "https://www.justwatch.com/br/filme/ladroes-de-bicicleta",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:5156"
+    ]
   },
   {
     "id": "acervocult:arte1:o-grande-ditador",
@@ -1417,9 +1853,12 @@
     "source_url": "https://www.justwatch.com/br/filme/o-grande-ditador",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:914"
+    ]
   },
   {
     "id": "acervocult:arte1:tempos-modernos",
@@ -1434,9 +1873,12 @@
     "source_url": "https://www.justwatch.com/br/filme/tempos-modernos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:3082"
+    ]
   },
   {
     "id": "acervocult:arte1:luzes-da-cidade",
@@ -1451,9 +1893,12 @@
     "source_url": "https://www.justwatch.com/br/filme/luzes-da-cidade",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:901"
+    ]
   },
   {
     "id": "acervocult:arte1:metropolis",
@@ -1468,8 +1913,11 @@
     "source_url": "https://www.justwatch.com/br/filme/metropolis",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:13.010Z",
-    "last_seen": "2026-11-16T06:45:20.327Z",
+    "last_seen": "2026-11-23T06:45:32.609Z",
     "poster_metahub": true,
-    "poster_checked_at": "2026-10-16T03:48:13.041Z"
+    "poster_checked_at": "2026-10-16T03:48:13.041Z",
+    "aliases": [
+      "acervocult:arte1:19"
+    ]
   }
 ]
