@@ -1,5 +1,281 @@
 [
   {
+    "id": "acervocult:itaucultural:cena-viva",
+    "source": "itaucultural",
+    "name": "Cena viva",
+    "year": 2026,
+    "director": "Lucas Gabriel, João Carlos Justino",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1774493,
+    "poster": "https://cdn.itauculturalplay.com.br/public/uploads/2026-11-05/5b422b36-d05e-4e21-8802-bb2eacd63c79-cena_viva_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/cena-viva",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:kakxop-pahok-as-criancas-cegas",
+    "source": "itaucultural",
+    "name": "Kakxop pahok: as crianças cegas",
+    "year": 2026,
+    "director": "Cassiano Maxakali, Charles Bicalho",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1624205,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/c54fb8f7-77b3-4b06-b61f-4ebba9fcc83a-kakxop_pahok_as_criancas_cegas_thumb01.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/kakxop-pahok-as-criancas-cegas",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:para-os-guardados",
+    "source": "itaucultural",
+    "name": "Para os guardados",
+    "year": 2026,
+    "director": "Desali, Rafael dos Santos Rocha",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1626816,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/131e6737-1419-4e56-b4dc-638000f8a227-para_os_guardados_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/para-os-guardados",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:dialogo-bulbul",
+    "source": "itaucultural",
+    "name": "Diálogo Bulbul",
+    "year": 2025,
+    "director": "Bruno Churuska, Gledson Augusto, Nicole Mendes, Yan Altino, Zimá Domingos",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1616371,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/9ad61000-d33c-42e5-be94-639e85c0fb0c-dialogo_bulbul_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/dialogo-bulbul",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:meu-amigo-satanas",
+    "source": "itaucultural",
+    "name": "Meu amigo Satanás",
+    "year": 2025,
+    "director": "Aristeu Araújo, Carlos Segundo",
+    "type": "movie",
+    "imdb_id": "tt38641104",
+    "tmdb_id": 1545947,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/eaf5f278-61b7-4821-9127-4e9d1bec29ee-meu_amigo_satanas_thumb02.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/meu-amigo-satanas",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-30T06:27:24.401Z"
+  },
+  {
+    "id": "acervocult:itaucultural:o-pai-e-o-paje",
+    "source": "itaucultural",
+    "name": "O pai e o pajé",
+    "year": 2025,
+    "director": "Iawarete Kaiabi, Felipe Tomazelli, Luís Villaça",
+    "type": "movie",
+    "imdb_id": "tt38514980",
+    "tmdb_id": 1543108,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/b50b620e-5475-4607-9dbf-7946a2e8baab-o_pai_e_o_paje_thumb01.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/o-pai-e-o-paje",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-30T06:27:24.401Z"
+  },
+  {
+    "id": "acervocult:itaucultural:pemba",
+    "source": "itaucultural",
+    "name": "Pemba",
+    "year": 2025,
+    "director": "Lourival Andrade",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1701794,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/7888fe66-32b6-4685-a8f5-4d5123dabe8a-pemba_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/pemba",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:brincando-nos-campos-do-senhor",
+    "source": "itaucultural",
+    "name": "Brincando nos campos do senhor",
+    "year": 1991,
+    "director": "Héctor Babenco",
+    "type": "movie",
+    "imdb_id": "tt0101373",
+    "tmdb_id": 51515,
+    "poster": "https://cdn.itauculturalplay.com.br/public/uploads/2026-11-14/297fada9-c31d-4c71-a404-628a9ae92ef3-brincando-nos-campos-1.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/brincando-nos-campos-do-senhor",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-11-30T06:27:24.401Z"
+  },
+  {
+    "id": "acervocult:itaucultural:a-primeira-vista",
+    "source": "itaucultural",
+    "name": "À primeira vista",
+    "year": null,
+    "director": "Antonio Fargoni",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/55af9525-725c-4db9-ba8a-a45e2f00b35f-a_primeira_vista_thimb02.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/a-primeira-vista",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:a-voz-das-rochas",
+    "source": "itaucultural",
+    "name": "A voz das rochas",
+    "year": null,
+    "director": "Evelyn Freitas",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1462081,
+    "poster": "https://cdn.itauculturalplay.com.br/public/uploads/2026-11-05/4033a27e-fcf2-4f02-ba47-21959ad9bd83-a_voz_das_rochas_thumb02.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/a-voz-das-rochas",
+    "enrich_status": "matched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:ba-kam-te-cacada",
+    "source": "itaucultural",
+    "name": "Bà Kam Te | Caçada",
+    "year": null,
+    "director": "Karakra Kayapó",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/86eb35ee-06c8-451e-8bb2-4da95c574a23-ba_kam_te_cacada_thumb01.jpeg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/ba-kam-te-cacada",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:filha-da-ilha-2",
+    "source": "itaucultural",
+    "name": "Filha da ilha",
+    "year": null,
+    "director": "Vitória Real",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://cdn.itauculturalplay.com.br/public/uploads/2026-11-12/82970c68-158f-46b0-b155-2b159b34d094-filha_da_ilha_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/filha-da-ilha-2",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:ginga-com-tapioca",
+    "source": "itaucultural",
+    "name": "Ginga com tapioca",
+    "year": null,
+    "director": "Paprika, Myrella Amaro",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/58eb7970-7f39-4efd-8ad7-ef9e78bb4cf6-ginga_com_tapioca_thumb01.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/ginga-com-tapioca",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:mariposa",
+    "source": "itaucultural",
+    "name": "Mariposa",
+    "year": null,
+    "director": "Alexandre Américo, Pedro Vitor",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/119144f3-1ebd-4437-9ab5-8d4c3563c868-mariposa_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/mariposa",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:me-okrepoxrnhti",
+    "source": "itaucultural",
+    "name": "Mẽ õkrepôxrῦnhti",
+    "year": null,
+    "director": "Oscar Wanhmẽ Apinajé, Diogo Goltara, Odilon Rodrigues",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/7e885096-c321-4dc4-b4a2-559f9c5bf5ef-me_okrepoxrunhti_thumb01.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/me-okrepoxrnhti",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:na-pisada-da-vovo",
+    "source": "itaucultural",
+    "name": "Na pisada de vovó",
+    "year": null,
+    "director": "Isabel Casimira Gasparino, Fernanda de Oliveira, Leandro César, Marco Antonio Gonçalves",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/49130320-8730-4284-9b42-d5cf00cf5671-na_pisada_de_vovo_thumb01.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/na-pisada-da-vovo",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:o-reduto",
+    "source": "itaucultural",
+    "name": "O reduto",
+    "year": null,
+    "director": "Julia Donati",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-05/a81da053-8bb3-4b82-be54-8007b14aed6b-o_reduto_thumb02.jpg",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/o-reduto",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
+    "id": "acervocult:itaucultural:pyka-terra",
+    "source": "itaucultural",
+    "name": "Pyka | Terra",
+    "year": null,
+    "director": "Po Yre Mekragnotire",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "poster": "https://d2op5d7x846v9q.cloudfront.net/public/uploads/2026-11-12/260d42a4-a45d-4591-86bd-060cc17d00bd-pyka_terra_thumb01.png",
+    "source_url": "https://www.itauculturalplay.com.br/content/movies/pyka-terra",
+    "enrich_status": "unmatched",
+    "first_seen": "2026-11-30T06:27:24.396Z",
+    "last_seen": "2026-11-30T06:27:24.396Z"
+  },
+  {
     "id": "acervocult:itaucultural:tiao-personal-dancer-2",
     "source": "itaucultural",
     "name": "Tião personal dancer",
@@ -12,7 +288,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tiao-personal-dancer-2",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:dona-beatriz-nsimba-vita",
@@ -27,7 +303,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/dona-beatriz-nsimba-vita",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -44,7 +320,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/um-filme-para-beatrice",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -61,7 +337,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/pirenopolynda",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-ultima-valsa",
@@ -76,7 +352,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-ultima-valsa",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": false,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -93,7 +369,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/diga-meu-nome",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -110,7 +386,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/babenco-alguem-tem-que-ouvir-o-coracao-e-dizer-parou",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -127,7 +403,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/filme-ilha",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -144,7 +420,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/meu-amigo-hindu",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -161,7 +437,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/coracao-iluminado",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -178,7 +454,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/pixote-a-lei-do-mais-fraco",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -195,7 +471,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lucio-flavio-o-passageiro-da-agonia",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -212,7 +488,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-rei-da-noite",
     "enrich_status": "matched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-23T06:28:34.508Z"
   },
@@ -229,7 +505,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-passado",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:travessia-2",
@@ -244,7 +520,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/travessia-2",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-23T06:28:34.503Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-perdicao-de-lazaro",
@@ -543,7 +819,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-bola-magica",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-casa-dos-bonecos-magicos",
@@ -558,7 +834,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-casa-dos-bonecos-magicos",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-chave-dourada",
@@ -573,7 +849,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-chave-dourada",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-lenda-que-escapa",
@@ -588,7 +864,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-lenda-que-escapa",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-revolta-dos-macacos",
@@ -603,7 +879,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-revolta-dos-macacos",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:agbogbloshie",
@@ -618,7 +894,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/agbogbloshie",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:arnaldo-teve-uma-ideia",
@@ -633,7 +909,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/arnaldo-teve-uma-ideia",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:centelha",
@@ -648,7 +924,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/centelha",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:invasao-em-minas-gerais",
@@ -663,7 +939,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/invasao-em-minas-gerais",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:monstros",
@@ -678,7 +954,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/monstros",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:o-ecodespertar-um-chamado-a-natureza",
@@ -693,7 +969,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-ecodespertar-um-chamado-a-natureza",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:peso-do-silencio",
@@ -708,7 +984,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/peso-do-silencio",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:quando-o-circo-esta-na-cidade",
@@ -723,7 +999,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/quando-o-circo-esta-na-cidade",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:sinuca-de-bico",
@@ -738,7 +1014,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sinuca-de-bico",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:tudo-depois-do-corta",
@@ -753,7 +1029,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tudo-depois-do-corta",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-09T16:44:02.137Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:as-boas-maneiras",
@@ -768,7 +1044,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/as-boas-maneiras",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:28:08.882Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:28:13.071Z"
   },
@@ -785,7 +1061,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/margarida-sempre-viva",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:28:08.882Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:santo-e-jesus-metalurgicos",
@@ -800,7 +1076,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/santo-e-jesus-metalurgicos",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:28:08.882Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:28:13.071Z"
   },
@@ -817,7 +1093,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/eunice-clarice-thereza",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:28:08.882Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:28:13.071Z"
   },
@@ -1123,7 +1399,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/duna-filme",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-12T14:04:58.438Z",
-    "last_seen": "2026-10-26T06:28:03.047Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:kagpo-jo-a-origem",
@@ -1273,7 +1549,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/claudia-andujar-cosmovisao",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-05T13:14:17.577Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:curandeiras",
@@ -1288,7 +1564,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/curandeiras",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-05T13:14:17.577Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:ela-elu",
@@ -1303,7 +1579,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ela-elu",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-05T13:14:17.577Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:de-volta-ao-comeco",
@@ -1502,7 +1778,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-lexico-de-solange-pessoa",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-28T12:47:05.536Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:tarde-dentro-da-tarde",
@@ -1748,7 +2024,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/abracos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:canto-das-areias",
@@ -1763,7 +2039,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/canto-das-areias",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:concerto-de-quintal",
@@ -1778,7 +2054,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/concerto-de-quintal",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:entre-as-nuvens",
@@ -1793,7 +2069,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/entre-as-nuvens",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:eu-e-meu-avo-nihonjin",
@@ -1808,7 +2084,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/eu-e-meu-avo-nihonjin",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -1825,7 +2101,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/eu-e-o-boi-o-boi-e-eu",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:maira-porongyta-o-aviso-do-ceu",
@@ -1840,7 +2116,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/maira-porongyta-o-aviso-do-ceu",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:maremoto",
@@ -1855,7 +2131,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/maremoto",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:o-jardim-magico",
@@ -1870,7 +2146,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-jardim-magico",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:phoenix-club",
@@ -1885,7 +2161,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/phoenix-club",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -1917,7 +2193,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tsuru",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-menina-e-o-pote",
@@ -1932,7 +2208,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-menina-e-o-pote",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -1949,7 +2225,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ainda-escuto-o-ceu-embaixo-dagua-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:brasiliana-o-musical-negro-que-apresentou-o-brasil-ao-mundo",
@@ -1964,7 +2240,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/brasiliana-o-musical-negro-que-apresentou-o-brasil-ao-mundo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:cavalo-marinho",
@@ -1994,7 +2270,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/depois-deste-desterro",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2011,7 +2287,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/joao-de-una-tem-um-boi",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:memorias-de-um-esclerosado",
@@ -2026,7 +2302,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/memorias-de-um-esclerosado",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2043,7 +2319,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mexeu-comigo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:nhande",
@@ -2058,7 +2334,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/nhande",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:o-lado-de-fora-fica-aqui-dentro",
@@ -2073,7 +2349,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-lado-de-fora-fica-aqui-dentro",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:pioinc",
@@ -2088,7 +2364,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/pioinc",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:filme-pupa",
@@ -2103,7 +2379,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/filme-pupa",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:queimando-por-dentro",
@@ -2118,7 +2394,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/queimando-por-dentro",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2135,7 +2411,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/serao",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2152,7 +2428,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/waapa-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-alegria-e-a-prova-dos-nove",
@@ -2184,7 +2460,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-sua-aura-e-azul-arthur-bispo-do-rosario",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:arruma-um-pessoal-pra-gente-botar-uma-macumba-num-disco",
@@ -2199,7 +2475,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/arruma-um-pessoal-pra-gente-botar-uma-macumba-num-disco",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:as-linhas-da-minha-mao",
@@ -2214,7 +2490,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/as-linhas-da-minha-mao",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2246,7 +2522,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/contos-mirabolantes-o-olho-do-mapinguari",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:curacanga",
@@ -2261,7 +2537,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/curacanga",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:engole-o-choro",
@@ -2276,7 +2552,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/engole-o-choro",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:estranho-caminho",
@@ -2291,7 +2567,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/estranho-caminho",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2308,14 +2584,14 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/jussara",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:lulina-e-a-lua",
     "source": "itaucultural",
     "name": "Lulina e a Lua",
     "year": 2023,
-    "director": "Alois Di Leo, Marcus Vinicius Vasconcelos",
+    "director": "Marcus Vinicius Vasconcelos, Alois Di Leo",
     "type": "movie",
     "imdb_id": null,
     "tmdb_id": 1257668,
@@ -2323,7 +2599,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lulina-e-a-lua",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:mareu",
@@ -2353,7 +2629,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/moventes",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2370,7 +2646,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-som-da-pele",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:o-sonho-de-clarice",
@@ -2385,7 +2661,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-sonho-de-clarice",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:peixe-vivo",
@@ -2400,7 +2676,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/peixe-vivo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:ramal",
@@ -2447,7 +2723,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/teca-e-tuti",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2464,7 +2740,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/yuri-u-xeatima-the-a-pesca-com-timbo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-menina-e-o-mar",
@@ -2494,7 +2770,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/aguas-que-me-tocam",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:down-quixote",
@@ -2526,7 +2802,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ela-mora-logo-ali",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:mulher-vestida-de-sol",
@@ -2541,7 +2817,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mulher-vestida-de-sol",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "aliases": [
       "acervocult:itaucultural:mulher-vestida-de-sol-2"
     ],
@@ -2561,7 +2837,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/thue-pihi-kuuwi-uma-mulher-pensando",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:uyra-a-retomada-da-floresta",
@@ -2576,7 +2852,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/uyra-a-retomada-da-floresta",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2610,7 +2886,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lithipokoroda",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:os-primeiros-soldados",
@@ -2625,7 +2901,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/os-primeiros-soldados",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2642,7 +2918,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sars-cov2-o-tempo-da-pandemia",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2676,7 +2952,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/cabeca-de-nego",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2727,7 +3003,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mestre-pastinha-rei-da-capoeira",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:meu-nome-e-bagda",
@@ -2759,7 +3035,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/napo-film",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2776,7 +3052,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/para-onde-voam-as-feiticeiras",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2793,7 +3069,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/perifericu",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2827,7 +3103,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/apneia",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:dorival-caymmi-um-homem-de-afetos-3",
@@ -2842,7 +3118,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/dorival-caymmi-um-homem-de-afetos-3",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2876,7 +3152,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/irmandade-da-boa-morte",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:matanag-a-encantada",
@@ -2891,7 +3167,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/matanag-a-encantada",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:negrum3-3",
@@ -2957,7 +3233,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/transamazonia",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -2974,7 +3250,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/vivi-lobo-e-o-quarto-magico",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:chuva-e-cantoria-na-aldeia-dos-mortos",
@@ -2989,7 +3265,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/chuva-e-cantoria-na-aldeia-dos-mortos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3023,7 +3299,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/empate",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:fabiana",
@@ -3038,7 +3314,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/fabiana",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3070,7 +3346,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/majur",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3087,7 +3363,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-ceu-dos-indios-desana-e-tuiuca",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:o-malabarista",
@@ -3102,7 +3378,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-malabarista",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:poesia-azeviche",
@@ -3117,7 +3393,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/poesia-azeviche",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:rasga-coracao",
@@ -3166,7 +3442,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/cafe-com-canela",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3200,7 +3476,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lingua-e-territorio1",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-paixao-de-jl",
@@ -3215,7 +3491,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-paixao-de-jl",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3249,7 +3525,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/deixa-na-regua",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3266,7 +3542,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/divinas-divas",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3283,7 +3559,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/krenak",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:la-do-alto",
@@ -3315,7 +3591,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mae-so-ha-uma",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3349,7 +3625,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/das-raizes-as-pontas",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:territorio-do-brincar",
@@ -3364,7 +3640,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/territorio-do-brincar",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3381,7 +3657,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/dominguinhos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3398,7 +3674,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/hoje-eu-quero-voltar-sozinho",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3415,7 +3691,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-dia-de-jerusa",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3432,7 +3708,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/acalanto",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3449,7 +3725,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/jards",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3466,7 +3742,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ouvir-o-rio",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3483,7 +3759,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-batalha-do-passinho-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3500,7 +3776,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/leonilson-sob-o-peso-dos-meus-amores",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3517,7 +3793,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/assim-e-se-lhe-parece",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:daquele-instante-em-diante",
@@ -3532,7 +3808,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/daquele-instante-em-diante",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3549,7 +3825,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/diario-de-uma-busca",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3566,7 +3842,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/evoe-retrato-de-um-antropofago",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3583,7 +3859,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ex-isto",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3617,7 +3893,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/eu-nao-quero-voltar-sozinho",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3668,7 +3944,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/falsa-loura",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3685,7 +3961,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/serras-da-desordem",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3702,7 +3978,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/bens-confiscados",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3719,7 +3995,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/carandiru-3",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3736,7 +4012,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/garotas-do-abc",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3753,7 +4029,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-homem-que-copiava",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3770,7 +4046,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mademoiselle-cinema-3",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:alma-corsaria",
@@ -3785,7 +4061,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/alma-corsaria",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3802,7 +4078,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/barbosa",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3819,7 +4095,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/jubiaba",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3853,7 +4129,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sargento-getulio",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3870,7 +4146,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/eles-nao-usam-black-tie",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3887,7 +4163,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/partido-alto",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3904,7 +4180,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lilian-m-confissoes-amorosas",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3955,7 +4231,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-menino-e-o-vento",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -3972,7 +4248,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/proezas-de-satanas-na-vila-de-leva-e-traz",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4006,7 +4282,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/os-fuzis",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4023,7 +4299,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tristeza-do-jeca",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4040,7 +4316,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/rio-zona-norte",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4057,7 +4333,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/matar-ou-correr",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4074,7 +4350,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/carnaval-atlantida",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4091,7 +4367,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sai-da-frente-mazzaropi",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4108,7 +4384,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tambem-somos-irmaos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4125,7 +4401,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/limite",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4172,7 +4448,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/apoptosis",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:ava-yvy-vera",
@@ -4187,7 +4463,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ava-yvy-vera",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:bimi-shu-ikaya",
@@ -4232,7 +4508,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/carlos-zilio-uma-retrospectiva-de-60-anos-de-criacao-a-querela-do-brasil",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:carne",
@@ -4247,7 +4523,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/carne",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:chuva",
@@ -4277,7 +4553,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/dasilva-daselva",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:disque-quilombola",
@@ -4292,7 +4568,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/disque-quilombola",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:djaexaa-pora-um-olhar-para-o-futuro",
@@ -4322,7 +4598,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/estrela-azul-mae-stella",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:filme-paraler",
@@ -4337,7 +4613,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/filme-paraler",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:giramundo-documentario",
@@ -4352,7 +4628,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/giramundo-documentario",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:jaime-sodre-e-o-carnaval-negro-da-bahia",
@@ -4367,7 +4643,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/jaime-sodre-e-o-carnaval-negro-da-bahia",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:lagrimar",
@@ -4382,7 +4658,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/lagrimar",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:mari-hi-a-arvore-do-sonho",
@@ -4427,7 +4703,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mekukradja-territorios-chao-e-afeto-lar-do-suficiente",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:mekukradja-territorios-chao-e-afeto",
@@ -4442,7 +4718,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mekukradja-territorios-chao-e-afeto",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:mestre-moa-presente",
@@ -4457,7 +4733,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mestre-moa-presente",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:min-e-as-maozinhas-cores-sumiram",
@@ -4487,7 +4763,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/murure",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:museu-da-mare-experiencias-educativas-em-museus-comunitarios",
@@ -4502,7 +4778,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/museu-da-mare-experiencias-educativas-em-museus-comunitarios",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:narrativas-quase-centenarias-um-seculo-de-agora",
@@ -4517,7 +4793,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/narrativas-quase-centenarias-um-seculo-de-agora",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:oriki-visual-a-arte-de-mestre-didi",
@@ -4532,7 +4808,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/oriki-visual-a-arte-de-mestre-didi",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:ouca-me",
@@ -4547,7 +4823,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/ouca-me",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:patxoha-a-lingua-de-guerreiros",
@@ -4562,7 +4838,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/patxoha-a-lingua-de-guerreiros",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:quem-foi-arthur-bispo-do-rosario",
@@ -4577,7 +4853,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/quem-foi-arthur-bispo-do-rosario",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:quintal",
@@ -4607,7 +4883,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/reformatorio-krenak",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:sandra-cinto-tudo-esta-em-movimento-3",
@@ -4622,7 +4898,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sandra-cinto-tudo-esta-em-movimento-3",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:sentidos-do-fio",
@@ -4652,7 +4928,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/solitude",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:tailor",
@@ -4667,7 +4943,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tailor",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:terreiros-do-brincar",
@@ -4682,7 +4958,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/terreiros-do-brincar",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:transviar",
@@ -4712,7 +4988,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/travessia",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:trilha-da-lagoa-seca",
@@ -4727,7 +5003,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/trilha-da-lagoa-seca",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:tu-oro",
@@ -4742,7 +5018,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tu-oro",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:tunga-magnetico-o-que-nao-se-ve",
@@ -4757,7 +5033,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tunga-magnetico-o-que-nao-se-ve",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:utopia",
@@ -4772,7 +5048,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/utopia",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:yamiyxop-os-espiritos-guerreiros",
@@ -4787,7 +5063,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/yamiyxop-os-espiritos-guerreiros",
     "enrich_status": "unmatched",
     "first_seen": "2026-09-19T04:09:48.827Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:america-do-sol",
@@ -4802,7 +5078,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/america-do-sol",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:artacho-jurado-sinfonia-de-um-arquiteto-2",
@@ -4817,7 +5093,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/artacho-jurado-sinfonia-de-um-arquiteto-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4849,7 +5125,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/do-colo-da-terra",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:misterios-do-nixipae",
@@ -4864,7 +5140,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/misterios-do-nixipae",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:javyju",
@@ -4879,7 +5155,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/javyju",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:liberdade-sem-conduta",
@@ -4894,7 +5170,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/liberdade-sem-conduta",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:castanho",
@@ -4909,7 +5185,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/castanho",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:incompativel-com-a-vida",
@@ -4924,7 +5200,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/incompativel-com-a-vida",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4941,7 +5217,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/saudosa-maloca",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4975,7 +5251,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/mato-seco-em-chamas",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -4992,7 +5268,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/aquilo-que-eu-nunca-perdi",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5043,7 +5319,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/espero-tua-revolta-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5060,7 +5336,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/almofadas-de-penas",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5111,7 +5387,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-jabuti-e-a-anta",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5128,7 +5404,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/orun-aiye-a-criacao-do-mundo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:branco-sai-preto-fica",
@@ -5143,7 +5419,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/branco-sai-preto-fica",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5177,7 +5453,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/no-devagar-depressa-dos-tempos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5194,7 +5470,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/tao-longe-e-aqui",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5211,7 +5487,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/uma-historia-de-amor-e-furia",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5228,7 +5504,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/trabalhar-cansa",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5245,7 +5521,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/cartola-musica-para-os-olhos-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5262,7 +5538,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/saneamento-basico",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5279,7 +5555,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/durval-discos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5296,7 +5572,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-negacao-do-brasil",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5347,7 +5623,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/amor-maldito",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5364,7 +5640,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/cabra-marcado-para-morrer",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5381,7 +5657,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/guerra-conjugal-2",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5398,7 +5674,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/alma-no-olho",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5415,7 +5691,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sao-bernardo",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5466,7 +5742,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/copacabana-mon-amour",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5517,7 +5793,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-mulher-de-todos",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5551,7 +5827,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/juventude-e-ternura",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5568,7 +5844,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/o-bandido-da-luz-vermelha",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5602,7 +5878,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/carnaval-barra-limpa",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5636,7 +5912,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/sao-paulo-sociedade-anonima",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5653,7 +5929,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/assalto-ao-trem-pagador",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5670,7 +5946,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-grande-feira",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z",
+    "last_seen": "2026-11-30T06:27:24.396Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-13T20:52:10.560Z"
   },
@@ -5687,7 +5963,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/resistencia-2",
     "enrich_status": "pending",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-criacao-da-bienal",
@@ -5702,7 +5978,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-criacao-da-bienal",
     "enrich_status": "pending",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:a-margem",
@@ -5717,7 +5993,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/a-margem",
     "enrich_status": "pending",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:karaiw-a-e-wa",
@@ -5762,7 +6038,7 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/origem-da-noite",
     "enrich_status": "matched",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   },
   {
     "id": "acervocult:itaucultural:patio",
@@ -5777,6 +6053,6 @@
     "source_url": "https://www.itauculturalplay.com.br/content/movies/patio",
     "enrich_status": "pending",
     "first_seen": "2026-09-19T01:59:33.572Z",
-    "last_seen": "2026-11-23T06:28:34.503Z"
+    "last_seen": "2026-11-30T06:27:24.396Z"
   }
 ]
