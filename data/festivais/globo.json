@@ -2,7 +2,7 @@
   "id": "globo",
   "label": "Globo de Ouro",
   "kind": "award",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -1074,6 +1074,28 @@
           ],
           "key": "t:the-mel-robbins-podcast",
           "first_seen": "2026-10-15T07:00:33.304Z"
+        },
+        {
+          "name": "Sentimental Value",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Inga Ibsdotter Lilleaas",
+            "as Agnes Borg Pettersen"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:sentimental-value",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },

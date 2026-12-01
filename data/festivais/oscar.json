@@ -2,7 +2,7 @@
   "id": "oscar",
   "label": "Oscar",
   "kind": "award",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -1358,6 +1358,28 @@
           ],
           "key": "tt21103218",
           "first_seen": "2026-09-28T11:26:30.375Z"
+        },
+        {
+          "name": "Sentimental Value",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Inga Ibsdotter Lilleaas",
+            "as Agnes Borg Pettersen"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-actress-in-a-supporting-role",
+              "label": "Best Actress in a Supporting Role",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:sentimental-value",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },

@@ -2,7 +2,7 @@
   "id": "efa",
   "label": "Prêmios do Cinema Europeu (EFA)",
   "kind": "award",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -344,7 +344,7 @@
           ],
           "people": [],
           "imdb_id": "tt43704405",
-          "wikidata_id": null,
+          "wikidata_id": "Q141458102",
           "type": "movie",
           "categories": [
             {
@@ -935,6 +935,11 @@
               "id": "nominations",
               "label": "Nominations",
               "result": "nominee"
+            },
+            {
+              "id": "lux-audience-award",
+              "label": "LUX Audience Award",
+              "result": "nominee"
             }
           ],
           "key": "tt37304295",
@@ -1049,6 +1054,11 @@
             {
               "id": "fiction",
               "label": "Fiction",
+              "result": "nominee"
+            },
+            {
+              "id": "lux-audience-award",
+              "label": "LUX Audience Award",
               "result": "nominee"
             }
           ],
@@ -1450,10 +1460,12 @@
           "name": "The Guest",
           "original_name": "Gæsten",
           "year": 2026,
-          "director": [],
+          "director": [
+            "Mads Mengel"
+          ],
           "people": [],
           "imdb_id": "tt39378214",
-          "wikidata_id": null,
+          "wikidata_id": "Q141893800",
           "type": "movie",
           "categories": [
             {
@@ -1816,9 +1828,11 @@
           "name": "God Is Shy",
           "original_name": "Dieu est timide",
           "year": 2025,
-          "director": [],
+          "director": [
+            "Jocelyn Charles"
+          ],
           "imdb_id": "tt37675860",
-          "wikidata_id": null,
+          "wikidata_id": "Q140401473",
           "type": "short",
           "categories": [
             {
@@ -1904,6 +1918,66 @@
           ],
           "key": "tt37505140",
           "first_seen": "2026-11-16T10:52:36.918Z"
+        },
+        {
+          "name": "All of a Sudden",
+          "original_name": "Soudain",
+          "year": 2026,
+          "director": [
+            "Ryūsuke Hamaguchi"
+          ],
+          "imdb_id": "tt36834996",
+          "wikidata_id": "Q137946980",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "lux-audience-award",
+              "label": "LUX Audience Award",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36834996",
+          "first_seen": "2026-12-01T07:00:25.824Z"
+        },
+        {
+          "name": "Calle Málaga",
+          "original_name": "Calle Málaga",
+          "year": 2025,
+          "director": [
+            "Maryam Touzani"
+          ],
+          "imdb_id": "tt32429174",
+          "wikidata_id": "Q135438796",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "lux-audience-award",
+              "label": "LUX Audience Award",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32429174",
+          "first_seen": "2026-12-01T07:00:25.824Z"
+        },
+        {
+          "name": "A Year of School",
+          "original_name": "Un anno di scuola",
+          "year": 2025,
+          "director": [
+            "Laura Samani"
+          ],
+          "imdb_id": "tt31778123",
+          "wikidata_id": "Q136238988",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "lux-audience-award",
+              "label": "LUX Audience Award",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt31778123",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },

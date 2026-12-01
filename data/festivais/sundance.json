@@ -2,7 +2,7 @@
   "id": "sundance",
   "label": "Sundance",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -1039,6 +1039,11 @@
               "id": "premieres",
               "label": "Premieres",
               "result": "selected"
+            },
+            {
+              "id": "acquisitions",
+              "label": "Acquisitions",
+              "result": "selected"
             }
           ],
           "key": "tt38579505",
@@ -1058,6 +1063,11 @@
             {
               "id": "premieres",
               "label": "Premieres",
+              "result": "selected"
+            },
+            {
+              "id": "acquisitions",
+              "label": "Acquisitions",
               "result": "selected"
             }
           ],
@@ -2620,7 +2630,7 @@
             "Kelly McCormack"
           ],
           "imdb_id": "tt39188809",
-          "wikidata_id": null,
+          "wikidata_id": "Q142179053",
           "type": "short",
           "categories": [
             {
@@ -2725,7 +2735,7 @@
             "Gabriela Ortega"
           ],
           "imdb_id": "tt39188807",
-          "wikidata_id": null,
+          "wikidata_id": "Q142248104",
           "type": "short",
           "categories": [
             {
@@ -3007,7 +3017,7 @@
             "Stephen P. Neary"
           ],
           "imdb_id": "tt39183787",
-          "wikidata_id": null,
+          "wikidata_id": "Q141550097",
           "type": "short",
           "categories": [
             {

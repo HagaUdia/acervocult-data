@@ -382,7 +382,7 @@
     },
     "en:98th Academy Awards": {
       "year": 2026,
-      "revid": 1381253826
+      "revid": 1387984708
     },
     "en:99th Academy Awards": {
       "year": 2027
@@ -841,7 +841,7 @@
     },
     "en:2026 Cannes Film Festival": {
       "year": 2026,
-      "revid": 1385689499
+      "revid": 1388553889
     },
     "en:2009 Sundance Film Festival": {
       "year": 2009,
@@ -961,7 +961,7 @@
     },
     "en:2026 Sundance Film Festival": {
       "year": 2026,
-      "revid": 1385975029
+      "revid": 1388100517
     },
     "en:2025 Sundance Film Festival": {
       "year": 2025,
@@ -1013,7 +1013,7 @@
     },
     "en:2026 New York Film Festival": {
       "year": 2026,
-      "revid": 1379951036
+      "revid": 1388553124
     },
     "en:2024 New York Film Festival": {
       "year": 2024,
@@ -1037,7 +1037,7 @@
     },
     "en:2026 BFI London Film Festival": {
       "year": 2026,
-      "revid": 1385117389
+      "revid": 1388552597
     },
     "en:2023 BFI London Film Festival": {
       "year": 2023,
@@ -1057,7 +1057,7 @@
     },
     "en:2026 South by Southwest Film & TV Festival": {
       "year": 2026,
-      "revid": 1384854970
+      "revid": 1387505136
     },
     "en:2025 South by Southwest Film & TV Festival": {
       "year": 2025,
@@ -1141,7 +1141,7 @@
     },
     "fr:Festival international du film d'animation d'Annecy 2026": {
       "year": 2026,
-      "revid": 240674506
+      "revid": 241711314
     },
     "fr:Festival international du film d'animation d'Annecy 2025": {
       "year": 2025,
@@ -1149,7 +1149,7 @@
     },
     "en:2026 Annecy International Animation Film Festival": {
       "year": 2026,
-      "revid": 1384237932
+      "revid": 1387381718
     },
     "en:2025 Annecy International Animation Film Festival": {
       "year": 2025,
@@ -1197,7 +1197,7 @@
     },
     "en:13th Platino Awards": {
       "year": 2026,
-      "revid": 1381296043
+      "revid": 1388686885
     },
     "en:12th Platino Awards": {
       "year": 2025,
@@ -1329,7 +1329,7 @@
     },
     "en:31st Critics' Choice Awards": {
       "year": 2026,
-      "revid": 1381295826
+      "revid": 1388728539
     },
     "en:30th Critics' Choice Awards": {
       "year": 2025,
@@ -1845,7 +1845,7 @@
     },
     "en:51st César Awards": {
       "year": 2026,
-      "revid": 1381296000
+      "revid": 1388868830
     },
     "en:50th César Awards": {
       "year": 2025,
@@ -2145,7 +2145,7 @@
     },
     "en:76th Berlin International Film Festival": {
       "year": 2026,
-      "revid": 1381189779
+      "revid": 1388385203
     },
     "en:74th Berlin International Film Festival": {
       "year": 2024,
@@ -2793,7 +2793,7 @@
     },
     "en:83rd Venice International Film Festival": {
       "year": 2026,
-      "revid": 1383710083
+      "revid": 1386593724
     },
     "en:80th Venice International Film Festival": {
       "year": 2023,
@@ -3416,10 +3416,128 @@
     },
     "en:39th European Film Awards": {
       "year": 2026,
-      "revid": 1385990452
+      "revid": 1388702407
     },
     "en:2011 New York Film Festival": {
       "year": 2011
+    },
+    "en:60th Golden Globe Awards": {
+      "year": 2003
+    },
+    "en:55th Golden Globe Awards": {
+      "year": 1998
+    },
+    "en:48th Golden Globe Awards": {
+      "year": 1991
+    },
+    "en:58th Golden Globe Awards": {
+      "year": 2001
+    },
+    "en:20th Golden Globe Awards": {
+      "year": 1963
+    },
+    "en:51st Golden Globe Awards": {
+      "year": 1994
+    },
+    "en:79th Golden Globe Awards": {
+      "year": 2022
+    },
+    "en:54th Golden Globe Awards": {
+      "year": 1997
+    },
+    "en:44th Golden Globe Awards": {
+      "year": 1987
+    },
+    "en:24th Golden Globe Awards": {
+      "year": 1967
+    },
+    "en:30th Golden Globe Awards": {
+      "year": 1973
+    },
+    "en:40th Golden Globe Awards": {
+      "year": 1983
+    },
+    "en:50th Golden Globe Awards": {
+      "year": 1993
+    },
+    "en:28th Golden Globe Awards": {
+      "year": 1971
+    },
+    "en:27th Golden Globe Awards": {
+      "year": 1970
+    },
+    "en:36th Golden Globe Awards": {
+      "year": 1979
+    },
+    "en:78th Golden Globe Awards": {
+      "year": 2021
+    },
+    "en:74th Golden Globe Awards": {
+      "year": 2017
+    },
+    "en:26th Golden Globe Awards": {
+      "year": 1969
+    },
+    "en:8th Golden Globe Awards": {
+      "year": 1951
+    },
+    "en:47th Golden Globe Awards": {
+      "year": 1990
+    },
+    "en:34th Golden Globe Awards": {
+      "year": 1977
+    },
+    "en:11th Golden Globe Awards": {
+      "year": 1954
+    },
+    "en:42nd Golden Globe Awards": {
+      "year": 1985
+    },
+    "en:37th Golden Globe Awards": {
+      "year": 1980
+    },
+    "en:9th Golden Globe Awards": {
+      "year": 1952
+    },
+    "en:4th Golden Globe Awards": {
+      "year": 1947
+    },
+    "en:1st Golden Globe Awards": {
+      "year": 1944
+    },
+    "en:7th Golden Globe Awards": {
+      "year": 1950
+    },
+    "en:2nd Golden Globe Awards": {
+      "year": 1945
+    },
+    "en:10th Golden Globe Awards": {
+      "year": 1953
+    },
+    "en:5th Golden Globe Awards": {
+      "year": 1948
+    },
+    "en:12th Golden Globe Awards": {
+      "year": 1955
+    },
+    "en:80th Golden Globe Awards": {
+      "year": 2023
+    },
+    "en:25th Golden Globe Awards": {
+      "year": 1968
+    },
+    "en:6th Golden Globe Awards": {
+      "year": 1949
+    },
+    "en:82nd Golden Globe Awards": {
+      "year": 2025
+    },
+    "en:83rd Golden Globe Awards": {
+      "year": 2026,
+      "revid": 1388046452
+    },
+    "en:81st Golden Globe Awards": {
+      "year": 2024
     }
   },
   "sites": {

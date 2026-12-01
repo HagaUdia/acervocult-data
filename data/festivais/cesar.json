@@ -2,7 +2,7 @@
   "id": "cesar",
   "label": "César (França)",
   "kind": "award",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -952,12 +952,12 @@
         },
         {
           "name": "Fille de l’eau",
-          "original_name": null,
+          "original_name": "Fille de l'eau",
           "year": 2025,
           "director": [],
           "people": [],
           "imdb_id": "tt36724193",
-          "wikidata_id": null,
+          "wikidata_id": "Q142309133",
           "type": "short",
           "categories": [
             {
@@ -1263,6 +1263,24 @@
           ],
           "key": "tt32642156",
           "first_seen": "2026-09-28T11:26:30.375Z"
+        },
+        {
+          "name": "Big Boys Don’t Cry",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt35397068",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-fiction-short-film",
+              "label": "Best Fiction Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35397068",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },

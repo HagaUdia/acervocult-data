@@ -2,7 +2,7 @@
   "id": "veneza",
   "label": "Veneza",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -707,7 +707,7 @@
             "Tristan Séguéla"
           ],
           "imdb_id": "tt39453578",
-          "wikidata_id": null,
+          "wikidata_id": "Q140696036",
           "type": "movie",
           "categories": [
             {
@@ -1040,7 +1040,7 @@
           ],
           "people": [],
           "imdb_id": "tt43704405",
-          "wikidata_id": null,
+          "wikidata_id": "Q141458102",
           "type": "movie",
           "categories": [
             {

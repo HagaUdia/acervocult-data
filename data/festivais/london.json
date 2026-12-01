@@ -2,7 +2,7 @@
   "id": "london",
   "label": "BFI London Film Festival",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -1824,7 +1824,7 @@
             "Dario Russo"
           ],
           "imdb_id": "tt12525406",
-          "wikidata_id": null,
+          "wikidata_id": "Q136469247",
           "type": "movie",
           "categories": [
             {
@@ -2391,7 +2391,7 @@
             "Banjong Pisanthanakun"
           ],
           "imdb_id": "tt36948856",
-          "wikidata_id": null,
+          "wikidata_id": "Q142083981",
           "type": "movie",
           "categories": [
             {

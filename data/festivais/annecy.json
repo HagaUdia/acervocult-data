@@ -2,7 +2,7 @@
   "id": "annecy",
   "label": "Annecy",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -18,7 +18,7 @@
             "Sébastien Laudenbach"
           ],
           "imdb_id": "tt29034109",
-          "wikidata_id": null,
+          "wikidata_id": "Q141781336",
           "type": "movie",
           "categories": [
             {
@@ -922,7 +922,7 @@
             "Sandra Desmazières"
           ],
           "imdb_id": "tt36724193",
-          "wikidata_id": null,
+          "wikidata_id": "Q142309133",
           "type": "short",
           "categories": [
             {
@@ -2460,6 +2460,11 @@
               "id": "midnight-shorts",
               "label": "Midnight Shorts",
               "result": "selected"
+            },
+            {
+              "id": "midnight-specials",
+              "label": "Midnight Specials",
+              "result": "selected"
             }
           ],
           "key": "tt39674675",
@@ -2953,6 +2958,16 @@
             {
               "id": "premio-films-de-television-et-de-commande",
               "label": "Prêmio: Films de télévision et de commande",
+              "result": "winner"
+            },
+            {
+              "id": "television",
+              "label": "Television",
+              "result": "selected"
+            },
+            {
+              "id": "premio-jury-award-for-a-tv-special",
+              "label": "Prêmio: Jury Award for a TV Special",
               "result": "winner"
             }
           ],
@@ -5677,17 +5692,24 @@
           "name": "Samurai Ballerina : L'Étoile de Paris en fleur",
           "original_name": null,
           "year": 2026,
-          "director": [],
+          "director": [
+            "Gorō Taniguchi"
+          ],
           "people": [
             "Gorō Taniguchi"
           ],
           "imdb_id": "tt37874634",
-          "wikidata_id": null,
+          "wikidata_id": "Q135668443",
           "type": "movie",
           "categories": [
             {
               "id": "annecy-presente",
               "label": "Annecy Présente",
+              "result": "selected"
+            },
+            {
+              "id": "annecy-presents",
+              "label": "Annecy Presents",
               "result": "selected"
             }
           ],
@@ -6870,6 +6892,16 @@
             {
               "id": "premio-films-de-fin-detudes",
               "label": "Prêmio: Films de fin d'études",
+              "result": "winner"
+            },
+            {
+              "id": "graduation-films",
+              "label": "Graduation Films",
+              "result": "selected"
+            },
+            {
+              "id": "premio-lotte-reiniger-award",
+              "label": "Prêmio: Lotte Reiniger Award",
               "result": "winner"
             }
           ],
@@ -10445,6 +10477,60 @@
           ],
           "key": "t:girl-in-the-clouds",
           "first_seen": "2026-11-16T10:52:36.918Z"
+        },
+        {
+          "name": "Babyface",
+          "original_name": null,
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt32793597",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "wtf",
+              "label": "WTF",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32793597",
+          "first_seen": "2026-12-01T07:00:25.824Z"
+        },
+        {
+          "name": "Broken Promises",
+          "original_name": null,
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt27703739",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "films-de-commande",
+              "label": "Films de commande",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27703739",
+          "first_seen": "2026-12-01T07:00:25.824Z"
+        },
+        {
+          "name": "The Phoenix",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34686694",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "films-de-commande",
+              "label": "Films de commande",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34686694",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },

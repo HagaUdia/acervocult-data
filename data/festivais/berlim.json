@@ -2,7 +2,7 @@
   "id": "berlim",
   "label": "Berlim",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-01T07:00:25.824Z",
   "editions": [
     {
       "year": 2026,
@@ -5811,6 +5811,24 @@
           ],
           "key": "tt29512008",
           "first_seen": "2026-11-01T07:00:52.865Z"
+        },
+        {
+          "name": "An Accident",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39762180",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "short-film-competition",
+              "label": "Short Film Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39762180",
+          "first_seen": "2026-12-01T07:00:25.824Z"
         }
       ]
     },
