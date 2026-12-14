@@ -1,6 +1,733 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-14T06:01:01.250Z",
+      "finishedAt": "2026-12-14T06:46:37.682Z",
+      "only": null,
+      "results": [
+        {
+          "source": "belasartes",
+          "label": "[C] Belas Artes à La Carte",
+          "method": "tmdb-provedor",
+          "primary": "api-descoberta",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "api-descoberta",
+              "count": 0,
+              "ms": 6,
+              "error": "sem API descoberta — preencha \"belasartes\" em collector/sources/_apis-descobertas.json (ver _apis-descobertas.md)"
+            },
+            {
+              "method": "tmdb-provedor",
+              "count": 614,
+              "ms": 7846,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 614,
+            "validos": 614,
+            "revisao": 1,
+            "novos": 53,
+            "atualizados": 561,
+            "completados": 1,
+            "total": 664,
+            "no_catalogo": 645,
+            "capas_sem_metahub": 4,
+            "capas_conferidas": 54,
+            "tmdb_matched": 614,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 35773
+        },
+        {
+          "source": "filmicca",
+          "label": "[C] Filmicca",
+          "method": "ssr-magine + tmdb-provedor",
+          "primary": "api-descoberta",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "api-descoberta",
+              "count": 0,
+              "ms": 1,
+              "error": "sem API descoberta — preencha \"filmicca\" em collector/sources/_apis-descobertas.json (ver _apis-descobertas.md)"
+            },
+            {
+              "method": "ssr-magine",
+              "count": 106,
+              "ms": 8791,
+              "error": null
+            },
+            {
+              "method": "tmdb-provedor",
+              "count": 653,
+              "ms": 7325,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 759,
+            "validos": 759,
+            "revisao": 0,
+            "novos": 3,
+            "atualizados": 619,
+            "completados": 5,
+            "total": 819,
+            "no_catalogo": 639,
+            "capas_sem_metahub": 2,
+            "capas_conferidas": 1,
+            "tmdb_matched": 746,
+            "tmdb_unmatched": 13
+          },
+          "warnings": [],
+          "ms": 45635
+        },
+        {
+          "source": "reservaimovision",
+          "label": "[C] Reserva Imovision",
+          "method": "sitemap+fichas + tmdb-provedor",
+          "primary": "sitemap+fichas",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "sitemap+fichas",
+              "count": 742,
+              "ms": 1493298,
+              "error": null
+            },
+            {
+              "method": "api-descoberta",
+              "count": 0,
+              "ms": 1,
+              "error": "sem API descoberta — preencha \"reservaimovision\" em collector/sources/_apis-descobertas.json (ver _apis-descobertas.md)"
+            },
+            {
+              "method": "tmdb-provedor",
+              "count": 199,
+              "ms": 2613,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 941,
+            "validos": 683,
+            "revisao": 281,
+            "novos": 2,
+            "atualizados": 545,
+            "completados": 1,
+            "total": 550,
+            "no_catalogo": 533,
+            "capas_sem_metahub": 2,
+            "capas_conferidas": 2,
+            "tmdb_matched": 680,
+            "tmdb_unmatched": 261
+          },
+          "warnings": [],
+          "ms": 1546854
+        },
+        {
+          "source": "telabrasil",
+          "label": "[C] Tela Brasil",
+          "method": null,
+          "primary": "carga-manual",
+          "status": "sem-dados",
+          "attempts": [
+            {
+              "method": "carga-manual",
+              "count": 0,
+              "ms": 1,
+              "error": "sem carga manual — peça a relação de obras pelo Fala.BR e grave em data/_manual/telabrasil.csv"
+            }
+          ],
+          "stats": {
+            "coletados": 0,
+            "acervo": 0
+          },
+          "warnings": [],
+          "ms": 7
+        },
+        {
+          "source": "itaucultural",
+          "label": "[C] Itaú Cultural",
+          "method": "browser+colecoes",
+          "primary": "browser+colecoes",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "browser+colecoes",
+              "count": 229,
+              "ms": 50238,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 229,
+            "validos": 229,
+            "revisao": 0,
+            "novos": 1,
+            "atualizados": 227,
+            "completados": 4,
+            "total": 389,
+            "no_catalogo": 170,
+            "capas_sem_metahub": 1,
+            "capas_conferidas": 0,
+            "tmdb_matched": 172,
+            "tmdb_unmatched": 57
+          },
+          "warnings": [],
+          "ms": 75807
+        },
+        {
+          "source": "oldflix",
+          "label": "[C] Oldflix",
+          "method": "tmdb-provedor",
+          "primary": "tmdb-provedor",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "tmdb-provedor",
+              "count": 868,
+              "ms": 8932,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 868,
+            "validos": 867,
+            "revisao": 1,
+            "novos": 0,
+            "atualizados": 867,
+            "completados": 1,
+            "total": 868,
+            "no_catalogo": 847,
+            "capas_sem_metahub": 6,
+            "capas_conferidas": 0,
+            "tmdb_matched": 868,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 20849
+        },
+        {
+          "source": "libreflix",
+          "label": "[C] Libreflix",
+          "method": "listagens+fichas",
+          "primary": "listagens+fichas",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "listagens+fichas",
+              "count": 160,
+              "ms": 471743,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 160,
+            "validos": 160,
+            "revisao": 0,
+            "novos": 0,
+            "atualizados": 160,
+            "completados": 6,
+            "total": 160,
+            "no_catalogo": 69,
+            "capas_sem_metahub": 3,
+            "capas_conferidas": 0,
+            "tmdb_matched": 146,
+            "tmdb_unmatched": 14
+          },
+          "warnings": [],
+          "ms": 494034
+        },
+        {
+          "source": "curtaon",
+          "label": "[C] Curta! On",
+          "method": "tmdb-provedor",
+          "primary": "api-descoberta",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "api-descoberta",
+              "count": 0,
+              "ms": 3,
+              "error": "sem API descoberta — preencha \"curtaon\" em collector/sources/_apis-descobertas.json (ver _apis-descobertas.md)"
+            },
+            {
+              "method": "tmdb-provedor",
+              "count": 222,
+              "ms": 2779,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 222,
+            "validos": 221,
+            "revisao": 1,
+            "novos": 1,
+            "atualizados": 220,
+            "completados": 2,
+            "total": 227,
+            "no_catalogo": 181,
+            "capas_sem_metahub": 0,
+            "capas_conferidas": 0,
+            "tmdb_matched": 222,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 14337
+        },
+        {
+          "source": "mubi",
+          "label": "[C] Mubi",
+          "method": "tmdb-provedor",
+          "primary": "tmdb-provedor",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "tmdb-provedor",
+              "count": 586,
+              "ms": 6110,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 586,
+            "validos": 586,
+            "revisao": 0,
+            "novos": 7,
+            "atualizados": 579,
+            "completados": 0,
+            "total": 657,
+            "no_catalogo": 641,
+            "capas_sem_metahub": 1,
+            "capas_conferidas": 7,
+            "tmdb_matched": 586,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 17702
+        },
+        {
+          "source": "criterion",
+          "label": "[C] Criterion Channel",
+          "method": "tmdb-provedor",
+          "primary": "tmdb-provedor",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "tmdb-provedor",
+              "count": 3011,
+              "ms": 31105,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 3011,
+            "validos": 3011,
+            "revisao": 0,
+            "novos": 3,
+            "atualizados": 3008,
+            "completados": 11,
+            "total": 3330,
+            "no_catalogo": 3124,
+            "capas_sem_metahub": 36,
+            "capas_conferidas": 1,
+            "tmdb_matched": 3011,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 91974
+        },
+        {
+          "source": "bfiplayer",
+          "label": "[C] BFI Player",
+          "method": "tmdb-provedor",
+          "primary": "tmdb-provedor",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "tmdb-provedor",
+              "count": 4412,
+              "ms": 46411,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 4412,
+            "validos": 4412,
+            "revisao": 0,
+            "novos": 7,
+            "atualizados": 4405,
+            "completados": 15,
+            "total": 4544,
+            "no_catalogo": 3545,
+            "capas_sem_metahub": 288,
+            "capas_conferidas": 9,
+            "tmdb_matched": 4412,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 280339
+        },
+        {
+          "source": "artetv",
+          "label": "[C] Arte.tv",
+          "method": "tmdb-provedor",
+          "primary": "tmdb-provedor",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "tmdb-provedor",
+              "count": 325,
+              "ms": 3593,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 325,
+            "validos": 325,
+            "revisao": 0,
+            "novos": 9,
+            "atualizados": 316,
+            "completados": 4,
+            "total": 465,
+            "no_catalogo": 360,
+            "capas_sem_metahub": 11,
+            "capas_conferidas": 10,
+            "tmdb_matched": 325,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 31726
+        },
+        {
+          "source": "cinemark",
+          "label": "[C] Cinemark",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 35,
+              "ms": 402,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 35,
+            "validos": 35,
+            "revisao": 0,
+            "novos": 6,
+            "atualizados": 29,
+            "completados": 1,
+            "total": 110,
+            "no_catalogo": 109,
+            "capas_sem_metahub": 2,
+            "capas_conferidas": 6,
+            "tmdb_matched": 3,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [
+            "coleta trouxe 35 itens contra 104 no acervo (possível paginação incompleta)"
+          ],
+          "ms": 1680
+        },
+        {
+          "source": "cineflix",
+          "label": "[C] Cineflix",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 21,
+              "ms": 257,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 21,
+            "validos": 21,
+            "revisao": 0,
+            "novos": 5,
+            "atualizados": 16,
+            "completados": 1,
+            "total": 48,
+            "no_catalogo": 46,
+            "capas_sem_metahub": 0,
+            "capas_conferidas": 4,
+            "tmdb_matched": 2,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [
+            "coleta trouxe 21 itens contra 43 no acervo (possível paginação incompleta)"
+          ],
+          "ms": 1047
+        },
+        {
+          "source": "cinepolis",
+          "label": "[C] Cinépolis",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 32,
+              "ms": 259,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 32,
+            "validos": 32,
+            "revisao": 0,
+            "novos": 5,
+            "atualizados": 27,
+            "completados": 1,
+            "total": 52,
+            "no_catalogo": 50,
+            "capas_sem_metahub": 2,
+            "capas_conferidas": 4,
+            "tmdb_matched": 4,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [],
+          "ms": 1210
+        },
+        {
+          "source": "arte1",
+          "label": "[C] Arte1",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 85,
+              "ms": 275,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 85,
+            "validos": 85,
+            "revisao": 0,
+            "novos": 0,
+            "atualizados": 85,
+            "completados": 5,
+            "total": 102,
+            "no_catalogo": 93,
+            "capas_sem_metahub": 4,
+            "capas_conferidas": 0,
+            "tmdb_matched": 5,
+            "tmdb_unmatched": 2
+          },
+          "warnings": [],
+          "ms": 2374
+        },
+        {
+          "source": "tvbrasilplay",
+          "label": "[C] TV Brasil Play",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 37,
+              "ms": 266,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 37,
+            "validos": 37,
+            "revisao": 0,
+            "novos": 2,
+            "atualizados": 35,
+            "completados": 2,
+            "total": 79,
+            "no_catalogo": 65,
+            "capas_sem_metahub": 10,
+            "capas_conferidas": 3,
+            "tmdb_matched": 10,
+            "tmdb_unmatched": 0
+          },
+          "warnings": [
+            "coleta trouxe 37 itens contra 77 no acervo (possível paginação incompleta)"
+          ],
+          "ms": 4124
+        },
+        {
+          "source": "multishow",
+          "label": "[C] Multishow",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 52,
+              "ms": 266,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 52,
+            "validos": 52,
+            "revisao": 0,
+            "novos": 1,
+            "atualizados": 51,
+            "completados": 5,
+            "total": 70,
+            "no_catalogo": 52,
+            "capas_sem_metahub": 6,
+            "capas_conferidas": 1,
+            "tmdb_matched": 5,
+            "tmdb_unmatched": 7
+          },
+          "warnings": [],
+          "ms": 2825
+        },
+        {
+          "source": "cartoonnetwork",
+          "label": "[C] Cartoon Network",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 181,
+              "ms": 2575,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 181,
+            "validos": 181,
+            "revisao": 0,
+            "novos": 0,
+            "atualizados": 181,
+            "completados": 58,
+            "total": 186,
+            "no_catalogo": 177,
+            "capas_sem_metahub": 5,
+            "capas_conferidas": 0,
+            "tmdb_matched": 15,
+            "tmdb_unmatched": 3
+          },
+          "warnings": [],
+          "ms": 4769
+        },
+        {
+          "source": "discovery",
+          "label": "[C] Discovery Channel",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 156,
+              "ms": 2545,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 156,
+            "validos": 155,
+            "revisao": 1,
+            "novos": 0,
+            "atualizados": 155,
+            "completados": 10,
+            "total": 157,
+            "no_catalogo": 147,
+            "capas_sem_metahub": 10,
+            "capas_conferidas": 0,
+            "tmdb_matched": 4,
+            "tmdb_unmatched": 11
+          },
+          "warnings": [],
+          "ms": 3646
+        },
+        {
+          "source": "nationalgeographic",
+          "label": "[C] National Geographic",
+          "method": "justwatch-pacote",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 126,
+              "ms": 2533,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 126,
+            "validos": 126,
+            "revisao": 0,
+            "novos": 1,
+            "atualizados": 125,
+            "completados": 14,
+            "total": 148,
+            "no_catalogo": 137,
+            "capas_sem_metahub": 20,
+            "capas_conferidas": 2,
+            "tmdb_matched": 11,
+            "tmdb_unmatched": 2
+          },
+          "warnings": [],
+          "ms": 3978
+        },
+        {
+          "source": "bbc",
+          "label": "[C] BBC Streming",
+          "method": "justwatch-pacote + historico-bbc",
+          "primary": "justwatch-pacote",
+          "status": "ok",
+          "attempts": [
+            {
+              "method": "justwatch-pacote",
+              "count": 1518,
+              "ms": 34620,
+              "error": null
+            },
+            {
+              "method": "historico-bbc",
+              "count": 11,
+              "ms": 2,
+              "error": null
+            }
+          ],
+          "stats": {
+            "coletados": 1529,
+            "validos": 1529,
+            "revisao": 0,
+            "novos": 24,
+            "atualizados": 1505,
+            "completados": 316,
+            "total": 1740,
+            "no_catalogo": 1679,
+            "capas_sem_metahub": 137,
+            "capas_conferidas": 31,
+            "tmdb_matched": 98,
+            "tmdb_unmatched": 53
+          },
+          "warnings": [],
+          "ms": 55739
+        }
+      ]
+    },
+    {
       "startedAt": "2026-12-07T06:00:21.715Z",
       "finishedAt": "2026-12-07T06:45:54.308Z",
       "only": null,
