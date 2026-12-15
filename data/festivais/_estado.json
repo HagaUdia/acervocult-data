@@ -841,7 +841,7 @@
     },
     "en:2026 Cannes Film Festival": {
       "year": 2026,
-      "revid": 1388553889
+      "revid": 1389877053
     },
     "en:2009 Sundance Film Festival": {
       "year": 2009,
@@ -961,7 +961,7 @@
     },
     "en:2026 Sundance Film Festival": {
       "year": 2026,
-      "revid": 1388100517
+      "revid": 1391319780
     },
     "en:2025 Sundance Film Festival": {
       "year": 2025,
@@ -2145,7 +2145,7 @@
     },
     "en:76th Berlin International Film Festival": {
       "year": 2026,
-      "revid": 1388385203
+      "revid": 1390225406
     },
     "en:74th Berlin International Film Festival": {
       "year": 2024,
@@ -2793,7 +2793,7 @@
     },
     "en:83rd Venice International Film Festival": {
       "year": 2026,
-      "revid": 1386593724
+      "revid": 1389807431
     },
     "en:80th Venice International Film Festival": {
       "year": 2023,
@@ -3416,7 +3416,7 @@
     },
     "en:39th European Film Awards": {
       "year": 2026,
-      "revid": 1388702407
+      "revid": 1390993200
     },
     "en:2011 New York Film Festival": {
       "year": 2011
@@ -3534,10 +3534,22 @@
     },
     "en:83rd Golden Globe Awards": {
       "year": 2026,
-      "revid": 1388046452
+      "revid": 1391567358
     },
     "en:81st Golden Globe Awards": {
       "year": 2024
+    },
+    "en:2027 Sundance Film Festival": {
+      "year": 2027
+    },
+    "en:77th Berlin International Film Festival": {
+      "year": 2027
+    },
+    "en:84th Golden Globe Awards": {
+      "year": 2027
+    },
+    "en:32nd Critics' Choice Awards": {
+      "year": 2027
     }
   },
   "sites": {

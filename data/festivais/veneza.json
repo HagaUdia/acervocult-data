@@ -2,7 +2,7 @@
   "id": "veneza",
   "label": "Veneza",
   "kind": "festival",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2026-12-15T07:00:13.767Z",
   "editions": [
     {
       "year": 2026,
@@ -727,7 +727,7 @@
             "Alexandre Smia"
           ],
           "imdb_id": "tt37424290",
-          "wikidata_id": null,
+          "wikidata_id": "Q140757884",
           "type": "movie",
           "categories": [
             {
@@ -1194,7 +1194,7 @@
             "Takashi Miike"
           ],
           "imdb_id": "tt42773154",
-          "wikidata_id": null,
+          "wikidata_id": "Q142351803",
           "type": "movie",
           "categories": [
             {

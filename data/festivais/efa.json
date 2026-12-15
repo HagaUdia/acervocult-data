@@ -2,7 +2,7 @@
   "id": "efa",
   "label": "Prêmios do Cinema Europeu (EFA)",
   "kind": "award",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2026-12-15T07:00:13.767Z",
   "editions": [
     {
       "year": 2026,
@@ -34,7 +34,9 @@
           "name": "In Waves",
           "original_name": "In Waves",
           "year": 2026,
-          "director": [],
+          "director": [
+            "Phuong Mai Nguyen"
+          ],
           "imdb_id": "tt27672817",
           "wikidata_id": "Q140319763",
           "type": "movie",
@@ -401,7 +403,9 @@
           "name": "Queer Edward II",
           "original_name": "Queer Edward II",
           "year": 2026,
-          "director": [],
+          "director": [
+            "Theo Rollason"
+          ],
           "imdb_id": "tt43704509",
           "wikidata_id": "Q141322193",
           "type": "movie",

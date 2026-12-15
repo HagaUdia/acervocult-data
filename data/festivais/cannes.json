@@ -2,7 +2,7 @@
   "id": "cannes",
   "label": "Cannes",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2026-12-15T07:00:13.767Z",
   "editions": [
     {
       "year": 2026,
@@ -3536,7 +3536,7 @@
           ],
           "people": [],
           "imdb_id": "tt32459280",
-          "wikidata_id": null,
+          "wikidata_id": "Q139486729",
           "type": "movie",
           "categories": [
             {
@@ -49824,17 +49824,17 @@
         },
         {
           "name": "Ivan, o Terrível",
-          "original_name": null,
-          "year": null,
+          "original_name": "Ivan Groznyy",
+          "year": 1944,
           "director": [
             "Serguei Eisenstein"
           ],
           "people": [
             "Sergei Eisenstein"
           ],
-          "imdb_id": null,
+          "imdb_id": "tt0037824",
           "wikidata_id": "Q20051329",
-          "type": null,
+          "type": "movie",
           "categories": [
             {
               "id": "cinema-de-la-plage",
@@ -49842,7 +49842,7 @@
               "result": "selected"
             }
           ],
-          "key": "wd:Q20051329",
+          "key": "tt0037824",
           "first_seen": "2026-09-28T11:26:30.375Z"
         },
         {

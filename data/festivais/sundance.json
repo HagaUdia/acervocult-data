@@ -2,7 +2,7 @@
   "id": "sundance",
   "label": "Sundance",
   "kind": "festival",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2026-12-15T07:00:13.767Z",
   "editions": [
     {
       "year": 2026,
@@ -2836,7 +2836,7 @@
             "Lovisa Sirén"
           ],
           "imdb_id": "tt37673380",
-          "wikidata_id": null,
+          "wikidata_id": "Q142532836",
           "type": "short",
           "categories": [
             {

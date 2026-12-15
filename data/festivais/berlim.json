@@ -2,7 +2,7 @@
   "id": "berlim",
   "label": "Berlim",
   "kind": "festival",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2026-12-15T07:00:13.767Z",
   "editions": [
     {
       "year": 2026,
@@ -5829,6 +5829,26 @@
           ],
           "key": "tt39762180",
           "first_seen": "2026-12-01T07:00:25.824Z"
+        },
+        {
+          "name": "C'est ma soeur",
+          "original_name": "C'est ma soeur",
+          "year": 2026,
+          "director": [
+            "Zoé Pelchat"
+          ],
+          "imdb_id": "tt39371326",
+          "wikidata_id": "Q138371276",
+          "type": "short",
+          "categories": [
+            {
+              "id": "generation-14plus-short-films",
+              "label": "Generation 14plus – Short Films",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39371326",
+          "first_seen": "2026-12-15T07:00:13.767Z"
         }
       ]
     },
@@ -66745,17 +66765,17 @@
         },
         {
           "name": "Ivan, o Terrível",
-          "original_name": null,
-          "year": null,
+          "original_name": "Ivan Groznyy",
+          "year": 1944,
           "director": [
             "Serguei Eisenstein"
           ],
           "people": [
             "Sergei Eisenstein"
           ],
-          "imdb_id": null,
+          "imdb_id": "tt0037824",
           "wikidata_id": "Q20051329",
-          "type": null,
+          "type": "movie",
           "categories": [
             {
               "id": "retrospective",
@@ -66763,7 +66783,7 @@
               "result": "selected"
             }
           ],
-          "key": "wd:Q20051329",
+          "key": "tt0037824",
           "first_seen": "2026-09-28T11:26:30.375Z"
         },
         {
