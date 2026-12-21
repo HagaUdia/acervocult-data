@@ -2605,7 +2605,7 @@
       "original_title": "Radiohead X Nosferatu: A Symphony of Horror",
       "release_date": "2025-10-02",
       "poster_path": "/w981zbjFihnpLMWmWrE8kokJe4z.jpg",
-      "popularity": 0.7522,
+      "popularity": 0.6761,
       "credits": {
         "crew": [
           {
@@ -90094,7 +90094,7 @@
       "original_title": "Chambre avec vue",
       "release_date": "2022-05-17",
       "poster_path": null,
-      "popularity": 0.846,
+      "popularity": 0.2174,
       "credits": {
         "crew": [
           {
@@ -92156,7 +92156,7 @@
       "original_title": "さらば青春の光 単独LIVE『大三元』",
       "release_date": "2019-09-18",
       "poster_path": "/dBVXD7clBXDUecCtaO1wFjicdL7.jpg",
-      "popularity": 0.4538,
+      "popularity": 0.1163,
       "credits": {
         "crew": []
       },
@@ -268932,7 +268932,7 @@
       "original_title": "Kevin",
       "release_date": "2020-12-11",
       "poster_path": "/u9agKc8NmmgFSPW03WW4AvMuoAT.jpg",
-      "popularity": 1.2269,
+      "popularity": 0.5366,
       "credits": {
         "crew": [
           {
@@ -288343,10 +288343,1069 @@
         "imdb_id": "tt49319852"
       },
       "earliest_release_year": 2026
+    },
+    "/movie/12504?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 12504,
+      "title": "O Marginal",
+      "original_title": "Le Marginal",
+      "release_date": "1983-10-26",
+      "poster_path": "/jyQ7eEaDCWd0IgqwLh6G1DRbu8N.jpg",
+      "popularity": 1.6099,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jacques Deray"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0085900"
+      },
+      "earliest_release_year": 1983
+    },
+    "/movie/32720?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 32720,
+      "title": "Eu Vos Saúdo, Maria",
+      "original_title": "Je vous salue, Marie",
+      "release_date": "1985-01-23",
+      "poster_path": "/u21zKw4r71CWRWVcPskSqlxbdLg.jpg",
+      "popularity": 1.6894,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean-Luc Godard"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0089366"
+      },
+      "earliest_release_year": 1985
+    },
+    "/movie/1027253?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1027253,
+      "title": "A Filha do Palhaço",
+      "original_title": "A Filha do Palhaço",
+      "release_date": "2024-05-30",
+      "poster_path": "/hOjRJIN1REiBGGcoH5C8A2klgpV.jpg",
+      "popularity": 1.2535,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Pedro Diógenes"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt25383368"
+      },
+      "earliest_release_year": 2022
+    },
+    "/movie/1172611?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1172611,
+      "title": "As Neves",
+      "original_title": "As Neves",
+      "release_date": "2024-05-10",
+      "poster_path": "/af6zUCCKuRHeP6TLxWbzLdWlcWn.jpg",
+      "popularity": 0.6002,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sonia Méndez"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt26164896"
+      },
+      "earliest_release_year": 2024
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Duas Mulheres&region=BR&year=1977": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 1,
+      "results": [
+        {
+          "id": 34623,
+          "title": "Êxito Fugaz",
+          "original_title": "Young Man with a Horn",
+          "release_date": "1951-01-01",
+          "poster_path": "/fCM4Guj2poyGcGC9yYIM8cXaIu6.jpg",
+          "popularity": 1.764
+        }
+      ]
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Laços&region=BR&year=1969": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 1,
+      "results": [
+        {
+          "id": 65458,
+          "title": "Laços Eternos",
+          "original_title": "Un soir, un train",
+          "release_date": "1969-01-01",
+          "poster_path": "/d0B0SHTbwx9JcmZMpk9anwoWM1F.jpg",
+          "popularity": 0.6354
+        }
+      ]
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Vestido Preto&region=BR&year=2019": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 0,
+      "results": []
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Vestido Preto&region=BR&year=undefined": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 0,
+      "results": []
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Três Vezes Adeus&region=BR&year=undefined": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 1,
+      "results": [
+        {
+          "id": 1433339,
+          "title": "Três Vezes Adeus",
+          "original_title": "Tre ciotole",
+          "release_date": "2026-09-17",
+          "poster_path": "/uQJ6Tk6dNn1LANjNLyHJF5Siun6.jpg",
+          "popularity": 2.1118
+        }
+      ]
+    },
+    "/movie/1433339?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1433339,
+      "title": "Três Vezes Adeus",
+      "original_title": "Tre ciotole",
+      "release_date": "2025-10-09",
+      "poster_path": "/uQJ6Tk6dNn1LANjNLyHJF5Siun6.jpg",
+      "popularity": 2.1118,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Isabel Coixet"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt35705184"
+      },
+      "earliest_release_year": 2025
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Praia do Silêncio&region=BR&year=undefined": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 1,
+      "results": [
+        {
+          "id": 1033333,
+          "title": "Praia do Silêncio",
+          "original_title": "Praia do Silêncio",
+          "release_date": "2025-10-09",
+          "poster_path": "/cedaXszsoNNyztDsF38zIkEW1DW.jpg",
+          "popularity": 0.765
+        }
+      ]
+    },
+    "/movie/1033333?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1033333,
+      "title": "Praia do Silêncio",
+      "original_title": "Praia do Silêncio",
+      "release_date": "2025-10-09",
+      "poster_path": "/cedaXszsoNNyztDsF38zIkEW1DW.jpg",
+      "popularity": 0.765,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Francisco Garcia"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2022
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Tarantino's mind&region=BR&year=undefined": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 2,
+      "results": [
+        {
+          "id": 183766,
+          "title": "O Código Tarantino",
+          "original_title": "O Código Tarantino",
+          "release_date": "2006-01-04",
+          "poster_path": "/jmNUeJI9k1I7hpaTNP7EzQn92aw.jpg",
+          "popularity": 0.8305
+        },
+        {
+          "id": 1676647,
+          "title": "Escrito e Dirigido por Quentin Tarantino",
+          "original_title": "Dans la tête de Quentin Tarantino",
+          "release_date": "2026-11-15",
+          "poster_path": "/d7UCIEiAeMRESV1Vuf2CYmqZZUO.jpg",
+          "popularity": 0.6689
+        }
+      ]
+    },
+    "/search/movie?include_adult=false&language=pt-BR&query=Janela da alma&region=BR&year=undefined": {
+      "page": 1,
+      "total_pages": 1,
+      "total_results": 2,
+      "results": [
+        {
+          "id": 63407,
+          "title": "Janela da Alma",
+          "original_title": "Janela da Alma",
+          "release_date": "2001-10-20",
+          "poster_path": "/8ycr7elZUPJHovo7vMueLzbyJul.jpg",
+          "popularity": 0.6099
+        },
+        {
+          "id": 1097172,
+          "title": "A Janela da Alma",
+          "original_title": "A Janela da Alma",
+          "release_date": "2023-03-10",
+          "poster_path": "/dcFnlNoQnIpJINXyE7MxbZ5RbZE.jpg",
+          "popularity": 0.0937
+        }
+      ]
+    },
+    "/movie/63407?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 63407,
+      "title": "Janela da Alma",
+      "original_title": "Janela da Alma",
+      "release_date": "2001-10-20",
+      "poster_path": "/8ycr7elZUPJHovo7vMueLzbyJul.jpg",
+      "popularity": 0.433,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "João Jardim"
+          },
+          {
+            "job": "Director",
+            "name": "Walter Carvalho"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0297986"
+      },
+      "earliest_release_year": 2001
+    },
+    "/movie/1097172?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1097172,
+      "title": "A Janela da Alma",
+      "original_title": "A Janela da Alma",
+      "release_date": "2023-03-10",
+      "poster_path": "/dcFnlNoQnIpJINXyE7MxbZ5RbZE.jpg",
+      "popularity": 0.0937,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ricardo Trinca"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2023
+    },
+    "/movie/1877917?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1877917,
+      "title": "O Quarto Rei Mago",
+      "original_title": "O Quarto Rei Mago",
+      "release_date": "2026-12-20",
+      "poster_path": "/z3vM0mxVJuEMkISuLJKIIqSCYNF.jpg",
+      "popularity": 0.2257,
+      "credits": {
+        "crew": []
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2026
+    },
+    "/movie/1878533?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1878533,
+      "title": "無法無家",
+      "original_title": "無法無家",
+      "release_date": "2024-01-01",
+      "poster_path": "/gSzR2Vxt0lkys5vdnHrRqDroNdO.jpg",
+      "popularity": 0.1084,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "曾霈榆"
+          },
+          {
+            "job": "Director",
+            "name": "黃柏彰"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2024
+    },
+    "/movie/255546?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 255546,
+      "title": "Carmen Miranda: Bananas Is My Business",
+      "original_title": "Carmen Miranda: Bananas Is My Business",
+      "release_date": "1995-04-13",
+      "poster_path": "/jL164jkcMO2A5BUUHu4KF70zXai.jpg",
+      "popularity": 0.8354,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Helena Solberg"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0109381"
+      },
+      "earliest_release_year": 1995
+    },
+    "/movie/503919?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 503919,
+      "title": "O Farol",
+      "original_title": "The Lighthouse",
+      "release_date": "2019-10-18",
+      "poster_path": "/zdowK9GrOxK0YddhXuMPyxnTA02.jpg",
+      "popularity": 12.1398,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Eggers"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt7984734"
+      },
+      "earliest_release_year": 2019
+    },
+    "/movie/310131?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 310131,
+      "title": "A Bruxa",
+      "original_title": "The Witch",
+      "release_date": "2016-02-19",
+      "poster_path": "/opuDnG7MX2eKb4s0r1a1GVJmUXE.jpg",
+      "popularity": 12.1697,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Eggers"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt4263482"
+      },
+      "earliest_release_year": 2015
+    },
+    "/movie/408779?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 408779,
+      "title": "No quiero volver a casa",
+      "original_title": "No quiero volver a casa",
+      "release_date": "2001-02-15",
+      "poster_path": "/daiQx0T1YcldnXsTyoLCXyIp3oa.jpg",
+      "popularity": 0.754,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Albertina Carri"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0283510"
+      },
+      "earliest_release_year": 2001
+    },
+    "/movie/153917?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 153917,
+      "title": "Wesele",
+      "original_title": "Wesele",
+      "release_date": "1973-01-09",
+      "poster_path": "/8lF6C6i4z411K051D8GYHGaIVcs.jpg",
+      "popularity": 0.8792,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Andrzej Wajda"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0069492"
+      },
+      "earliest_release_year": 1973
+    },
+    "/movie/1886211?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1886211,
+      "title": "Kinomaniak",
+      "original_title": "Kinomaniak",
+      "release_date": "2026-12-17",
+      "poster_path": "/yfmCvMCGWU6sLFaKhFiedykyN6S.jpg",
+      "popularity": 0.3814,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Marcin Stefanov"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2026
+    },
+    "/movie/1620313?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1620313,
+      "title": "O Samurai e o Prisioneiro",
+      "original_title": "黒牢城",
+      "release_date": "2026-06-19",
+      "poster_path": "/xcGs8iSlSHNCd6YhGs1Iwgv5OI5.jpg",
+      "popularity": 5.634,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Kiyoshi Kurosawa"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt39602215"
+      },
+      "earliest_release_year": 2026
+    },
+    "/movie/1397750?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1397750,
+      "title": "Silvesterchlausen",
+      "original_title": "Silvesterchlausen",
+      "release_date": "2025-01-25",
+      "poster_path": "/rx6vZpTmbdpuGpPLxhor8Z0Ene3.jpg",
+      "popularity": 1.9072,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Andrew Norman Wilson"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt36873014"
+      },
+      "earliest_release_year": 2025
+    },
+    "/movie/1880542?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880542,
+      "title": "Big Ben Beat",
+      "original_title": "Big Ben Beat",
+      "release_date": "2025-01-01",
+      "poster_path": "/j8ceFfOmc16IlDxZiSPLrWzdxIE.jpg",
+      "popularity": 0.1126,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Richard Ayoade"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2025
+    },
+    "/movie/1880524?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880524,
+      "title": "Aerie",
+      "original_title": "Aerie",
+      "release_date": "2024-01-01",
+      "poster_path": "/wBUdwZTytNrfjjkb1k8h0rIxjUv.jpg",
+      "popularity": 0.1321,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jem Cohen"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2024
+    },
+    "/movie/1880823?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880823,
+      "title": "Opened Ending",
+      "original_title": "Opened Ending",
+      "release_date": "2020-01-01",
+      "poster_path": "/Am4TCnxU0TYqVKUfuNhm6k7RNi9.jpg",
+      "popularity": 0.066,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jem Cohen"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2020
+    },
+    "/movie/1880807?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880807,
+      "title": "I Held the Truth in My Hands",
+      "original_title": "I Held the Truth in My Hands",
+      "release_date": "2020-01-01",
+      "poster_path": "/67TrutEsjotZhVEJrdMISNRyMlJ.jpg",
+      "popularity": 0.0193,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Anaïs Duplan"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2020
+    },
+    "/movie/538632?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 538632,
+      "title": "El proyeccionista",
+      "original_title": "El proyeccionista",
+      "release_date": "2019-06-25",
+      "poster_path": "/jyuuQu8tu33JEr6ry88DdsBhXvG.jpg",
+      "popularity": 0.2102,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "José María Cabral"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt8413192"
+      },
+      "earliest_release_year": 2019
+    },
+    "/movie/1880848?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880848,
+      "title": "Tree Song",
+      "original_title": "Tree Song",
+      "release_date": "2019-01-01",
+      "poster_path": "/ebt16wLIZ7rZ3vQe8Vkq4sNRBcP.jpg",
+      "popularity": 0.1155,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jem Cohen"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2019
+    },
+    "/movie/1880831?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880831,
+      "title": "Spacewoman",
+      "original_title": "Spacewoman",
+      "release_date": "2018-11-16",
+      "poster_path": "/vtHIzfsM9vaxSWcUwKaY3T8P6g2.jpg",
+      "popularity": 0.1602,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Richard Ayoade"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2018
+    },
+    "/movie/1880813?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880813,
+      "title": "Life on the CAPS: Parts 1&2",
+      "original_title": "Life on the CAPS: Parts 1&2",
+      "release_date": "2018-01-01",
+      "poster_path": "/9yKExicec1uLKX1kHup4U54cDh8.jpg",
+      "popularity": 0.1399,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Meriem Bennani"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2018
+    },
+    "/movie/1880792?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880792,
+      "title": "Drone Bomb Me",
+      "original_title": "Drone Bomb Me",
+      "release_date": "2016-01-01",
+      "poster_path": null,
+      "popularity": 0.0699,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Nabil Elderkin"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2016
+    },
+    "/movie/1880549?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880549,
+      "title": "Cut the World",
+      "original_title": "Cut the World",
+      "release_date": "2012-01-01",
+      "poster_path": "/sqCEGO2jiLuc8Q4g7cJvdCIX2kj.jpg",
+      "popularity": 0.1233,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Nabil Elderkin"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2012
+    },
+    "/movie/1880532?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880532,
+      "title": "Artaud Double Bill",
+      "original_title": "Artaud Double Bill",
+      "release_date": "2007-01-01",
+      "poster_path": "/pWMTUiPoPyFe3RPybEoqfnEKEI6.jpg",
+      "popularity": 0.1479,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Atom Egoyan"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2007
+    },
+    "/movie/1880804?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880804,
+      "title": "Hope There's Someone",
+      "original_title": "Hope There's Someone",
+      "release_date": "2005-01-01",
+      "poster_path": "/tfKIpJOfqekq6qhHrf4RCCIfZrI.jpg",
+      "popularity": 0.0256,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Glen Fogel"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2005
+    },
+    "/movie/1880845?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880845,
+      "title": "Thru the Wire",
+      "original_title": "Thru the Wire",
+      "release_date": "1987-01-01",
+      "poster_path": "/6vjbudMWfQcqrE5fTthP6Z882JN.jpg",
+      "popularity": 0.0439,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Aki Kaurismäki"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 1987
+    },
+    "/movie/1880810?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880810,
+      "title": "L.A. Woman",
+      "original_title": "L.A. Woman",
+      "release_date": "1987-01-01",
+      "poster_path": "/vHRSoQZPfXC5Q4NChd5USJlj2zU.jpg",
+      "popularity": 0.0494,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Aki Kaurismäki"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 1987
+    },
+    "/movie/9323?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 9323,
+      "title": "Ghost in the Shell: O Fantasma do Futuro",
+      "original_title": "GHOST IN THE SHELL / 攻殻機動隊",
+      "release_date": "1995-11-18",
+      "poster_path": "/4YgDy47HKxcSwUPQWrg0J39lEZA.jpg",
+      "popularity": 10.7224,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mamoru Oshii"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt0113568"
+      },
+      "earliest_release_year": 1995
+    },
+    "/movie/1882091?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1882091,
+      "title": "Sinn Féin Rebels",
+      "original_title": "Sinn Féin Rebels",
+      "release_date": "1916-01-01",
+      "poster_path": null,
+      "popularity": 0.0416,
+      "credits": {
+        "crew": []
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 1916
+    },
+    "/movie/1630169?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1630169,
+      "title": "Les Décentrés",
+      "original_title": "Les Décentrés",
+      "release_date": "2026-08-11",
+      "poster_path": "/jYzBMgJ47YRlCsnENcGatOenx7w.jpg",
+      "popularity": 0.6625,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Marion Boutin"
+          },
+          {
+            "job": "Director",
+            "name": "Damien Pelletier"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2026
+    },
+    "/movie/1626645?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1626645,
+      "title": "A Shot at Art",
+      "original_title": "A Shot at Art",
+      "release_date": "2026-01-30",
+      "poster_path": "/cBSATFCUb94OCNoRLox4k85Ezsj.jpg",
+      "popularity": 0.498,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ilke Paddenburg"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt39216078"
+      },
+      "earliest_release_year": 2026
+    },
+    "/movie/1424569?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1424569,
+      "title": "Satanische Sau",
+      "original_title": "Satanische Sau",
+      "release_date": "2025-11-27",
+      "poster_path": "/krLAFrlc8Sp8FAXoKxBTDDhRyEC.jpg",
+      "popularity": 0.5425,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Rosa von Praunheim"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt35589929"
+      },
+      "earliest_release_year": 2025
+    },
+    "/movie/1285525?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1285525,
+      "title": "The Wild-Tempered Clavier",
+      "original_title": "The Wild-Tempered Clavier",
+      "release_date": "2024-05-13",
+      "poster_path": "/pDeyPO6rcl88Eg9CDJMvGRr2dwx.jpg",
+      "popularity": 0.1818,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Anna Samo"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt32640108"
+      },
+      "earliest_release_year": 2024
+    },
+    "/movie/1076169?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1076169,
+      "title": "Ma mère et moi",
+      "original_title": "Ma mère et moi",
+      "release_date": "2023-02-16",
+      "poster_path": "/gBzyF6Jc4tmWrtdukP1G9RmpjL0.jpg",
+      "popularity": 0.8222,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Emma Branderhorst"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt25504012"
+      },
+      "earliest_release_year": 2023
+    },
+    "/movie/599208?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 599208,
+      "title": "Rosarot",
+      "original_title": "Rosarot",
+      "release_date": "2009-06-03",
+      "poster_path": "/fSoNd3qcWNj84qApj4nr9CaxiCu.jpg",
+      "popularity": 0.0282,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ines Christine Geisser"
+          },
+          {
+            "job": "Director",
+            "name": "Kirsten Carina Geisser"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt1445103"
+      },
+      "earliest_release_year": 2009
+    },
+    "/movie/1880737?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880737,
+      "title": "Les voies du seigneur",
+      "original_title": "Les voies du seigneur",
+      "release_date": "2009-01-30",
+      "poster_path": null,
+      "popularity": 0.106,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Nicolas Mesdom"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt1435533"
+      },
+      "earliest_release_year": 2009
+    },
+    "/movie/1880735?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1880735,
+      "title": "La Praline",
+      "original_title": "La Praline",
+      "release_date": "2007-11-16",
+      "poster_path": null,
+      "popularity": 0.1201,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean-Baptiste Chuat"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt1389543"
+      },
+      "earliest_release_year": 2007
+    },
+    "/tv/34440/external_ids": {
+      "id": 34440,
+      "imdb_id": "tt1698441",
+      "freebase_mid": "/m/0dsd5vp",
+      "freebase_id": null,
+      "tvdb_id": 202571,
+      "tvrage_id": null,
+      "wikidata_id": "Q7770245",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "/tv/288210/external_ids": {
+      "id": 288210,
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 462295,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "/movie/1143229?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 1143229,
+      "title": "Scandalous: Phone Hacking on Trial",
+      "original_title": "Scandalous: Phone Hacking on Trial",
+      "release_date": "2023-01-15",
+      "poster_path": "/hZikbArhSoqkFf5RXMeyvciIOf.jpg",
+      "popularity": 0.2754,
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "James Newton"
+          }
+        ]
+      },
+      "external_ids": {
+        "imdb_id": "tt28521809"
+      },
+      "earliest_release_year": 2023
+    },
+    "/movie/921866?append_to_response=credits,external_ids,release_dates&language=pt-BR": {
+      "id": 921866,
+      "title": "Mrs. Brown's Boys: Good Mourning Mrs. Brown",
+      "original_title": "Mrs. Brown's Boys: Good Mourning Mrs. Brown",
+      "release_date": "2005-01-01",
+      "poster_path": "/avZn3lwjjPyKiAwBmogIwCUDxgD.jpg",
+      "popularity": 0.562,
+      "credits": {
+        "crew": []
+      },
+      "external_ids": {
+        "imdb_id": null
+      },
+      "earliest_release_year": 2005
+    },
+    "/tv/204285/external_ids": {
+      "id": 204285,
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": 351213,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "/tv/340095/external_ids": {
+      "id": 340095,
+      "imdb_id": null,
+      "freebase_mid": null,
+      "freebase_id": null,
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "/tv/16478/external_ids": {
+      "id": 16478,
+      "imdb_id": null,
+      "freebase_mid": "/m/0g4q97",
+      "freebase_id": "/en/dechrau_canu_dechrau_canmol",
+      "tvdb_id": null,
+      "tvrage_id": null,
+      "wikidata_id": null,
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
     }
   },
   "at": {
-    "/movie/1489665?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797228075251,
+    "/movie/1489665?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797832884125,
     "/movie/1509953?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797228075621,
     "/movie/1410773?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230493836,
     "/movie/1328053?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797228076020,
@@ -288991,7 +290050,7 @@
     "/movie/1020308?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230380709,
     "/movie/1182158?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230381255,
     "/movie/1102655?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230381433,
-    "/movie/1036811?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1792996678052,
+    "/movie/1036811?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835030862,
     "/movie/970854?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230381613,
     "/movie/970843?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230381800,
     "/movie/970837?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230381974,
@@ -289025,7 +290084,7 @@
     "/movie/778238?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1795415939130,
     "/movie/729935?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230387630,
     "/movie/669604?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230387804,
-    "/movie/1293033?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1792996684282,
+    "/movie/1293033?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835031458,
     "/movie/619654?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230387981,
     "/movie/687612?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230388160,
     "/movie/965550?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230388338,
@@ -290287,7 +291346,7 @@
     "/movie/1300387?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797228121426,
     "/search/movie?include_adult=false&language=pt-BR&query=O Lindo Corpo&region=BR&year=1991": 1797228127385,
     "/search/movie?include_adult=false&language=pt-BR&query=O Lindo Corpo&region=BR&year=undefined": 1797228127594,
-    "/movie/776668?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1794241028050,
+    "/movie/776668?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797832880465,
     "/search/movie?include_adult=false&language=pt-BR&query=A Pequena Vendedora de Sol (Dublado)&region=BR&year=1999": 1796018468162,
     "/search/movie?include_adult=false&language=pt-BR&query=A Pequena Vendedora de Sol (Dublado)&region=BR&year=undefined": 1796018468369,
     "/search/movie?include_adult=false&language=pt-BR&query=Messalina&region=BR&year=2008": 1794241031452,
@@ -290513,6 +291572,29 @@
     "/movie/1857088?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230370337,
     "/movie/1861039?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230401380,
     "/movie/576351?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230545719,
-    "/movie/1858632?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230718457
+    "/movie/1858632?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797230718457,
+    "/search/movie?include_adult=false&language=pt-BR&query=Vestido Preto&region=BR&year=2019": 1797832881126,
+    "/search/movie?include_adult=false&language=pt-BR&query=Vestido Preto&region=BR&year=undefined": 1797832881316,
+    "/movie/1033333?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797834400279,
+    "/movie/1097172?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797834453720,
+    "/movie/1877917?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797834472550,
+    "/movie/1878533?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797834472741,
+    "/movie/1886211?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835029871,
+    "/movie/1880542?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835030474,
+    "/movie/1880524?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835030673,
+    "/movie/1880823?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835031072,
+    "/movie/1880807?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835031263,
+    "/movie/1880848?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835031857,
+    "/movie/1880831?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835032067,
+    "/movie/1880813?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835032270,
+    "/movie/1880792?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835032465,
+    "/movie/1880549?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835032727,
+    "/movie/1880532?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835032956,
+    "/movie/1880804?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835033163,
+    "/movie/1880845?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835033389,
+    "/movie/1880810?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835033592,
+    "/movie/1882091?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835142099,
+    "/movie/1630169?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835282354,
+    "/movie/921866?append_to_response=credits,external_ids,release_dates&language=pt-BR": 1797835352118
   }
 }

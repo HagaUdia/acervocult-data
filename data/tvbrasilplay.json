@@ -12,7 +12,7 @@
     "source_url": "https://www.justwatch.com/br/filme/poropopo",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:24.762Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
     "poster_checked_at": "2026-12-14T06:45:24.782Z"
   },
@@ -29,7 +29,7 @@
     "source_url": "https://www.justwatch.com/br/filme/pegadas-de-zila",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:24.762Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:24.782Z"
   },
@@ -430,7 +430,7 @@
     "source_url": "https://www.justwatch.com/br/filme/nascer-parto-humanizado-no-brasil",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:16.254Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
     "poster_checked_at": "2026-12-14T06:45:24.782Z"
   },
@@ -467,7 +467,7 @@
     "source_url": "https://www.justwatch.com/br/filme/amores-de-chumbo",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:16.254Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-09T17:00:16.276Z",
     "aliases": [
@@ -507,7 +507,7 @@
     "source_url": "https://www.justwatch.com/br/filme/marcia-haydee-uma-vida-pela-danca",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:44:01.929Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:44:01.948Z",
     "aliases": [
@@ -527,7 +527,7 @@
     "source_url": "https://www.justwatch.com/br/serie/alem-da-lenda",
     "enrich_status": "matched",
     "first_seen": "2026-10-19T06:38:03.312Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
     "poster_checked_at": "2026-11-23T06:45:45.215Z"
   },
@@ -544,9 +544,9 @@
     "source_url": "https://www.justwatch.com/br/filme/uma-jornada-pelo-design-thinking",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-12-21T06:41:39.629Z"
   },
   {
     "id": "acervocult:tvbrasilplay:brasil-visto-do-alto",
@@ -601,7 +601,7 @@
     "source_url": "https://www.justwatch.com/br/filme/a-praia-do-fim-do-mundo",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -621,9 +621,9 @@
     "source_url": "https://www.justwatch.com/br/filme/alipio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z",
+    "poster_checked_at": "2026-12-21T06:41:39.629Z",
     "aliases": [
       "acervocult:tvbrasilplay:846264"
     ]
@@ -681,7 +681,7 @@
     "source_url": "https://www.justwatch.com/br/serie/a-wild-year-on-earth",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -698,9 +698,9 @@
     "source_url": "https://www.justwatch.com/br/filme/como-vivem-os-bravos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-12-21T06:41:39.629Z"
   },
   {
     "id": "acervocult:tvbrasilplay:mulher-oceano",
@@ -727,7 +727,7 @@
     "source": "tvbrasilplay",
     "name": "Swingueira",
     "year": 2020,
-    "director": "Fargo Gurjão, Roger Pires, Felipe de Paula",
+    "director": "Felipe de Paula, Bruno Xavier, Roger Pires",
     "type": "movie",
     "imdb_id": "tt14916760",
     "tmdb_id": 770769,
@@ -735,7 +735,7 @@
     "source_url": "https://www.justwatch.com/br/filme/swingueira",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -755,7 +755,7 @@
     "source_url": "https://www.justwatch.com/br/filme/distorcao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -812,7 +812,7 @@
     "source_url": "https://www.justwatch.com/br/filme/che-memorias-de-um-ano-secreto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -832,7 +832,7 @@
     "source_url": "https://www.justwatch.com/br/filme/o-desmonte-do-monte",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -852,7 +852,7 @@
     "source_url": "https://www.justwatch.com/br/serie/os-chocolix",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -886,7 +886,7 @@
     "source_url": "https://www.justwatch.com/br/serie/julio-and-verne-os-irmaos-gemiais",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -903,7 +903,7 @@
     "source_url": "https://www.justwatch.com/br/filme/dolores",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -923,7 +923,7 @@
     "source_url": "https://www.justwatch.com/br/filme/o-mundo-sem-nos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z"
+    "last_seen": "2026-12-21T06:41:39.628Z"
   },
   {
     "id": "acervocult:tvbrasilplay:clarisse-or-something-about-us",
@@ -955,7 +955,7 @@
     "source_url": "https://www.justwatch.com/br/serie/el-diario-de-mika",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -972,7 +972,7 @@
     "source_url": "https://www.justwatch.com/br/filme/um-filme-de-cinema",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -992,7 +992,7 @@
     "source_url": "https://www.justwatch.com/br/filme/a-misteriosa-morte-de-perola",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -1031,7 +1031,7 @@
     "first_seen": "2026-10-16T03:48:44.318Z",
     "last_seen": "2026-11-30T06:39:07.008Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-12-21T06:41:39.629Z"
   },
   {
     "id": "acervocult:tvbrasilplay:serie-mundo-bita",
@@ -1041,12 +1041,12 @@
     "director": null,
     "type": "series",
     "imdb_id": "tt12987664",
-    "tmdb_id": 345291,
+    "tmdb_id": 344964,
     "poster": "https://images.justwatch.com/poster/293976937/s332/mundo-bita.jpg",
     "source_url": "https://www.justwatch.com/br/serie/mundo-bita",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -1063,9 +1063,9 @@
     "source_url": "https://www.justwatch.com/br/filme/na-quadrada-das-aguas-perdidas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-12-21T06:41:39.629Z"
   },
   {
     "id": "acervocult:tvbrasilplay:entre-lua-a-casa-e-sua",
@@ -1080,7 +1080,7 @@
     "source_url": "https://www.justwatch.com/br/filme/entre-lua-a-casa-e-sua",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z"
+    "last_seen": "2026-12-21T06:41:39.628Z"
   },
   {
     "id": "acervocult:tvbrasilplay:peixonauta-agente-secreto-da-o-s-t-r-a",
@@ -1112,7 +1112,7 @@
     "source_url": "https://www.justwatch.com/br/filme/retrato-de-uma-paisagem",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -1132,7 +1132,7 @@
     "source_url": "https://www.justwatch.com/br/serie/trunk-train",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -1149,7 +1149,7 @@
     "source_url": "https://www.justwatch.com/br/serie/carrapatos-e-catapultas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -1183,7 +1183,7 @@
     "source_url": "https://www.justwatch.com/br/filme/devocao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -1203,9 +1203,9 @@
     "source_url": "https://www.justwatch.com/br/filme/transversais-2008",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:23.522Z"
+    "poster_checked_at": "2026-12-21T06:41:39.629Z"
   },
   {
     "id": "acervocult:tvbrasilplay:cartola-musica-para-os-olhos",
@@ -1291,7 +1291,7 @@
     "source_url": "https://www.justwatch.com/br/filme/lua-cambara-nas-escadarias-do-palacio",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -1311,7 +1311,7 @@
     "source_url": "https://www.justwatch.com/br/filme/corisco-and-dada",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [
@@ -1331,7 +1331,7 @@
     "source_url": "https://www.justwatch.com/br/filme/nem-tudo-e-verdade",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z"
   },
@@ -1348,7 +1348,7 @@
     "source_url": "https://www.justwatch.com/br/filme/o-beijo-no-asfalto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:48:44.318Z",
-    "last_seen": "2026-12-14T06:45:24.762Z",
+    "last_seen": "2026-12-21T06:41:39.628Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:48:44.356Z",
     "aliases": [

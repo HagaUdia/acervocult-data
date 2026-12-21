@@ -1,5 +1,54 @@
 [
   {
+    "id": "acervocult:cinemark:dune-messias",
+    "source": "cinemark",
+    "name": "Duna: Parte Três",
+    "year": 2026,
+    "director": "Denis Villeneuve",
+    "type": "movie",
+    "imdb_id": "tt31378509",
+    "tmdb_id": 1170608,
+    "poster": "https://images.justwatch.com/poster/359523513/s332/dune-messias.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/dune-messias",
+    "enrich_status": "matched",
+    "first_seen": "2026-12-21T06:41:32.684Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-12-21T06:41:32.686Z"
+  },
+  {
+    "id": "acervocult:cinemark:one-piece-doble-aventura",
+    "source": "cinemark",
+    "name": "One Piece: Doble Aventura",
+    "year": 2026,
+    "director": "志水淳児",
+    "type": "movie",
+    "imdb_id": null,
+    "tmdb_id": 1858632,
+    "poster": "https://images.justwatch.com/poster/359023404/s332/one-piece-doble-aventura.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/one-piece-doble-aventura",
+    "enrich_status": "matched",
+    "first_seen": "2026-12-21T06:41:32.684Z",
+    "last_seen": "2026-12-21T06:41:32.684Z"
+  },
+  {
+    "id": "acervocult:cinemark:avengers-the-kang-dynasty",
+    "source": "cinemark",
+    "name": "Vingadores: Doomsday",
+    "year": 2026,
+    "director": "Anthony Russo, Joe Russo",
+    "type": "movie",
+    "imdb_id": "tt21357150",
+    "tmdb_id": 1003596,
+    "poster": "https://images.justwatch.com/poster/347581840/s332/avengers-the-kang-dynasty.jpg",
+    "source_url": "https://www.justwatch.com/br/filme/avengers-the-kang-dynasty",
+    "enrich_status": "matched",
+    "first_seen": "2026-12-21T06:41:32.684Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
+    "poster_metahub": true,
+    "poster_checked_at": "2026-12-21T06:41:32.686Z"
+  },
+  {
     "id": "acervocult:cinemark:behemoth-uma-vida-composta-em-pecas",
     "source": "cinemark",
     "name": "Behemoth! - Uma Vida em Pedaços",
@@ -12,7 +61,7 @@
     "source_url": "https://www.justwatch.com/br/filme/behemoth-uma-vida-composta-em-pecas",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -29,7 +78,7 @@
     "source_url": "https://www.justwatch.com/br/filme/o-amor-nao-tira-ferias",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -46,7 +95,7 @@
     "source_url": "https://www.justwatch.com/br/filme/a-paixao-de-cristo",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -63,7 +112,7 @@
     "source_url": "https://www.justwatch.com/br/filme/diario-de-uma-paixao",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -80,7 +129,7 @@
     "source_url": "https://www.justwatch.com/br/filme/shrek",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -97,7 +146,7 @@
     "source_url": "https://www.justwatch.com/br/filme/antes-do-amanhecer",
     "enrich_status": "matched",
     "first_seen": "2026-12-14T06:45:17.486Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-14T06:45:17.504Z"
   },
@@ -114,7 +163,7 @@
     "source_url": "https://www.justwatch.com/br/filme/homem-aranha-4",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -131,7 +180,7 @@
     "source_url": "https://www.justwatch.com/br/filme/minotauro-2026",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -148,7 +197,7 @@
     "source_url": "https://www.justwatch.com/br/filme/noite-ainda-mais-infeliz",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -165,7 +214,7 @@
     "source_url": "https://www.justwatch.com/br/filme/victorian-psycho",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -182,7 +231,7 @@
     "source_url": "https://www.justwatch.com/br/filme/um-tio-quase-perfeito-3",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -199,7 +248,7 @@
     "source_url": "https://www.justwatch.com/br/filme/verao-da-lata-2026-1",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -216,7 +265,7 @@
     "source_url": "https://www.justwatch.com/br/filme/bethlehem-2025",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:34.412Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:34.442Z"
   },
@@ -233,7 +282,7 @@
     "source_url": "https://www.justwatch.com/br/filme/i-play-rocky",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:38:53.048Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:38:53.050Z"
   },
@@ -250,7 +299,7 @@
     "source_url": "https://www.justwatch.com/br/filme/hexed-2026",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:38:53.048Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:38:53.050Z"
   },
@@ -301,7 +350,7 @@
     "source_url": "https://www.justwatch.com/br/filme/pecadora-2026",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:38:53.048Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:38:53.050Z"
   },
@@ -335,7 +384,7 @@
     "source_url": "https://www.justwatch.com/br/filme/the-hunger-games-sunrise-on-the-reaping",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:38:53.048Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:38:53.050Z"
   },
@@ -352,7 +401,7 @@
     "source_url": "https://www.justwatch.com/br/filme/you-can-see-everything",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:38:53.048Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:38:53.050Z"
   },
@@ -369,7 +418,7 @@
     "source_url": "https://www.justwatch.com/br/filme/a-virada-ignicao-da-alma",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:45:14.364Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-16T06:45:14.367Z"
   },
@@ -437,7 +486,7 @@
     "source_url": "https://www.justwatch.com/br/filme/ebenezer-e-os-fantasmas-do-natal",
     "enrich_status": "matched",
     "first_seen": "2026-11-16T06:45:14.364Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-16T06:45:14.367Z"
   },
@@ -556,7 +605,7 @@
     "source_url": "https://www.justwatch.com/br/filme/assalto-a-brasileira",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:07.033Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-09T17:00:07.035Z"
   },
@@ -605,7 +654,7 @@
     "source_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:07.033Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-09T17:00:07.035Z"
   },
@@ -622,7 +671,7 @@
     "source_url": "https://www.justwatch.com/br/filme/gugus-world",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:07.033Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-09T17:00:07.035Z"
   },
@@ -673,7 +722,7 @@
     "source_url": "https://www.justwatch.com/br/filme/os-farofeiros-3",
     "enrich_status": "matched",
     "first_seen": "2026-11-09T17:00:07.033Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-09T17:00:07.035Z"
   },
@@ -741,7 +790,7 @@
     "source_url": "https://www.justwatch.com/br/filme/100-dias",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:43:53.264Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:43:53.290Z"
   },
@@ -758,7 +807,7 @@
     "source_url": "https://www.justwatch.com/br/filme/as-dez-vantagens-de-morrer-depois-de-voce",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:43:53.264Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:43:53.290Z"
   },
@@ -1200,7 +1249,7 @@
     "source_url": "https://www.justwatch.com/br/filme/antartida-2026",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1285,9 +1334,9 @@
     "source_url": "https://www.justwatch.com/br/filme/em-busca-de-tolkien-uma-odisseia-criativa",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:14.367Z"
+    "poster_checked_at": "2026-12-21T06:41:32.686Z"
   },
   {
     "id": "acervocult:cinemark:era-uma-vez-minha-1a-vez",
@@ -1302,7 +1351,7 @@
     "source_url": "https://www.justwatch.com/br/filme/era-uma-vez-minha-1a-vez",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1319,7 +1368,7 @@
     "source_url": "https://www.justwatch.com/br/filme/galinha-pintadinha-o-filme",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1387,7 +1436,7 @@
     "source_url": "https://www.justwatch.com/br/filme/minha-amiga",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1455,7 +1504,7 @@
     "source_url": "https://www.justwatch.com/br/filme/o-diario-de-pilar-na-amazonia-2026",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1574,7 +1623,7 @@
     "source_url": "https://www.justwatch.com/br/filme/se-eu-fosse-voce-3-2026",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1642,7 +1691,7 @@
     "source_url": "https://www.justwatch.com/br/filme/toy-story-5",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },
@@ -1829,7 +1878,7 @@
     "source_url": "https://www.justwatch.com/br/filme/homem-aranha",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:47:27.038Z",
-    "last_seen": "2026-12-14T06:45:17.486Z",
+    "last_seen": "2026-12-21T06:41:32.684Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:47:27.073Z"
   },

@@ -12,7 +12,7 @@
     "source_url": "https://www.justwatch.com/br/serie/paulo-gustavo-em-3-atos",
     "enrich_status": "unmatched",
     "first_seen": "2026-12-14T06:45:28.743Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:roger-waters-this-is-not-a-drill-live-from-prague",
@@ -21,13 +21,13 @@
     "year": 2023,
     "director": "Roger Waters, Sean Evans",
     "type": "movie",
-    "imdb_id": "tt38066457",
+    "imdb_id": "tt27712304",
     "tmdb_id": 1114936,
     "poster": "https://images.justwatch.com/poster/305556939/s332/roger-waters-this-is-not-a-drill-live-from-prague.jpg",
     "source_url": "https://www.justwatch.com/br/filme/roger-waters-this-is-not-a-drill-live-from-prague",
     "enrich_status": "matched",
     "first_seen": "2026-12-07T06:44:47.097Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-12-07T06:44:47.118Z"
   },
@@ -44,7 +44,7 @@
     "source_url": "https://www.justwatch.com/br/serie/atencao-para-o-refrao",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:39:08.731Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:39:08.734Z"
   },
@@ -61,7 +61,7 @@
     "source_url": "https://www.justwatch.com/br/filme/chuck-berry-rock-n-roll",
     "enrich_status": "matched",
     "first_seen": "2026-11-30T06:39:08.731Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-30T06:39:08.734Z"
   },
@@ -347,7 +347,7 @@
     "source_url": "https://www.justwatch.com/br/serie/voz-da-consciencia",
     "enrich_status": "unmatched",
     "first_seen": "2026-11-16T06:45:28.199Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:chorao-marginal-alado",
@@ -362,7 +362,7 @@
     "source_url": "https://www.justwatch.com/br/filme/chorao-marginal-alado",
     "enrich_status": "matched",
     "first_seen": "2026-11-02T06:44:04.821Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-11-02T06:44:04.906Z",
     "aliases": [
@@ -382,7 +382,7 @@
     "source_url": "https://www.justwatch.com/br/serie/alerta-sessions",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-26T06:43:40.290Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:serie-vai-que-cola",
@@ -397,7 +397,7 @@
     "source_url": "https://www.justwatch.com/br/serie/vai-que-cola",
     "enrich_status": "matched",
     "first_seen": "2026-10-26T06:43:40.290Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-26T06:43:40.311Z"
   },
@@ -414,7 +414,7 @@
     "source_url": "https://www.justwatch.com/br/serie/blogueirinha-entrevista",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:blogueirinha-entrevista-o-documentario",
@@ -429,7 +429,7 @@
     "source_url": "https://www.justwatch.com/br/filme/blogueirinha-entrevista-o-documentario",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:serie-e-t-edu-e-tata",
@@ -444,7 +444,7 @@
     "source_url": "https://www.justwatch.com/br/serie/e-t-edu-e-tata",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -461,7 +461,7 @@
     "source_url": "https://www.justwatch.com/br/serie/alem-da-rima",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:apple-music-live-bjork-cornucopia",
@@ -476,7 +476,7 @@
     "source_url": "https://www.justwatch.com/br/filme/apple-music-live-bjork-cornucopia",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -496,7 +496,7 @@
     "source_url": "https://www.justwatch.com/br/filme/cazuza-boas-novas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -516,7 +516,7 @@
     "source_url": "https://www.justwatch.com/br/serie/chapolin-e-os-colorados-2025",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -533,9 +533,9 @@
     "source_url": "https://www.justwatch.com/br/filme/melhores-do-mundo-tela-plana",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:28.220Z"
+    "poster_checked_at": "2026-12-21T06:41:42.876Z"
   },
   {
     "id": "acervocult:multishow:serie-nesse-canto-eu-conto",
@@ -550,7 +550,7 @@
     "source_url": "https://www.justwatch.com/br/serie/nesse-canto-eu-conto",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -567,7 +567,7 @@
     "source_url": "https://www.justwatch.com/br/filme/ritas",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -587,7 +587,7 @@
     "source_url": "https://www.justwatch.com/br/serie/volte-sempre",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -606,7 +606,7 @@
     "first_seen": "2026-10-16T03:49:14.100Z",
     "last_seen": "2026-12-07T06:44:47.097Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:28.220Z"
+    "poster_checked_at": "2026-12-21T06:41:42.876Z"
   },
   {
     "id": "acervocult:multishow:serie-cosme-e-damiao-quase-santos",
@@ -621,7 +621,7 @@
     "source_url": "https://www.justwatch.com/br/serie/cosme-e-damiao-quase-santos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -638,7 +638,7 @@
     "source_url": "https://www.justwatch.com/br/serie/estrela-da-casa",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -655,7 +655,7 @@
     "source_url": "https://www.justwatch.com/br/filme/hate-to-love-nickelback",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -675,7 +675,7 @@
     "source_url": "https://www.justwatch.com/br/filme/one-hand-clapping",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -695,7 +695,7 @@
     "source_url": "https://www.justwatch.com/br/filme/shawn-mendes-for-friends-and-family-only-a-live-concert-film",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -715,7 +715,7 @@
     "source_url": "https://www.justwatch.com/br/filme/suicidal-tendencies-hellfest-2024",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:bono-waiting-on-a-saviour",
@@ -730,7 +730,7 @@
     "source_url": "https://www.justwatch.com/br/filme/bono-waiting-on-a-saviour",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -750,7 +750,7 @@
     "source_url": "https://www.justwatch.com/br/serie/tem-que-suar",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -767,7 +767,7 @@
     "source_url": "https://www.justwatch.com/br/filme/the-stones-and-brian-jones",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -787,7 +787,7 @@
     "source_url": "https://www.justwatch.com/br/serie/familia-paraiso",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -804,9 +804,9 @@
     "source_url": "https://www.justwatch.com/br/filme/220-volts-especial-de-fim-de-ano",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:28.220Z"
+    "poster_checked_at": "2026-12-21T06:41:42.876Z"
   },
   {
     "id": "acervocult:multishow:serie-se-sobreviver-case",
@@ -821,7 +821,7 @@
     "source_url": "https://www.justwatch.com/br/serie/se-sobreviver-case",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -838,7 +838,7 @@
     "source_url": "https://www.justwatch.com/br/serie/o-dono-do-lar",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -855,7 +855,7 @@
     "source_url": "https://www.justwatch.com/br/serie/os-roni",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -872,7 +872,7 @@
     "source_url": "https://www.justwatch.com/br/filme/shakira-in-concert-el-dorado-world-tour",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -889,7 +889,7 @@
     "source_url": "https://www.justwatch.com/br/serie/dra-darci",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -906,7 +906,7 @@
     "source_url": "https://www.justwatch.com/br/serie/a-vila",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -923,7 +923,7 @@
     "source_url": "https://www.justwatch.com/br/serie/lady-night",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -940,7 +940,7 @@
     "source_url": "https://www.justwatch.com/br/serie/to-de-graca",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -957,7 +957,7 @@
     "source_url": "https://www.justwatch.com/br/serie/xilindro",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -974,7 +974,7 @@
     "source_url": "https://www.justwatch.com/br/serie/inesqueciveis-da-musica-brasileira",
     "enrich_status": "unmatched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z"
+    "last_seen": "2026-12-21T06:41:42.875Z"
   },
   {
     "id": "acervocult:multishow:serie-os-suburbanos",
@@ -989,7 +989,7 @@
     "source_url": "https://www.justwatch.com/br/serie/os-suburbanos",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1006,7 +1006,7 @@
     "source_url": "https://www.justwatch.com/br/serie/treme-treme",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1023,7 +1023,7 @@
     "source_url": "https://www.justwatch.com/br/serie/paulo-gustavo-na-estrada",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1040,9 +1040,9 @@
     "source_url": "https://www.justwatch.com/br/serie/premio-multishow-de-humor",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:28.220Z"
+    "poster_checked_at": "2026-12-21T06:41:42.876Z"
   },
   {
     "id": "acervocult:multishow:serie-toma-la-da-ca",
@@ -1057,7 +1057,7 @@
     "source_url": "https://www.justwatch.com/br/serie/toma-la-da-ca",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1074,7 +1074,7 @@
     "source_url": "https://www.justwatch.com/br/serie/cilada-de-verao",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1085,13 +1085,13 @@
     "year": 2001,
     "director": "Maurício Farias, Ary Coslov, Olívia Guimarães",
     "type": "series",
-    "imdb_id": "tt0239169",
+    "imdb_id": "tt0281447",
     "tmdb_id": 220934,
     "poster": "https://images.justwatch.com/poster/204285664/s332/a-grande-familia.jpg",
     "source_url": "https://www.justwatch.com/br/serie/a-grande-familia",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1108,7 +1108,7 @@
     "source_url": "https://www.justwatch.com/br/serie/premio-multishow",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": false,
     "poster_checked_at": "2026-12-14T06:45:28.775Z"
   },
@@ -1125,9 +1125,9 @@
     "source_url": "https://www.justwatch.com/br/filme/whitney-houston-the-concert-for-a-new-south-africa",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": false,
-    "poster_checked_at": "2026-11-16T06:45:28.220Z"
+    "poster_checked_at": "2026-12-21T06:41:42.876Z"
   },
   {
     "id": "acervocult:multishow:jerry-lee-lewis-the-story-of-rock-and-roll",
@@ -1142,7 +1142,7 @@
     "source_url": "https://www.justwatch.com/br/filme/jerry-lee-lewis-the-story-of-rock-and-roll",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   },
@@ -1159,7 +1159,7 @@
     "source_url": "https://www.justwatch.com/br/filme/the-who-the-kids-are-alright-1979",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z",
     "aliases": [
@@ -1179,7 +1179,7 @@
     "source_url": "https://www.justwatch.com/br/serie/o-xavier",
     "enrich_status": "matched",
     "first_seen": "2026-10-16T03:49:14.100Z",
-    "last_seen": "2026-12-14T06:45:28.743Z",
+    "last_seen": "2026-12-21T06:41:42.875Z",
     "poster_metahub": true,
     "poster_checked_at": "2026-10-16T03:49:14.136Z"
   }
