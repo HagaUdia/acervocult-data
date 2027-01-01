@@ -2,8 +2,718 @@
   "id": "berlim",
   "label": "Berlim",
   "kind": "festival",
-  "updated_at": "2026-12-15T07:00:13.767Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "77th Berlin International Film Festival",
+      "source_url": "https://en.wikipedia.org/wiki/77th_Berlin_International_Film_Festival",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "Alpha Gang",
+          "original_name": "Alpha Gang",
+          "year": 2026,
+          "director": [
+            "David Zellner",
+            "Nathan Zellner"
+          ],
+          "imdb_id": "tt32321564",
+          "wikidata_id": "Q103855223",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "special-gala",
+              "label": "Special Gala",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32321564",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Elsinore (filme)",
+          "original_name": "Elsinore",
+          "year": 2026,
+          "director": [
+            "Simon Stone"
+          ],
+          "imdb_id": "tt37363222",
+          "wikidata_id": "Q137722359",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "special-gala",
+              "label": "Special Gala",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37363222",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Housekeeper",
+          "original_name": "The Housekeeper",
+          "year": 2027,
+          "director": [
+            "Richard Eyre"
+          ],
+          "imdb_id": "tt34343560",
+          "wikidata_id": "Q123089696",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "special-gala",
+              "label": "Special Gala",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34343560",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Return of Stanley Atwell",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt36757286",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "special-gala",
+              "label": "Special Gala",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36757286",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Zoma",
+          "original_name": "ZOMA",
+          "year": 2027,
+          "director": [
+            "Alireza Golafshan"
+          ],
+          "imdb_id": "tt35705893",
+          "wikidata_id": "Q142383364",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "special-gala",
+              "label": "Special Gala",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35705893",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Think It's Going to Rain Today",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Brian Bennett"
+          ],
+          "people": [
+            "Brian Bennett"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "special-presentation",
+              "label": "Special Presentation",
+              "result": "selected"
+            }
+          ],
+          "key": "t:i-think-its-going-to-rain-today",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Glamsquad",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Rebecca Zlotowski",
+            "Agathe Riedinger"
+          ],
+          "people": [
+            "Rebecca Zlotowski",
+            "Agathe Riedinger"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "special-series",
+              "label": "Special Series",
+              "result": "selected"
+            }
+          ],
+          "key": "t:glamsquad",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sonnental",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Lennart Ruff"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "special-series",
+              "label": "Special Series",
+              "result": "selected"
+            }
+          ],
+          "key": "t:sonnental",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dying to Love",
+          "original_name": "J'oublierai ton nom",
+          "year": 2027,
+          "director": [
+            "Yann Gonzalez"
+          ],
+          "imdb_id": "tt37651615",
+          "wikidata_id": "Q142535644",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama",
+              "label": "Panorama",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37651615",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "L'uomo che poteva cambiare il mondo",
+          "original_name": "The Man Who Could Have Changed the World",
+          "year": 2027,
+          "director": [
+            "Anne Paulicevich"
+          ],
+          "imdb_id": "tt39720740",
+          "wikidata_id": "Q141913228",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama",
+              "label": "Panorama",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39720740",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "She Gets It from Me",
+          "original_name": "She Gets It from Me",
+          "year": 2027,
+          "director": [
+            "Julia von Heinz"
+          ],
+          "imdb_id": "tt23056886",
+          "wikidata_id": "Q141278431",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama",
+              "label": "Panorama",
+              "result": "selected"
+            }
+          ],
+          "key": "tt23056886",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Violence Violence (film)",
+          "original_name": "Violence Violence",
+          "year": 2027,
+          "director": [
+            "Antonia Campbell-Hughes"
+          ],
+          "imdb_id": "tt32828808",
+          "wikidata_id": "Q142456943",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama",
+              "label": "Panorama",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32828808",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Super Boobs",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Constanze Klaue"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premieres",
+              "label": "Premieres",
+              "result": "selected"
+            }
+          ],
+          "key": "t:super-boobs",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Beyond the Street",
+          "original_name": "Jenseits der Straße - Eine Tragödie des Alltags",
+          "year": 1929,
+          "director": [
+            "Leo Mittler"
+          ],
+          "imdb_id": "tt0020044",
+          "wikidata_id": "Q14949852",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "berlinale-classics",
+              "label": "Berlinale Classics",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0020044",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Akira",
+          "original_name": "Akira",
+          "year": 1988,
+          "director": [
+            "Katsuhiro Otomo"
+          ],
+          "imdb_id": "tt0094625",
+          "wikidata_id": "Q1905968",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0094625",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Born in Flames",
+          "original_name": "Born in Flames",
+          "year": 1983,
+          "director": [
+            "Lizzie Borden"
+          ],
+          "imdb_id": "tt0085267",
+          "wikidata_id": "Q893926",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0085267",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bunker Palace Hôtel",
+          "original_name": "Bunker Palace Hôtel",
+          "year": 1989,
+          "director": [
+            "Enki Bilal"
+          ],
+          "imdb_id": "tt0096994",
+          "wikidata_id": "Q1763838",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0096994",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Code 46",
+          "original_name": "Code 46",
+          "year": 2003,
+          "director": [
+            "Michael Winterbottom"
+          ],
+          "imdb_id": "tt0345061",
+          "wikidata_id": "Q1105584",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0345061",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cold Tropics",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Kleber Mendonça Filho"
+          ],
+          "people": [
+            "Kleber Mendonça Filho"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "t:cold-tropics",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Colossus: The Forbin Project",
+          "original_name": "Colossus: The Forbin Project",
+          "year": 1970,
+          "director": [
+            "Joseph Sargent"
+          ],
+          "imdb_id": "tt0064177",
+          "wikidata_id": "Q1111873",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0064177",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Decoder",
+          "original_name": "Decoder",
+          "year": 1984,
+          "director": [
+            "Muscha"
+          ],
+          "imdb_id": "tt0087129",
+          "wikidata_id": "Q15623046",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0087129",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dislocation",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Huang Jianxin"
+          ],
+          "people": [
+            "Huang Jianxin"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "t:dislocation",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Distrito 9",
+          "original_name": "District 9",
+          "year": 2009,
+          "director": [
+            "Neill Blomkamp"
+          ],
+          "imdb_id": "tt1136608",
+          "wikidata_id": "Q201819",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt1136608",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "New York 1997",
+          "original_name": "Escape from New York",
+          "year": 1981,
+          "director": [
+            "John Carpenter"
+          ],
+          "imdb_id": "tt0082340",
+          "wikidata_id": "Q403033",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0082340",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Golem",
+          "original_name": "Golem",
+          "year": 1980,
+          "director": [
+            "Piotr Szulkin"
+          ],
+          "imdb_id": "tt0080806",
+          "wikidata_id": "Q4141402",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0080806",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Johnny Mnemonic",
+          "original_name": "Johnny Mnemonic",
+          "year": 1995,
+          "director": [
+            "Robert Longo"
+          ],
+          "imdb_id": "tt0113481",
+          "wikidata_id": "Q1129069",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0113481",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Last Days of Gomorrah",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Helma Sanders-Brahms"
+          ],
+          "people": [
+            "Helma Sanders-Brahms"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "t:the-last-days-of-gomorrah",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Logan's Run",
+          "original_name": "Logan's Run",
+          "year": 1976,
+          "director": [
+            "Michael Anderson"
+          ],
+          "imdb_id": "tt0074812",
+          "wikidata_id": "Q503018",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0074812",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Metrópolis",
+          "original_name": "Metoroporisu",
+          "year": 2001,
+          "director": [
+            "Rintaro"
+          ],
+          "imdb_id": "tt0293416",
+          "wikidata_id": "Q640695",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0293416",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Nuclear Shelter",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Roberto Pires"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "t:nuclear-shelter",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "RoboCop",
+          "original_name": "RoboCop",
+          "year": 1987,
+          "director": [
+            "Paul Verhoeven"
+          ],
+          "imdb_id": "tt0093870",
+          "wikidata_id": "Q372514",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0093870",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tank Girl",
+          "original_name": "Tank Girl",
+          "year": 1995,
+          "director": [
+            "Rachel Talalay"
+          ],
+          "imdb_id": "tt0114614",
+          "wikidata_id": "Q2300632",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0114614",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Visitor to a Museum",
+          "original_name": "Posetitel muzeya",
+          "year": 1989,
+          "director": [
+            "Konstantin Lopushansky"
+          ],
+          "imdb_id": "tt0173024",
+          "wikidata_id": "Q4373649",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0173024",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Welcome II the Terrordome",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Ngozi Onwurah"
+          ],
+          "people": [
+            "Ngozi Onwurah"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "retrospective-rage-against-the-machine",
+              "label": "Retrospective — Rage Against the Machine",
+              "result": "selected"
+            }
+          ],
+          "key": "t:welcome-ii-the-terrordome",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "76th Berlin International Film Festival",

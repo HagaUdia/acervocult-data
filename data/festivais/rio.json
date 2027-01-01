@@ -2,8 +2,6480 @@
   "id": "rio",
   "label": "Festival do Rio",
   "kind": "festival",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "Festival do Rio 2027",
+      "source_url": "https://www.festivaldorio.com.br/br/filmes",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "100 Dias",
+          "original_name": "100 Dias",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt15006536",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-gala-de-encerramento",
+              "label": "Première Brasil: Gala de Encerramento",
+              "result": "selected"
+            }
+          ],
+          "key": "tt15006536",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "144 – Apocalipse Não",
+          "original_name": "144 – Apocalypse Not",
+          "year": null,
+          "director": [
+            "João Paulo Cuenca"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:144-apocalipse-nao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Lugar Para se Curar",
+          "original_name": "15/18",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42826707",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42826707",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "3 Semanas Depois",
+          "original_name": "3 nedelje posle",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35351269",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35351269",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "3x4",
+          "original_name": "3x4",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46094349",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46094349",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "9 Templos Para o Céu",
+          "original_name": "9 wat su sawan",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37740247",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37740247",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Casa de Dona Carlota",
+          "original_name": "The House of Dona Carlota",
+          "year": null,
+          "director": [
+            "Lili Fialho",
+            "Bruna Linzmeyer"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-casa-de-dona-carlota",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Casa do Pai",
+          "original_name": "The Father's House",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt49798027",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt49798027",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Extraordinária Vida de Vera Valdez",
+          "original_name": "The Extraordinary Life of Vera Valdez",
+          "year": null,
+          "director": [
+            "Fabio Meira"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-extraordinaria-vida-de-vera-valdez",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Fabulosa Máquina do Tempo",
+          "original_name": "A Fabulosa Máquina do Tempo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39206678",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39206678",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Uma Família Feliz",
+          "original_name": "A Happy Family",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43329763",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43329763",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Longo Inverno",
+          "original_name": "A Long Winter",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38220998",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38220998",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Margem do Rio",
+          "original_name": "A Margem do Rio",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33037670",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33037670",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Professora de Francês",
+          "original_name": "The French Teacher",
+          "year": null,
+          "director": [
+            "Ricardo Alves Jr"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-professora-de-frances",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Última Noite",
+          "original_name": "One Last Night",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt44863270",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca",
+              "label": "Première Brasil: Panorama Carioca",
+              "result": "selected"
+            }
+          ],
+          "key": "tt44863270",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Em Segredo",
+          "original_name": "À voix basse",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33515714",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33515714",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Agentes Muito Especiais",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt38208306",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38208306",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cidadão Osama",
+          "original_name": "Al mowaten Osama",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43704371",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43704371",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Aldir Blanc - Resposta ao Tempo",
+          "original_name": "Aldir Blanc - Response to Time",
+          "year": null,
+          "director": [
+            "Marcus Fernando",
+            "Hugo Sukman"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:aldir-blanc-resposta-ao-tempo",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Alegria Brasil, estrelando Maria Alcina",
+          "original_name": "Joyfull Brasil, starring Maria Alcina",
+          "year": null,
+          "director": [
+            "Elizabete Martins Campos"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:alegria-brasil-estrelando-maria-alcina",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Allegro Pastell",
+          "original_name": "Allegro Pastell",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt31041943",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31041943",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Alucinação",
+          "original_name": "Delusion",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt51057542",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "tt51057542",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amadeo e o Hipotético Mundo Novo",
+          "original_name": "Amadeo e o Hipotético Mundo Novo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43299790",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43299790",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amazomania",
+          "original_name": "Amazomania",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39920935",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39920935",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amílcar",
+          "original_name": "Amilcar",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt6384130",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt6384130",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amor e Fé - Chica Xavier",
+          "original_name": "Love and Faith – Chica Xavier",
+          "year": null,
+          "director": [
+            "Clementino Junior"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:amor-e-fe-chica-xavier",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amor Inteligente",
+          "original_name": "Smart Love",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt47655573",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt47655573",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amora",
+          "original_name": "Amora",
+          "year": null,
+          "director": [
+            "Juliana Rojas"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-especial-series-brasileiras",
+              "label": "Première Brasil: Especial Séries Brasileiras",
+              "result": "selected"
+            }
+          ],
+          "key": "t:amora",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Anatomia do Caos",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35095917",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35095917",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Enjaulados",
+          "original_name": "Animol",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33995791",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33995791",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Antígona 442 a.C",
+          "original_name": null,
+          "year": 2021,
+          "director": [],
+          "imdb_id": "tt16951674",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt16951674",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Gruta",
+          "original_name": "Arkoudotrypa",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt33400312",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33400312",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Dez Vantagens de Morrer Depois de Você",
+          "original_name": "Ten Reasons to Die After You",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39565792",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39565792",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As dores do mundo: Hyldon",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt38504125",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38504125",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Memória sob Custódia",
+          "original_name": "Kuang wang jing tan",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38893248",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38893248",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Baile das Luzes",
+          "original_name": "Baile das Luzes",
+          "year": null,
+          "director": [
+            "Vincent Rosenblatt"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:baile-das-luzes",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bajañí",
+          "original_name": "Bajañí",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43685656",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43685656",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Balcânica",
+          "original_name": "Balcanica",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43686481",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43686481",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Barbara Forever",
+          "original_name": "Barbara Forever",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39150008",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39150008",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ben'Imana: Filhas de Deus",
+          "original_name": "Ben'Imana",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38820979",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38820979",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Better Future",
+          "original_name": "Better Future",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt49810593",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt49810593",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Boulevard Arrudas",
+          "original_name": "Arrudas Boulevard",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35689738",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35689738",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bucking Fastard",
+          "original_name": "Bucking Fastard",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35670577",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35670577",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bucks Harbor",
+          "original_name": "Bucks Harbor",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39210397",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39210397",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cadu Barcellos - Cria não morre, vira lenda",
+          "original_name": "Cadu Barcellos: Legends never die, they live forever",
+          "year": null,
+          "director": [
+            "Wagner Novais"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-premiere-brasil-itinerarios-unicos",
+              "label": "Première Brasil: Première Brasil - Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:cadu-barcellos-cria-nao-morre-vira-lenda",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cansei de Ser Galã",
+          "original_name": "Cansei de ser galã",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46052494",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46052494",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cão Sem Plumas",
+          "original_name": "Dog Without Feathers",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46655830",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46655830",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 1: Primórdios – anos 1920: Relatos de Viagem, Poder e Povo",
+          "original_name": "Capítulo 1: Primórdios – anos 1920: Relatos de Viagem, Poder e Povo",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-1-primordios-anos-1920-relatos-de-viagem-poder-e-povo",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 11 – Anos 1990: Consagração",
+          "original_name": "Capítulo 11 – Anos 1990: Consagração",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-11-anos-1990-consagracao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 12 – Anos 2000: Um Dia em Setembro",
+          "original_name": "Capítulo 12 – Anos 2000: Um Dia em Setembro",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-12-anos-2000-um-dia-em-setembro",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 16 – Anos 2020: Tudo o que Respira",
+          "original_name": "Capítulo 16 – Anos 2020: Tudo o que Respira",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-16-anos-2020-tudo-o-que-respira",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 5: Anos 1960: A Recusa em Obedecer",
+          "original_name": "Capítulo 5: Anos 1960: A Recusa em Obedecer",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-5-anos-1960-a-recusa-em-obedecer",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Capítulo 9 – Anos 1980: Detetives",
+          "original_name": "Capítulo 9 – Anos 1980: Detetives",
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:capitulo-9-anos-1980-detetives",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cinzas na Boca",
+          "original_name": "Ceniza en la boca",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35717186",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35717186",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Quarto 666",
+          "original_name": "Room 666",
+          "year": null,
+          "director": [
+            "Wim Wenders"
+          ],
+          "people": [],
+          "year_hint": 1982,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:quarto-666",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Chica Checa",
+          "original_name": "Chica Checa",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt13665532",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt13665532",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Chuva Ácida: Histórias do Crepúsculo de Cubatão",
+          "original_name": "Acid Rain: Stories from Crepúsculo de Cubatão",
+          "year": null,
+          "director": [
+            "Cláudia Pereira"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-midnight-movies",
+              "label": "Première Brasil: Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "t:chuva-acida-historias-do-crepusculo-de-cubatao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cidade de Deus: A Luta Não Para",
+          "original_name": "City of God: The Fight Rages On",
+          "year": null,
+          "director": [
+            "Aly Muritiba"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-especial-series-brasileiras",
+              "label": "Première Brasil: Especial Séries Brasileiras",
+              "result": "selected"
+            }
+          ],
+          "key": "t:cidade-de-deus-a-luta-nao-para",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cinderela do Samba",
+          "original_name": "Cinderella of Samba",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt50552207",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt50552207",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Casamento de Djinn",
+          "original_name": "Cinlerin Dügünü",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42761198",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42761198",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Club Kid",
+          "original_name": "Club Kid",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38058097",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "gala-de-encerramento",
+              "label": "Gala de Encerramento",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38058097",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Congo Boy",
+          "original_name": "Congo Boy",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41592086",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41592086",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Consolo",
+          "original_name": "Consolo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt45113936",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt45113936",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cony, retrato íntimo",
+          "original_name": "Cony, intimate Portrait",
+          "year": null,
+          "director": [
+            "Marcos Ribeiro"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:cony-retrato-intimo",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Covarde",
+          "original_name": "Coward",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39328391",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39328391",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rapsódia Fantástica",
+          "original_name": "Da Xi Yang",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32272953",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32272953",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dau",
+          "original_name": "Dau",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43702526",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43702526",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Querida Ajayi",
+          "original_name": "Dear Ajayi",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43701760",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43701760",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Delegado",
+          "original_name": "Delegado",
+          "year": null,
+          "director": [
+            "Leonardo Lacca",
+            "Marcelo Lordello"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-especial-series-brasileiras",
+              "label": "Première Brasil: Especial Séries Brasileiras",
+              "result": "selected"
+            }
+          ],
+          "key": "t:delegado",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Depois do Impacto: A História do Coritiba Crocodiles",
+          "original_name": "After Contact",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43756808",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43756808",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Einstein do Sexo",
+          "original_name": "Der Einstein des Sex",
+          "year": 1999,
+          "director": [],
+          "imdb_id": "tt0161542",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0161542",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Homem Perdido",
+          "original_name": "Der verlorene Mann",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39602467",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39602467",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "(Des)controle",
+          "original_name": "(Un)control",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt33825630",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33825630",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Corações Desertos",
+          "original_name": "Desert Hearts",
+          "year": 1985,
+          "director": [],
+          "imdb_id": "tt0089015",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0089015",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Depois de Elena",
+          "original_name": "Después de Elena",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt9155228",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt9155228",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Diário do Fogo",
+          "original_name": "Diário do Fogo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41999838",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41999838",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Bettwurst",
+          "original_name": "Die Bettwurst",
+          "year": 1971,
+          "director": [],
+          "imdb_id": "tt0065465",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0065465",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Rebelião",
+          "original_name": "The Rebellion",
+          "year": null,
+          "director": [
+            "Michael Haneke"
+          ],
+          "people": [],
+          "year_hint": 1993,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-rebeliao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Cheiro das Maçãs",
+          "original_name": "Die Reuk van Appels",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36594684",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36594684",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Diya - O Preço do Sangue",
+          "original_name": "Diya",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36154131",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36154131",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Douglas Gordon por Douglas Gordon",
+          "original_name": "Douglas Gordon By Douglas Gordon",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38672620",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38672620",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dragões",
+          "original_name": "Dragoons",
+          "year": null,
+          "director": [
+            "Miguel Antunes Ramos"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "t:dragoes",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Três Caminhos para o Lago",
+          "original_name": "Three Paths to The Lake",
+          "year": 1976,
+          "director": [],
+          "imdb_id": "tt0074432",
+          "wikidata_id": null,
+          "type": "tvMovie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0074432",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dua - Tempos de Guerra",
+          "original_name": "Dua",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38765198",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38765198",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Duwid Tuminzik - Makunaima é Duwid?",
+          "original_name": "Duwid Tuminzik - is Makunaima Duwid?",
+          "year": null,
+          "director": [
+            "Gustavo Caboco Wapixana"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas-curtas",
+              "label": "Première Brasil: O Estado das Coisas - Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:duwid-tuminzik-makunaima-e-duwid",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Filho da Poeira",
+          "original_name": "Dziecko z pylu",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt19815868",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt19815868",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Oito Pontes",
+          "original_name": "Eight Bridges",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39369947",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39369947",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Degelo",
+          "original_name": "El deshielo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39571626",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39571626",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Jardim Que Sonhamos",
+          "original_name": "El jardín que soñamos",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39367313",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39367313",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Jogo",
+          "original_name": "El partido",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41593328",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41593328",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Trem Fluvial",
+          "original_name": "El tren fluvial",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39381628",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39381628",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ela Foi Ali Guardar o Coração na Geladeira",
+          "original_name": "She Put Away Her Heart in the Fridge",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt40250568",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40250568",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Elza",
+          "original_name": "Elza",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt48395042",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "tt48395042",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Famílias de Emi",
+          "original_name": "Emi",
+          "year": null,
+          "director": [
+            "Ezequiel Erriquez Mena"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "t:as-familias-de-emi",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sinta-se em Casa",
+          "original_name": "Enjoy Your Stay",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38809417",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38809417",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Especial Afronta!",
+          "original_name": "Afronta! Special",
+          "year": null,
+          "director": [
+            "Juliana Vicente",
+            "Carol Aó",
+            "Hanna Batista",
+            "Washington Deoli"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-especial-series-brasileiras",
+              "label": "Première Brasil: Especial Séries Brasileiras",
+              "result": "selected"
+            }
+          ],
+          "key": "t:especial-afronta",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Esperança",
+          "original_name": "Esperança",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43753798",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43753798",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Histórias de Família",
+          "original_name": "Etwas ganz Besonderes",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39382755",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39382755",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Eu e Meu Avô Nihonjin",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36640006",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36640006",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Euforia",
+          "original_name": "Euphoria",
+          "year": 2022,
+          "director": [],
+          "imdb_id": "tt30448039",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30448039",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Segredo de Eva",
+          "original_name": "Eva",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39315219",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39315219",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Todo Mundo Curte Bill Evans",
+          "original_name": "Everybody Digs Bill Evans",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt34347792",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34347792",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pai e Pai",
+          "original_name": "Father, Father",
+          "year": null,
+          "director": [
+            "Jake Witzenfeld"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pai-e-pai",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Feito Pipa",
+          "original_name": "Feito Pipa",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt11826250",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt11826250",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fernanda",
+          "original_name": "Fernanda",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33307555",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33307555",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fissuras",
+          "original_name": "Fissures",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt44654613",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt44654613",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "FLORA & AIRTO: O Som Revolucionário",
+          "original_name": "FLORA & AIRTO: the Revolutionary Sound",
+          "year": null,
+          "director": [
+            "Jom Tob Azulay"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:flora-airto-o-som-revolucionario",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Floresta do Fim do Mundo",
+          "original_name": "Forest of the End of the World",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39384289",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39384289",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fortaleza",
+          "original_name": "Fortaleza",
+          "year": null,
+          "director": [
+            "Michel Stolnicki"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "t:fortaleza",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "De Dentro para Fora — A Arquitetura de Peter Zumthor",
+          "original_name": "From Inside Out - The Architecture of Peter Zumthor",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43704808",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43704808",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fui Olhar Você Dormir",
+          "original_name": "I Went to Check On You Sleep",
+          "year": null,
+          "director": [
+            "Anna Azevedo"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "t:fui-olhar-voce-dormir",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fundura",
+          "original_name": "Fundura",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt49785356",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt49785356",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Funk",
+          "original_name": "Funk",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41963466",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41963466",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Furies",
+          "original_name": "Furies",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36985382",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36985382",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cartas Amarelas",
+          "original_name": "Gelbe Briefe",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32888226",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32888226",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Monstro Gentil",
+          "original_name": "Gentle Monster",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37020296",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37020296",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Gerry Adams: O Levante de Ballymurphy",
+          "original_name": "Gerry Adams: a Ballymurphy man",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt37096766",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37096766",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Glaxo",
+          "original_name": "Glaxo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38494637",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38494637",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Zona Zero",
+          "original_name": "Gunche",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt34385135",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34385135",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Guo Ran: Dias de Espera",
+          "original_name": "Guo Ran",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt35049932",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35049932",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sheep in the Box",
+          "original_name": "Hako no naka no hitsuji",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38551209",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38551209",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Halima",
+          "original_name": "Halima",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43586489",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43586489",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Flor de Fogo",
+          "original_name": "Fire Flower",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43665990",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43665990",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Hangar Vermelho",
+          "original_name": "Hangar Rojo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37664358",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37664358",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amor Bruto",
+          "original_name": "Härte",
+          "year": 2015,
+          "director": [],
+          "imdb_id": "tt4363672",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt4363672",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Parasita do Coração",
+          "original_name": "Heartworm",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt26081570",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt26081570",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "HELENA! CINEMA!",
+          "original_name": "HELENA! CINEMA!",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39750710",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39750710",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Seu Inferno Particular",
+          "original_name": "Her Private Hell",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36629665",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36629665",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Histórias Noturnas",
+          "original_name": "Histoires de la nuit",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt30495381",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30495381",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Contos Paralelos",
+          "original_name": "Histoires parallèles",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36646880",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36646880",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Conversa com o Mar",
+          "original_name": "Conversation With The Sea",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43704159",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43704159",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Holy Wood Dust",
+          "original_name": "Holy Wood Dust",
+          "year": null,
+          "director": [
+            "Victor Kossakovsky"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:holy-wood-dust",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Homem com H",
+          "original_name": "Homem com H",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt35301431",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35301431",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Hope - O Primeiro Impacto",
+          "original_name": "Hopeu",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27369017",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27369017",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pequenas Grandes Coisas",
+          "original_name": "Big Little Things",
+          "year": null,
+          "director": [
+            "Michelle Zhou"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pequenas-grandes-coisas",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Eu Juro",
+          "original_name": "I Swear",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt31514146",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31514146",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I want your sex",
+          "original_name": "I want your sex",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32332915",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32332915",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Identitti - Quem Você Pensa que É?",
+          "original_name": "Identitti",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36290176",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36290176",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Se Eu Partir, Vão Sentir Minha Falta?",
+          "original_name": "If I Go Will They Miss Me",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39151344",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39151344",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vou Embora em Junho",
+          "original_name": "I'll Be Gone in June",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt23143606",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt23143606",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Iluminada",
+          "original_name": "Iluminada",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43296542",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43296542",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "In Waves",
+          "original_name": "In Waves",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27672817",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27672817",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ink",
+          "original_name": "Ink",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37967547",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37967547",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Isabel",
+          "original_name": "Isabel",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35748025",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35748025",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Iván & Hadoum",
+          "original_name": "Iván & Hadoum",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27219371",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27219371",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Janela da Alma",
+          "original_name": "Janela da Alma",
+          "year": 2001,
+          "director": [],
+          "imdb_id": "tt0297986",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours-especial",
+              "label": "Première Brasil: Hors Concours Especial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0297986",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jardim dos Silêncios",
+          "original_name": "Garden of Silences",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46750263",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46750263",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jaripeo",
+          "original_name": "Jaripeo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38589440",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38589440",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jean-Michel Basquiat",
+          "original_name": "Jean-Michel Basquiat",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36957857",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36957857",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cassowary",
+          "original_name": "Cassowary",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41142184",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41142184",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jim Queen",
+          "original_name": "Jim Queen",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36955518",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36955518",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Caminho",
+          "original_name": "Jiuri ganeun gil",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt38518448",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38518448",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Joqueta",
+          "original_name": "Joqueta",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37286961",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37286961",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Josephine - Fragmentos de um Crime",
+          "original_name": "Josephine",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32321285",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32321285",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Justino - Nos Bastidores do Reino",
+          "original_name": "Justino - Nos Bastidores do Reino",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43694434",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43694434",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "No Good Men",
+          "original_name": "Kabul Jan",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt13868840",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt13868840",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Kasa Branca",
+          "original_name": "Kasa Branca",
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt27911484",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27911484",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Saída de Segurança",
+          "original_name": "Safe Exit",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39367431",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39367431",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Faca: Reflexões Sobre um Atentado",
+          "original_name": "Knife: The Attempted Murder of Salman Rushdie",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32534849",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32534849",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Bola Preta",
+          "original_name": "The Black Ball",
+          "year": null,
+          "director": [
+            "Javier Calvo",
+            "Javier Ambrossi"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "gala-de-abertura",
+              "label": "Gala de Abertura",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-bola-preta",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Boa Filha",
+          "original_name": "The Good Daughter",
+          "year": null,
+          "director": [
+            "Júlia de Paz Solvas"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-boa-filha",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Gradiva",
+          "original_name": "La gradiva",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36107185",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36107185",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Ilusão de um Verão sem Fim",
+          "original_name": "The Illusion of an Everlasting Summer",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38468616",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38468616",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Mais Doce",
+          "original_name": "La más dulce",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36629723",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36629723",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La Perra",
+          "original_name": "La Perra",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38468551",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38468551",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Piscina",
+          "original_name": "La Piscine",
+          "year": 1969,
+          "director": [],
+          "imdb_id": "tt0064816",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0064816",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Terceira Noite",
+          "original_name": "La troisième nuit",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35422726",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35422726",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Visita da Velha Senhora",
+          "original_name": "The Visit of the Old Lady",
+          "year": null,
+          "director": [
+            "Alberto Cavalcanti"
+          ],
+          "people": [],
+          "year_hint": 1971,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-visita-da-velha-senhora",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lady",
+          "original_name": "Lady",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38111477",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38111477",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Caso Marie-Claire",
+          "original_name": "L'affaire Marie-Claire",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35494574",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35494574",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lagoa do Abandono",
+          "original_name": "Lake Messejana",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43702689",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43702689",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lali: Entre os Vivos e os Mortos",
+          "original_name": "Lali",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39368520",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39368520",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Laser-Gato",
+          "original_name": "Laser-Gato",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42006686",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42006686",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Rosas de Marrakech",
+          "original_name": "The Roses of Marrakech",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43424369",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43424369",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Madame",
+          "original_name": "Le triangle d'or",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39462979",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39462979",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vertigem",
+          "original_name": "Le vertige",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42575634",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42575634",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lêmingues, parte I: Arcádia",
+          "original_name": "Lemmings I: Arcadia",
+          "year": null,
+          "director": [
+            "Michael Haneke"
+          ],
+          "people": [],
+          "year_hint": 1979,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:lemingues-parte-i-arcadia",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lêmingues, parte II: Feridas",
+          "original_name": "Lemmings II: Injuries",
+          "year": null,
+          "director": [
+            "Michael Haneke"
+          ],
+          "people": [],
+          "year_hint": 1979,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:lemingues-parte-ii-feridas",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Crianças Estão Bem",
+          "original_name": "Les enfants vont bien",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt35455855",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35455855",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Me Deixa Ser",
+          "original_name": "Let Us Be",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33197724",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-premiere-brasil-itinerarios-unicos",
+              "label": "Première Brasil: Première Brasil - Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33197724",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Leviticus",
+          "original_name": "Leviticus",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39143902",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39143902",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Resto é Ruído",
+          "original_name": "Everything Else is Noise",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39383384",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39383384",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Objeto do Delito",
+          "original_name": "L'objet du délit",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37535559",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37535559",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "LONDON",
+          "original_name": "LONDON",
+          "year": null,
+          "director": [
+            "Victor Di Marco",
+            "Márcio Picoli"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "t:london",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Love Kills",
+          "original_name": "Love Kills",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt30582271",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30582271",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Making Marie Antoinette",
+          "original_name": "Making Marie Antoinette",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43656794",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43656794",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Malick",
+          "original_name": "Malick",
+          "year": null,
+          "director": [
+            "Cassio Tolpolar",
+            "Modou Awa Dieye"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:malick",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Malu",
+          "original_name": "Malu",
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt28500076",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt28500076",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Manas",
+          "original_name": "Manas",
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt27911420",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27911420",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Maria de Maria",
+          "original_name": "Maria of Maria",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36753089",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36753089",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Maria Vitória",
+          "original_name": "Maria Vitória",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt33053905",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33053905",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Marília Mendonça: Sentimento Louco",
+          "original_name": "Marília Mendonça: All the Feels",
+          "year": null,
+          "director": [
+            "Susanna Lira"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-especial-series-brasileiras",
+              "label": "Première Brasil: Especial Séries Brasileiras",
+              "result": "selected"
+            }
+          ],
+          "key": "t:marilia-mendonca-sentimento-louco",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mario Carneiro - Gravura Feita com Luz",
+          "original_name": "Mario Carneiro: Cinema is Printmaking with Light",
+          "year": null,
+          "director": [
+            "Beth Formaggini"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:mario-carneiro-gravura-feita-com-luz",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Os Frutos da Terra",
+          "original_name": "Markens grøde",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt5782552",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt5782552",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mata",
+          "original_name": "Mata",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35671745",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35671745",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Matapanki",
+          "original_name": "Matapanki",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36598374",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36598374",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Me Nego Completamente",
+          "original_name": "I Absolutely Refuse",
+          "year": null,
+          "director": [
+            "Nina Wara Carrasco Gómez"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "t:me-nego-completamente",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Medley",
+          "original_name": "Medley",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt34452103",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34452103",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Minhas mães – Em Busca de rastros em riga",
+          "original_name": "Two Mothers",
+          "year": 2007,
+          "director": [],
+          "imdb_id": "tt1139364",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt1139364",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Memória de Menina",
+          "original_name": "A Girl's Story",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39088978",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39088978",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Milton Bituca Nascimento",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36286848",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36286848",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Minha Primeira Namorada",
+          "original_name": "My First Love",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43620160",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43620160",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mira",
+          "original_name": "Mira",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43679334",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43679334",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Casa em Queda",
+          "original_name": "Falling House",
+          "year": null,
+          "director": [
+            "Mohsen Gharaei"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:casa-em-queda",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Morfeu e Caronte",
+          "original_name": "Morfeu e Caronte",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43619271",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-midnight-movies",
+              "label": "Première Brasil: Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43619271",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Mãe Bruxa",
+          "original_name": "Motherwitch",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt20249852",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt20249852",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mounir",
+          "original_name": "Mounir",
+          "year": null,
+          "director": [
+            "Juliana Borges"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-premiere-brasil-itinerarios-unicos",
+              "label": "Première Brasil: Première Brasil - Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:mounir",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mr. Wonderful",
+          "original_name": "Mr. Wonderful",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt47661872",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt47661872",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mãe, Engravidei de um Alien",
+          "original_name": "Mum, I'm Alien Pregnant",
+          "year": null,
+          "director": [
+            "Thunderlips"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "t:mae-engravidei-de-um-alien",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mussum, o Filmis",
+          "original_name": null,
+          "year": 2023,
+          "director": [],
+          "imdb_id": "tt18560202",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt18560202",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mistérios da Carne",
+          "original_name": "Mysterious Skin",
+          "year": 2004,
+          "director": [],
+          "imdb_id": "tt0370986",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0370986",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Nação Ubuntu - A Voz dos Silenciados",
+          "original_name": "Ubuntu Nation - The Voice of the Voiceless",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43598399",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43598399",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Diários de Nagi",
+          "original_name": "Nagi daiarî",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt28551050",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt28551050",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Não Estamos Sonhando",
+          "original_name": "We Are Not Dreaming",
+          "year": null,
+          "director": [
+            "Ulisses Arthur"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:nao-estamos-sonhando",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Quem Matou Narciso?",
+          "original_name": "Narciso",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt13129406",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt13129406",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sr. Nelson, o senhor Matou Pessoas?",
+          "original_name": "Nelson-san, anata wa hito o koro shimashita ka?",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41240964",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41240964",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sem Dor",
+          "original_name": "Painless",
+          "year": null,
+          "director": [
+            "Gianni Amelio"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "t:sem-dor",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ney por Trás das Máscaras",
+          "original_name": "Ney Behind the Masks",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42932006",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42932006",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Não É o Homossexual Que É Perverso, Mas a Situação Em Que Ele Vive",
+          "original_name": "Nicht der Homosexuelle ist pervers, sondern die Situation, in der er lebt",
+          "year": 1971,
+          "director": [],
+          "imdb_id": "tt0066136",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0066136",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "No Passo da Cobra",
+          "original_name": "The Serpent Pace",
+          "year": null,
+          "director": [
+            "Estêvão Ciavatta Pantoja"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:no-passo-da-cobra",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Homem do seu Tempo",
+          "original_name": "Notre salut",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41593304",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41593304",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Nós Somos os Frutos da Floresta",
+          "original_name": "Nous sommes les fruits de la forêt",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt38588387",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38588387",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Capitão Engarrafado",
+          "original_name": "The Bottled Captain",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41342463",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-nova-geracao",
+              "label": "Première Brasil: Nova Geração",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41342463",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Cinema Possível",
+          "original_name": "The Possible Cinema",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt45368255",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca",
+              "label": "Première Brasil: Panorama Carioca",
+              "result": "selected"
+            }
+          ],
+          "key": "tt45368255",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Deserto de Luiza",
+          "original_name": "Luiza's Desert",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33510646",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33510646",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Diário de Pilar na Amazônia",
+          "original_name": "O Diário de Pilar na Amazônia",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34382344",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34382344",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Filho da Puta",
+          "original_name": "O filho da puta",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43596754",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43596754",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Gesto Entre Nós",
+          "original_name": "The Gesture Between Us",
+          "year": null,
+          "director": [
+            "Roberto Bomtempo"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:o-gesto-entre-nos",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O sertão das nossas memórias",
+          "original_name": "The hinterlands of our memories",
+          "year": null,
+          "director": [
+            "Lucia Murat"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "t:o-sertao-das-nossas-memorias",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Tempo e o Lugar",
+          "original_name": "A Time and Place",
+          "year": 2008,
+          "director": [],
+          "imdb_id": "tt6447454",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours-especial",
+              "label": "Première Brasil: Hors Concours Especial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt6447454",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Último Azul",
+          "original_name": "O Último Azul",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt35340614",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35340614",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Último Episódio",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt14797230",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt14797230",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Oceânico",
+          "original_name": "Oceanic",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33513652",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33513652",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Óculos de Sol Pretos",
+          "original_name": "Óculos de Sol Pretos",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt30274323",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30274323",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pela Vida",
+          "original_name": "For Life",
+          "year": null,
+          "director": [
+            "Ahmet Seven"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pela-vida",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Seremos Felizes",
+          "original_name": "On sera heureux",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt31851883",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31851883",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ondas de Silêncio",
+          "original_name": "Waves of Silence",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt32142468",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32142468",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Uma em Um Milhão",
+          "original_name": "One in a Million",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38983842",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38983842",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Os Beatos",
+          "original_name": "Os Beatos",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt44876461",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt44876461",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Os Enforcados",
+          "original_name": "Os Enforcados",
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt31332352",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31332352",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Overman",
+          "original_name": "Overman",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt29291392",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-midnight-movies",
+              "label": "Première Brasil: Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt29291392",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pai de Primeira Viagem",
+          "original_name": "Comeback Dad",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35435665",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35435665",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Panorama de Curtas Cariocas",
+          "original_name": "Carioca Shorts Program",
+          "year": null,
+          "director": [],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:panorama-de-curtas-cariocas",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Último Resort",
+          "original_name": "Paradis",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27552049",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27552049",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Paraíso - Entre Duas Margens",
+          "original_name": "Paradise",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27027989",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27027989",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Paraíso Semiárido",
+          "original_name": "Semiarid Paradise",
+          "year": null,
+          "director": [
+            "Eduardo Escorel"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours-especial",
+              "label": "Première Brasil: Hors Concours Especial",
+              "result": "selected"
+            }
+          ],
+          "key": "t:paraiso-semiarido",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pardo é Papel",
+          "original_name": "Only Papel is Brown",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43437608",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-premiere-brasil-itinerarios-unicos",
+              "label": "Première Brasil: Première Brasil - Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43437608",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pedra-Mar",
+          "original_name": "Tide-Stone",
+          "year": null,
+          "director": [
+            "Janaína Lacerda"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pedra-mar",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pepita: A Pistoleira",
+          "original_name": "Pepita la pistolera",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt29943166",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt29943166",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pequenas Criaturas",
+          "original_name": "Pequenas Criaturas",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt31709080",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31709080",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pique-pega",
+          "original_name": "Tag",
+          "year": null,
+          "director": [
+            "Mia Lima Rocha"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pique-pega",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "PITICO - Hermes Ayres Azevedo (1881-1959) - Historiador da província",
+          "original_name": "PITICO - Hermes Ayres Azevedo (1881-1959) - Local Historian",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43598626",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43598626",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pontos de Partida",
+          "original_name": "Starting Points",
+          "year": null,
+          "director": [
+            "Silvio Tendler"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:pontos-de-partida",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Por Que Não?",
+          "original_name": "Why Not?",
+          "year": null,
+          "director": [
+            "Maria Prata"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:por-que-nao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Antes da Guerra",
+          "original_name": "Prima della guerra",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33382263",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33382263",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Prima Facie",
+          "original_name": "Prima Facie",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27759858",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27759858",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Privadas de Suas Vidas",
+          "original_name": "Privadas de Suas Vidas",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39205756",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-midnight-movies",
+              "label": "Première Brasil: Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39205756",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rainha ao Mar",
+          "original_name": "Queen At Sea",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27541205",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27541205",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Quinze Dias",
+          "original_name": "Quinze Dias",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt40001699",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40001699",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Reteté",
+          "original_name": "Reteté",
+          "year": null,
+          "director": [
+            "Donna Oliveira"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "t:retete",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Revelação",
+          "original_name": "Reveal",
+          "year": null,
+          "director": [
+            "Gabriela I. Gaia"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-panorama-carioca-de-curtas",
+              "label": "Première Brasil: Panorama Carioca de Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:revelacao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ângulo Inverso",
+          "original_name": "Reverse Angle: New York, March 1982",
+          "year": 1982,
+          "director": [],
+          "imdb_id": "tt0084593",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0084593",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rio de Clarice",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Nicole Allgranti",
+            "Maria Luiza ABoim",
+            "Eunice Gutman",
+            "Taciana Oliveira",
+            "Barbara Kahane"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "t:rio-de-clarice",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ritas",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36261475",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36261475",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rose",
+          "original_name": "Rose",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt25399154",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt25399154",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rosebush Pruning",
+          "original_name": "Rosebush Pruning",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27844906",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27844906",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Roya",
+          "original_name": "Roya",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39367246",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39367246",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "#SalveRosa",
+          "original_name": "#SaveRose",
+          "year": null,
+          "director": [
+            "Suzanna Lira"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "t:salverosa",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Mesmo Jogador Atira Novamente",
+          "original_name": "Same Player Shoots Again",
+          "year": 1968,
+          "director": [],
+          "imdb_id": "tt0063536",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0063536",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sanguínea",
+          "original_name": "Species",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37799273",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "midnight-movies",
+              "label": "Midnight Movies",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37799273",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Santo",
+          "original_name": "Saint",
+          "year": null,
+          "director": [
+            "Maria Luísa Alves"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-curtas-em-competicao",
+              "label": "Première Brasil: Curtas em Competição",
+              "result": "selected"
+            }
+          ],
+          "key": "t:santo",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Santo António - O Casamenteiro de Lisboa",
+          "original_name": "Santo António - Lisbon Love",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38781172",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38781172",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Se Eu Fosse Você 3",
+          "original_name": "If I Were You 3",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt2216550",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt2216550",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sedução",
+          "original_name": "Seduction",
+          "year": null,
+          "director": [
+            "Zelito Viana",
+            "Marcos Palmeira"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "t:seducao",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Seis Meses no Prédio Rosa e Azul",
+          "original_name": "Seis Meses en el Edificio Rosa con Azul",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41742035",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41742035",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Serpentes",
+          "original_name": "Snake",
+          "year": null,
+          "director": [
+            "Roberto de Paolis"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:serpentes",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Só os Rebeldes Vencem",
+          "original_name": "Only Rebels Win",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt30324264",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30324264",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sexa",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34748918",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34748918",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Para Sempre Seu Animal Materno",
+          "original_name": "Siempre soy tu animal materno",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41592077",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41592077",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Silver City Revisitada",
+          "original_name": "Silver City Revisited",
+          "year": 1969,
+          "director": [],
+          "imdb_id": "tt0064984",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0064984",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Siri Hustvedt - Dança em Torno do Eu",
+          "original_name": "Siri Hustvedt – Dance Around the Self",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39368552",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39368552",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Soumsoum, a Noite das Estrelas",
+          "original_name": "Soumsoum, The Night of the Stars",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39075020",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39075020",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sou Mario",
+          "original_name": "I am Mario",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37515757",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37515757",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Squel – Confissões de uma porta-bandeira",
+          "original_name": "Squel, Confessions of the Carnival Queen",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt40999978",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40999978",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Promotora",
+          "original_name": "Staatsschutz",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39213126",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39213126",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cidade das almas perdidas",
+          "original_name": "Stadt der verlorenen Seelen",
+          "year": 1983,
+          "director": [],
+          "imdb_id": "tt0084724",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0084724",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Todos os Amantes da Noite",
+          "original_name": "Subete mayonaka no koibitotachi",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41592995",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41592995",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tainá e os Guardiões da Amazônia - Em busca da Flecha Azul",
+          "original_name": "Tainá and the Amazon's Guardians - In Search of Blue Arrow",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt27801204",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27801204",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Taísa Machado - Em Estado de Encontro",
+          "original_name": "Taísa Machado — In a State of Encounter",
+          "year": null,
+          "director": [
+            "Milena Manfredini"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos-curtas",
+              "label": "Première Brasil: Retratos - Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:taisa-machado-em-estado-de-encontro",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Talismã",
+          "original_name": "Talented",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46023404",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46023404",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tanaru",
+          "original_name": "Tanaru",
+          "year": null,
+          "director": [
+            "Julia Mariano"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas-curtas",
+              "label": "Première Brasil: O Estado das Coisas - Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:tanaru",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tarantino's Mind",
+          "original_name": "Tarantino's Mind",
+          "year": 2006,
+          "director": [],
+          "imdb_id": "tt1828308",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours-especial",
+              "label": "Première Brasil: Hors Concours Especial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt1828308",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tempo à Faca",
+          "original_name": "Time, Knifed",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42205491",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-novos-rumos-hors-concours",
+              "label": "Première Brasil: Novos Rumos Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42205491",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tempos de Inocência",
+          "original_name": "Times of Innocence",
+          "year": null,
+          "director": [
+            "Gregory Baltz",
+            "Kaio Caiazzo"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos-curtas",
+              "label": "Première Brasil: Retratos - Curtas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:tempos-de-inocencia",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tender Loving Care",
+          "original_name": "Tender Loving Care",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35638092",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35638092",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O(s) Assassino(s)",
+          "original_name": "Amsalja(deul)",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38708063",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38708063",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Grande Estreia",
+          "original_name": "The Debut",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt34718200",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34718200",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Noiva Difícil",
+          "original_name": "The Difficult Bride",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42827406",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42827406",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Discípulo: A História de Cilvaringz",
+          "original_name": "The Disciple",
+          "year": null,
+          "director": [
+            "Joanna Natasegara"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:discipulo-a-historia-de-cilvaringz",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Echo Chamber",
+          "original_name": "The Echo Chamber",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt9395802",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt9395802",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Educação de Jane Cumming",
+          "original_name": "The Education of Jane Cumming",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt27811182",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt27811182",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Fim de Tudo",
+          "original_name": "The End of It",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36590232",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36590232",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Cachorro Louco da Europa",
+          "original_name": "The Mad Dog of Europe",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38236278",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38236278",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Man I Love",
+          "original_name": "The Man I Love",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37522972",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37522972",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Story of Documentary Film - Programa II",
+          "original_name": "The Story of Documentary Film - Program II",
+          "year": null,
+          "director": [
+            "Mark Cousins"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:the-story-of-documentary-film-programa-ii",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Story of Documentary Film - Programa I",
+          "original_name": "The Story of Documentary Film - Program I",
+          "year": null,
+          "director": [
+            "Mark Cousins"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:the-story-of-documentary-film-programa-i",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Rebelde",
+          "original_name": "The Uprising",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36983905",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36983905",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Elefantes na Névoa",
+          "original_name": "Tiniharu",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt29279937",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt29279937",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Torre das Donzelas",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Suzanna Lira"
+          ],
+          "people": [],
+          "year_hint": 2025,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "t:torre-das-donzelas",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Traços da Guerra",
+          "original_name": "Slidy",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39368581",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39368581",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tempos de Passagem",
+          "original_name": "Transit Times",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt29316652",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt29316652",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Literalmente Nu",
+          "original_name": "Truly Naked",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt8760666",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt8760666",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Turma 101",
+          "original_name": "Class 101",
+          "year": null,
+          "director": [
+            "Wagner Novais"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos",
+              "label": "Première Brasil: Competição Novos Rumos",
+              "result": "selected"
+            }
+          ],
+          "key": "t:turma-101",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tutu",
+          "original_name": "Tutu",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39382862",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "itinerarios-unicos",
+              "label": "Itinerários Únicos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39382862",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sobrevivendo em Nova York",
+          "original_name": "Überleben in New York",
+          "year": 1989,
+          "director": [],
+          "imdb_id": "tt0098733",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "tt0098733",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Lavanderia",
+          "original_name": "Laundry",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34734557",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34734557",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Domingo",
+          "original_name": "An Ordinary Sunday",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt44871316",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-novos-rumos-de-curtas-metragens",
+              "label": "Première Brasil: Competição Novos Rumos de Curtas-metragens",
+              "result": "selected"
+            }
+          ],
+          "key": "tt44871316",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Tio Quase Perfeito 2",
+          "original_name": null,
+          "year": 2021,
+          "director": [],
+          "imdb_id": "tt11057882",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt11057882",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Uma Missa para Dom Angélico",
+          "original_name": "A Mass for Dom Angélico",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt45763602",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-documentario",
+              "label": "Première Brasil: Competição de Longas-metragens Documentário",
+              "result": "selected"
+            }
+          ],
+          "key": "tt45763602",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Pequeno Bom Soldado",
+          "original_name": "Un bon petit soldat",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41802342",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41802342",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Um Mundo Abandonado",
+          "original_name": "An Abandoned World",
+          "year": null,
+          "director": [
+            "Miguel Zeballos"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "t:um-mundo-abandonado",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Autor Desconhecido",
+          "original_name": "Unknown Author",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt49885258",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours-especial",
+              "label": "Première Brasil: Hors Concours Especial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt49885258",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Velhos Bandidos",
+          "original_name": "Velhos Bandidos",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt34382332",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34382332",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Verão da Lata",
+          "original_name": "Canned Heat",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt40423349",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-hors-concours",
+              "label": "Première Brasil: Hors Concours",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40423349",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Primavera",
+          "original_name": "Spring",
+          "year": null,
+          "director": [
+            "Rostislav Kirpičenko"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:primavera",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vicentina Pede Desculpas",
+          "original_name": "Vicentina Pede Desculpas",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt33402927",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-competicao-de-longas-metragens-ficcao",
+              "label": "Première Brasil: Competição de Longas-metragens Ficção",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33402927",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Quatro Menos Três",
+          "original_name": "Vier minus drei",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38939444",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38939444",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vinchuca",
+          "original_name": "Vinchuca",
+          "year": 2024,
+          "director": [],
+          "imdb_id": "tt7512884",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-latina",
+              "label": "Première Latina",
+              "result": "selected"
+            }
+          ],
+          "key": "tt7512884",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vitória",
+          "original_name": "Vitória",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt26675379",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "tt26675379",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vitória da Paz",
+          "original_name": "Rio Window",
+          "year": null,
+          "director": [
+            "Ricardo Calil",
+            "Fábio Gusmão",
+            "Dudu Levy"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "t:vitoria-da-paz",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "VIVO 76",
+          "original_name": "VIVO 76: Alive in ‘76",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt41646445",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-retratos",
+              "label": "Première Brasil: Retratos",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41646445",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vozes na sua Cabeça",
+          "original_name": "Voices Inside Your Head",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt46011827",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "premiere-brasil-o-estado-das-coisas",
+              "label": "Première Brasil: O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt46011827",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Crianças Invisíveis",
+          "original_name": "Children Untold",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt42669159",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42669159",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Que Você Ganha Ficando em Silêncio?",
+          "original_name": "What Comes from Sitting in Silence?",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39713977",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "o-estado-das-coisas",
+              "label": "O Estado das Coisas",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39713977",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Qual o Destino?",
+          "original_name": "Where To?",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35253781",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35253781",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cavalo Selvagem Nove",
+          "original_name": "Wild Horse Nine",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt15799564",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt15799564",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Programa de Curtas Wim Wenders",
+          "original_name": "Wim Wenders Shorts Program",
+          "year": null,
+          "director": [
+            "Wim Wenders"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "classicos-e-cults",
+              "label": "Clássicos e Cults",
+              "result": "selected"
+            }
+          ],
+          "key": "t:programa-de-curtas-wim-wenders",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Somos Todos Estranhos",
+          "original_name": "Wo men bu shi mo sheng ren",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt13848364",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt13848364",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Garota Sem Nome",
+          "original_name": "Wu ming nü hai",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt32459280",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32459280",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Xica da Silva",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Cacá Diegues"
+          ],
+          "people": [],
+          "year_hint": 1976,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "cinema-circulacao",
+              "label": "Cinema Circulação",
+              "result": "selected"
+            }
+          ],
+          "key": "t:xica-da-silva",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Gigantes em Chamas",
+          "original_name": "The Burning Giants",
+          "year": null,
+          "director": [
+            "Putthipong Aaronpheng"
+          ],
+          "people": [],
+          "year_hint": 2026,
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "expectativa",
+              "label": "Expectativa",
+              "result": "selected"
+            }
+          ],
+          "key": "t:gigantes-em-chamas",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Your Mother Your Mother Your Mother",
+          "original_name": "Your Mother Your Mother Your Mother",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt35856037",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "panorama-mundial",
+              "label": "Panorama Mundial",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35856037",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "Festival do Rio 2026",

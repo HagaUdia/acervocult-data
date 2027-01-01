@@ -2,8 +2,2085 @@
   "id": "sundance",
   "label": "Sundance",
   "kind": "festival",
-  "updated_at": "2026-12-15T07:00:13.767Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "2027 Sundance Film Festival",
+      "source_url": "https://en.wikipedia.org/wiki/2027_Sundance_Film_Festival",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "20/20",
+          "original_name": "20/20",
+          "year": 2027,
+          "director": [
+            "Michael O'Shea"
+          ],
+          "imdb_id": "tt42208274",
+          "wikidata_id": "Q142667026",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42208274",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Alchemy of Being Okay",
+          "original_name": "The Alchemy of Being Okay",
+          "year": 2027,
+          "director": [
+            "Sarah Mokh"
+          ],
+          "imdb_id": "tt40189001",
+          "wikidata_id": "Q142441530",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40189001",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Braided",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Raisa Bonnet Ocasio"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:braided",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Full Moon",
+          "original_name": "Full Moon",
+          "year": 2027,
+          "director": [
+            "Adinah Dancyger"
+          ],
+          "imdb_id": "tt37969361",
+          "wikidata_id": "Q142483429",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37969361",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Here for the Weekend",
+          "original_name": "Here for the Weekend",
+          "year": 2027,
+          "director": [
+            "Jane Casey Modderno"
+          ],
+          "imdb_id": "tt44566931",
+          "wikidata_id": "Q142441531",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt44566931",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Incredible Heist of Hallelujah Jones",
+          "original_name": "The Incredible Heist of Hallelujah Jones",
+          "year": 2027,
+          "director": [
+            "Victor Gabriel"
+          ],
+          "imdb_id": "tt39380846",
+          "wikidata_id": "Q142997582",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39380846",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Little One",
+          "original_name": "Little One",
+          "year": 2027,
+          "director": [
+            "Alex Kavutskiy"
+          ],
+          "imdb_id": "tt41743592",
+          "wikidata_id": "Q142872250",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41743592",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Relative",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt51039595",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt51039595",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Thirstygirl",
+          "original_name": "Thirstygirl",
+          "year": 2027,
+          "director": [
+            "Alexandra Qin"
+          ],
+          "imdb_id": "tt22807058",
+          "wikidata_id": "Q142545388",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt22807058",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Transcendent",
+          "original_name": "Transcendent",
+          "year": 2027,
+          "director": [
+            "Jeremy Redleaf"
+          ],
+          "imdb_id": "tt16367924",
+          "wikidata_id": "Q142872240",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt16367924",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Triumph of the Will",
+          "original_name": "Triumph of the Will",
+          "year": 2027,
+          "director": [
+            "Gabriel Nussbaum"
+          ],
+          "imdb_id": "tt39903335",
+          "wikidata_id": "Q138315194",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39903335",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Verano",
+          "original_name": "Verano",
+          "year": 2027,
+          "director": [
+            "Leo Aguirre"
+          ],
+          "imdb_id": "tt39486281",
+          "wikidata_id": "Q142556570",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "u-s-dramatic-competition",
+              "label": "U.S. Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39486281",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Arrival",
+          "original_name": "The Arrival",
+          "year": 2027,
+          "director": [
+            "Bijan Sheibani"
+          ],
+          "imdb_id": "tt38772953",
+          "wikidata_id": "Q142838708",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38772953",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Daughter of Eden",
+          "original_name": "Daughter of Eden",
+          "year": 2027,
+          "director": [
+            "Fateme Ahmadi"
+          ],
+          "imdb_id": "tt32546824",
+          "wikidata_id": "Q142483422",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32546824",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Girl Beast",
+          "original_name": "Pigedyr",
+          "year": 2027,
+          "director": [
+            "Selma Sunniva"
+          ],
+          "imdb_id": "tt37895040",
+          "wikidata_id": "Q142831044",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37895040",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Immaculate Conception",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53209218",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53209218",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "It's All Going Very Well…",
+          "original_name": "It's All Going Very Well...",
+          "year": 2027,
+          "director": [
+            "Tilda Cobham-Hervey"
+          ],
+          "imdb_id": "tt37367208",
+          "wikidata_id": "Q142842655",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37367208",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Mechanism",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53209428",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53209428",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Memorial",
+          "original_name": "Memorial",
+          "year": 2027,
+          "director": [
+            "Sergi Pérez"
+          ],
+          "imdb_id": "tt33504705",
+          "wikidata_id": "Q142441534",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33504705",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rubberneck",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt52843388",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt52843388",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Serra",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt42096850",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42096850",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sitora",
+          "original_name": "Sitora",
+          "year": 2027,
+          "director": [
+            "Diffan Sina Norman"
+          ],
+          "imdb_id": "tt15005274",
+          "wikidata_id": "Q143443006",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt15005274",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Something Precious",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Margaux Elouagari"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:something-precious",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Violence Violence (film)",
+          "original_name": "Violence Violence",
+          "year": 2027,
+          "director": [
+            "Antonia Campbell-Hughes"
+          ],
+          "imdb_id": "tt32828808",
+          "wikidata_id": "Q142456943",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt32828808",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Animal Mother",
+          "original_name": "Animal Mother",
+          "year": 2027,
+          "director": [
+            "Jessica Kingdon"
+          ],
+          "imdb_id": "tt50661720",
+          "wikidata_id": "Q142556615",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt50661720",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Bird with a Knife",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Winslow Crane-Murdoch Cecilia Brown"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:a-bird-with-a-knife",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bury Me Standing",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Mishka Brown"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:bury-me-standing",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Consensus",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Alexandra Kerry"
+          ],
+          "people": [
+            "Alexandra Kerry"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:consensus",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Ghost Candidate",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Kelly Duane de la Vega"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:the-ghost-candidate",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ground Game: The Election of Zohran Mamdani",
+          "original_name": "Ground Game: The Election of Zohran Mamdani",
+          "year": 2027,
+          "director": [
+            "Julia Bacha"
+          ],
+          "imdb_id": "tt53208476",
+          "wikidata_id": "Q142538430",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53208476",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Metropolis",
+          "original_name": "Metropolis",
+          "year": 2027,
+          "director": [
+            "Anupama Srinivasan"
+          ],
+          "imdb_id": "tt41032795",
+          "wikidata_id": "Q143395850",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41032795",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Poster Child",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Patrick James Lynch Ryan Gielen"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:poster-child",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Time for Teletubbies",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53208665",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53208665",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "View from the Floor",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt42208171",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42208171",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "We Keep Us Safe",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Tasha Van Zindt Sebastian Zeck"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:we-keep-us-safe",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "With Women",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Mia Harvey"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:with-women",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Anatomy of Indifference",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt43603948",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43603948",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Because the Night",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53210729",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53210729",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Blue Sweater with a Yellow Hole",
+          "original_name": "The Blue Sweater with a Yellow Hole",
+          "year": 2027,
+          "director": [
+            "Tetiana Khodakivska"
+          ],
+          "imdb_id": "tt33308194",
+          "wikidata_id": "Q139573877",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt33308194",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dawn of the Post Plantation",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt34268823",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34268823",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "God of the In-Between",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53210858",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53210858",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Home Movie",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38502182",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38502182",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Want to Kill My Grandfather",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Lilyana Torres"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:i-want-to-kill-my-grandfather",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sanctuary",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Kathleen Harris"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:sanctuary",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Sidelines",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38772672",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38772672",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Storyteller",
+          "original_name": "The Storyteller",
+          "year": 2027,
+          "director": [
+            "Bisan Owda"
+          ],
+          "imdb_id": "tt53210998",
+          "wikidata_id": "Q142538434",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53210998",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "This Little Time We Have",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53122519",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53122519",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "We Are Birds",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53208914",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53208914",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "American Volcano: Eruption at Mount St. Helens",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Pedro Kos"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:american-volcano-eruption-at-mount-st-helens",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Animated Mind of Oliver Sacks",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt11821742",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt11821742",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bill Moyers: A Story Worth Telling",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38790929",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38790929",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Billy Strings: Light the Way",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt43729137",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43729137",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Chaperones",
+          "original_name": "The Chaperones",
+          "year": 2027,
+          "director": [
+            "India Donaldson"
+          ],
+          "imdb_id": "tt37898908",
+          "wikidata_id": "Q137533709",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37898908",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dear Kevin Bacon",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt52957441",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt52957441",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dennis",
+          "original_name": "Dennis",
+          "year": 2027,
+          "director": [
+            "Emily Mortimer"
+          ],
+          "imdb_id": "tt37246298",
+          "wikidata_id": "Q142441535",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37246298",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Empire of Ebony",
+          "original_name": "The Empire of Ebony",
+          "year": 2027,
+          "director": [
+            "Lisa Cortes"
+          ],
+          "imdb_id": "tt14126724",
+          "wikidata_id": "Q142880827",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt14126724",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "FENTANYL, INC.",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53218929",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53218929",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Kate Might Die",
+          "original_name": "Kate Might Die",
+          "year": 2027,
+          "director": [
+            "Mercedes Bryce Morgan"
+          ],
+          "imdb_id": "tt10763142",
+          "wikidata_id": "Q142667068",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt10763142",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "KELLY",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53225692",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53225692",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Man’s World – The Heidi Fleiss Story",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53155589",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53155589",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Master Thief",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38997275",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38997275",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Muff-Diving Palace of Wonder",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53227063",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53227063",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "No Way Out",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt43719724",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43719724",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Octet",
+          "original_name": "Octet",
+          "year": 2027,
+          "director": [
+            "Lin-Manuel Miranda"
+          ],
+          "imdb_id": "tt41367776",
+          "wikidata_id": "Q139374442",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41367776",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Our Julie",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt43702676",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43702676",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Perfect Circle (this is not an R.E.M. documentary)",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Lance Bangs"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:perfect-circle-this-is-not-an-r-e-m-documentary",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Puma",
+          "original_name": "El puma",
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt36643504",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt36643504",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rubber Hut",
+          "original_name": "Rubber Hut",
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt34771311",
+          "wikidata_id": "Q140067885",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34771311",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Samo Lives",
+          "original_name": "Samo Lives",
+          "year": 2027,
+          "director": [
+            "Julius Onah"
+          ],
+          "imdb_id": "tt16912198",
+          "wikidata_id": "Q136565782",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt16912198",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Saturn Return",
+          "original_name": "Saturn Return",
+          "year": 2027,
+          "director": [
+            "Greg Kwedar"
+          ],
+          "imdb_id": "tt38134777",
+          "wikidata_id": "Q138638235",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38134777",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Scorn",
+          "original_name": "Scorn",
+          "year": 2027,
+          "director": [
+            "Sarah-Violet Bliss"
+          ],
+          "imdb_id": "tt39370560",
+          "wikidata_id": "Q138012520",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39370560",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Shiver",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Robert Connolly"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:shiver",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Trust the Man",
+          "original_name": "Trust the Man",
+          "year": 2027,
+          "director": [
+            "Will Graham"
+          ],
+          "imdb_id": "tt35672854",
+          "wikidata_id": "Q142441529",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35672854",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Turpentine",
+          "original_name": "Turpentine",
+          "year": 2027,
+          "director": [
+            "Craig Zobel"
+          ],
+          "imdb_id": "tt38162465",
+          "wikidata_id": "Q142441532",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38162465",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Walk of Life",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt48504576",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt48504576",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "WHEN THE WALLS CAME DOWN",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:when-the-walls-came-down",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Winnie and Nelson: Portrait of a Political Marriage",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt31284648",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt31284648",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The World is Split in Two",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": "Q142880838",
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "wd:Q142880838",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Worst",
+          "original_name": "The Worst",
+          "year": 2027,
+          "director": [
+            "Simon Woods"
+          ],
+          "imdb_id": "tt39747609",
+          "wikidata_id": "Q142296823",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39747609",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Animal",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Zvíř"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:animal",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "DED",
+          "original_name": "DED",
+          "year": 2027,
+          "director": [
+            "Carlos López Estrada"
+          ],
+          "imdb_id": "tt37762784",
+          "wikidata_id": "Q142455590",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37762784",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Giant",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Gigante"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:giant",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Isle of Caprice",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:isle-of-caprice",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Margarethe Doesn't Want to Be Seen Dancing",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Margarethe No Quiere Que La Vean Bailar"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:margarethe-doesnt-want-to-be-seen-dancing",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Peaches",
+          "original_name": "Peaches",
+          "year": 2027,
+          "director": [
+            "Jenny Suen"
+          ],
+          "imdb_id": "tt30092650",
+          "wikidata_id": "Q142441533",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt30092650",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Unknownia",
+          "original_name": "Unknownia",
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38891099",
+          "wikidata_id": "Q142559328",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38891099",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Vestibule",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt40185467",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt40185467",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Bloodsuckers",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38274563",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38274563",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Brides",
+          "original_name": "Brides",
+          "year": 2027,
+          "director": [
+            "Chloe Okuno"
+          ],
+          "imdb_id": "tt34377825",
+          "wikidata_id": "Q136722240",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34377825",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Crashout",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt38785942",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt38785942",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Deathmatch",
+          "original_name": "Deathmatch",
+          "year": 2027,
+          "director": [
+            "Danny Philippou",
+            "Michael Philippou",
+            "Danny et Michael Philippou"
+          ],
+          "imdb_id": "tt53228290",
+          "wikidata_id": "Q142559473",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53228290",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Land of Nod",
+          "original_name": "The Land of Nod",
+          "year": 2027,
+          "director": [
+            "Kyle Edward Ball"
+          ],
+          "imdb_id": "tt34346088",
+          "wikidata_id": "Q141621207",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34346088",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Lonely Woman",
+          "original_name": "The Lonely Woman",
+          "year": 2027,
+          "director": [
+            "Boy Harsher"
+          ],
+          "imdb_id": "tt39027146",
+          "wikidata_id": "Q142559164",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt39027146",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Perfect Girl",
+          "original_name": "Perfect Girl",
+          "year": 2027,
+          "director": [
+            "Hong Won-ki"
+          ],
+          "imdb_id": "tt35603310",
+          "wikidata_id": "Q136681361",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt35603310",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Salsa Sangre",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53228322",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53228322",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Diamond",
+          "original_name": "Diamond",
+          "year": 2026,
+          "director": [
+            "Andy García"
+          ],
+          "imdb_id": "tt37748332",
+          "wikidata_id": "Q136856939",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt37748332",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Everytime",
+          "original_name": "Everytime",
+          "year": 2026,
+          "director": [
+            "Sandra Wollner"
+          ],
+          "imdb_id": "tt41592057",
+          "wikidata_id": "Q139069280",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt41592057",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "House of the Wind",
+          "original_name": "La maison du vent",
+          "year": 2026,
+          "director": [
+            "Bernard Auguste Kouemo Yanghu"
+          ],
+          "imdb_id": "tt20244858",
+          "wikidata_id": "Q128502127",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt20244858",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Queer Edward II",
+          "original_name": "Queer Edward II",
+          "year": 2026,
+          "director": [
+            "Theo Rollason"
+          ],
+          "imdb_id": "tt43704509",
+          "wikidata_id": "Q141322193",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt43704509",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Woman Unknown",
+          "original_name": "Kvinde ukendt",
+          "year": 2026,
+          "director": [
+            "May el-Toukhy"
+          ],
+          "imdb_id": "tt34888026",
+          "wikidata_id": "Q140743054",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt34888026",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Favoured",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Ísold Uggadóttir"
+          ],
+          "people": [
+            "Ísold Uggadóttir"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:the-favoured",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "If They Caught You",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Ophelia Harutyunyan"
+          ],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:if-they-caught-you",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Halima",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt22696676",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt22696676",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Neverending Pillow Fort",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt42678414",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt42678414",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "70UP",
+          "original_name": null,
+          "year": null,
+          "director": [
+            "Asif Kapadia"
+          ],
+          "people": [
+            "Asif Kapadia"
+          ],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "t:70up",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Caustics",
+          "original_name": null,
+          "year": 2027,
+          "director": [],
+          "imdb_id": "tt53210025",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "world-cinema-dramatic-competition",
+              "label": "World Cinema Dramatic Competition",
+              "result": "selected"
+            }
+          ],
+          "key": "tt53210025",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "2026 Sundance Film Festival",

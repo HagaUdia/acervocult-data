@@ -385,7 +385,8 @@
       "revid": 1387984708
     },
     "en:99th Academy Awards": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1394306371
     },
     "en:97th Academy Awards": {
       "year": 2025,
@@ -3412,7 +3413,8 @@
       "year": 1957
     },
     "en:41st Goya Awards": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1394052061
     },
     "en:39th European Film Awards": {
       "year": 2026,
@@ -3540,16 +3542,20 @@
       "year": 2024
     },
     "en:2027 Sundance Film Festival": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1394184099
     },
     "en:77th Berlin International Film Festival": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1393825360
     },
     "en:84th Golden Globe Awards": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1394074492
     },
     "en:32nd Critics' Choice Awards": {
-      "year": 2027
+      "year": 2027,
+      "revid": 1393534491
     }
   },
   "sites": {
@@ -3558,7 +3564,7 @@
     "festivaldorio": {},
     "ficg": {},
     "tiradentes": {
-      "edition_year": 2026
+      "edition_year": 2027
     },
     "fica": {},
     "gramado": {

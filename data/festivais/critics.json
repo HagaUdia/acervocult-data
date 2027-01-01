@@ -2,8 +2,1394 @@
   "id": "critics",
   "label": "Critics' Choice Awards",
   "kind": "award",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "32nd Critics' Choice Awards",
+      "source_url": "https://en.wikipedia.org/wiki/32nd_Critics'_Choice_Awards",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "Duna: Parte Três",
+          "original_name": "Dune: Part Three",
+          "year": 2026,
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "imdb_id": "tt31378509",
+          "wikidata_id": "Q124714245",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt31378509",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Elsinore (filme)",
+          "original_name": "Elsinore",
+          "year": 2026,
+          "director": [
+            "Simon Stone"
+          ],
+          "imdb_id": "tt37363222",
+          "wikidata_id": "Q137722359",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37363222",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Play Rocky",
+          "original_name": "I Play Rocky",
+          "year": 2026,
+          "director": [
+            "Peter Farrelly"
+          ],
+          "imdb_id": "tt11995650",
+          "wikidata_id": "Q136524973",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt11995650",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Invite",
+          "original_name": "The Invite",
+          "year": 2026,
+          "director": [
+            "Olivia Wilde"
+          ],
+          "imdb_id": "tt14173636",
+          "wikidata_id": "Q134083296",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt14173636",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La Bola Negra",
+          "original_name": "La bola negra",
+          "year": 2026,
+          "director": [
+            "Javier Calvo",
+            "Javier Ambrossi"
+          ],
+          "imdb_id": "tt35511966",
+          "wikidata_id": "Q134548431",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            },
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35511966",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Odisseia",
+          "original_name": "The Odyssey",
+          "year": 2026,
+          "director": [
+            "Christopher Nolan"
+          ],
+          "imdb_id": "tt33764258",
+          "wikidata_id": "Q131547207",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            },
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33764258",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amor Possível",
+          "original_name": "Ganeunghan sarang",
+          "year": 2026,
+          "director": [
+            "Chang-Dong Lee"
+          ],
+          "imdb_id": "tt37803364",
+          "wikidata_id": "Q137843740",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37803364",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Devoradores de Estrelas",
+          "original_name": "Project Hail Mary",
+          "year": 2026,
+          "director": [
+            "Phil Lord",
+            "Chris Miller"
+          ],
+          "imdb_id": "tt12042730",
+          "wikidata_id": "Q107105860",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt12042730",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Wild Horse Nine",
+          "original_name": "Wild Horse Nine",
+          "year": 2026,
+          "director": [
+            "Martin McDonagh"
+          ],
+          "imdb_id": "tt15799564",
+          "wikidata_id": "Q133341572",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15799564",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tudo Pode Ser Visto",
+          "original_name": "You Can See Everything",
+          "year": 2026,
+          "director": [
+            "Nathan Fielder",
+            "Lance Oppenheim"
+          ],
+          "imdb_id": "tt45368240",
+          "wikidata_id": "Q141336617",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-picture",
+              "label": "Best Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt45368240",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Only Living Pickpocket In New York",
+          "original_name": "The Only Living Pickpocket in New York",
+          "year": 2026,
+          "director": [
+            "Noah Segan"
+          ],
+          "imdb_id": "tt36482679",
+          "wikidata_id": "Q134114136",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36482679",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dia D",
+          "original_name": "Disclosure Day",
+          "year": 2026,
+          "director": [
+            "Steven Spielberg"
+          ],
+          "imdb_id": "tt15047880",
+          "wikidata_id": "Q126683577",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15047880",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rose",
+          "original_name": "Rose",
+          "year": 2026,
+          "director": [
+            "Markus Schleinzer"
+          ],
+          "imdb_id": "tt25399154",
+          "wikidata_id": "Q136458718",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt25399154",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Debut (filme de 2026)",
+          "original_name": "The Debut",
+          "year": 2026,
+          "director": [
+            "Jesse Eisenberg"
+          ],
+          "imdb_id": "tt34718200",
+          "wikidata_id": "Q133885802",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            },
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34718200",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Obsessão",
+          "original_name": "Obsession",
+          "year": 2025,
+          "director": [
+            "Curry Barker"
+          ],
+          "imdb_id": "tt37287335",
+          "wikidata_id": "Q136163067",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37287335",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Artificial (filme)",
+          "original_name": "Artificial",
+          "year": 2026,
+          "director": [
+            "Luca Guadagnino"
+          ],
+          "imdb_id": "tt37171180",
+          "wikidata_id": "Q135267913",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37171180",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "All of a Sudden",
+          "original_name": "Soudain",
+          "year": 2026,
+          "director": [
+            "Ryūsuke Hamaguchi"
+          ],
+          "imdb_id": "tt36834996",
+          "wikidata_id": "Q137946980",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36834996",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Mouse",
+          "original_name": "Mouse",
+          "year": 2026,
+          "director": [
+            "Kelly O'Sullivan",
+            "Alex Thompson"
+          ],
+          "imdb_id": "tt13652154",
+          "wikidata_id": "Q133849149",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt13652154",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Club Kid",
+          "original_name": "Club Kid",
+          "year": 2026,
+          "director": [
+            "Jordan Firstman"
+          ],
+          "imdb_id": "tt38058097",
+          "wikidata_id": "Q139042812",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38058097",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fjord",
+          "original_name": "Fjord",
+          "year": 2026,
+          "director": [
+            "Cristian Mungiu"
+          ],
+          "imdb_id": "tt35410859",
+          "wikidata_id": "Q137652478",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35410859",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Josephine (2026)",
+          "original_name": "Josephine",
+          "year": 2026,
+          "director": [
+            "Beth de Araújo"
+          ],
+          "imdb_id": "tt32321285",
+          "wikidata_id": "Q128502486",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32321285",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Behemoth!",
+          "original_name": "Behemoth!",
+          "year": 2026,
+          "director": [
+            "Tony Gilroy"
+          ],
+          "imdb_id": "tt36415529",
+          "wikidata_id": "Q136706560",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36415529",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Michael",
+          "original_name": "Michael",
+          "year": 2026,
+          "director": [
+            "Antoine Fuqua"
+          ],
+          "imdb_id": "tt11378946",
+          "wikidata_id": "Q116677364",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-young-actor-actress",
+              "label": "Best Young Actor/Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt11378946",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Arte de Ser Heumann",
+          "original_name": "Being Heumann",
+          "year": 2026,
+          "director": [
+            "Sian Heder"
+          ],
+          "imdb_id": "tt15095848",
+          "wikidata_id": "Q135644103",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-casting-and-ensemble",
+              "label": "Best Casting and Ensemble",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15095848",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Digger",
+          "original_name": "Digger",
+          "year": 2026,
+          "director": [
+            "Alejandro González Iñárritu"
+          ],
+          "imdb_id": "tt31450459",
+          "wikidata_id": "Q129677718",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt31450459",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Bosque Selvagem",
+          "original_name": "Wildwood",
+          "year": 2026,
+          "director": [
+            "Travis Knight"
+          ],
+          "imdb_id": "tt2056785",
+          "wikidata_id": "Q123058740",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt2056785",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Love Boosters",
+          "original_name": "I Love Boosters",
+          "year": 2026,
+          "director": [
+            "Boots Riley"
+          ],
+          "imdb_id": "tt30827810",
+          "wikidata_id": "Q131109043",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt30827810",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Wicker",
+          "original_name": "Wicker",
+          "year": 2026,
+          "director": [
+            "Eleanor Wilson",
+            "Alex Huston Fischer"
+          ],
+          "imdb_id": "tt29611136",
+          "wikidata_id": "Q136428321",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt29611136",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Morro dos Ventos Uivantes",
+          "original_name": "Wuthering Heights",
+          "year": 2026,
+          "director": [
+            "Emerald Fennell"
+          ],
+          "imdb_id": "tt32897959",
+          "wikidata_id": "Q130393881",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32897959",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Backrooms: Um Não-Lugar",
+          "original_name": "Backrooms",
+          "year": 2026,
+          "director": [
+            "Kane Parsons"
+          ],
+          "imdb_id": "tt26657236",
+          "wikidata_id": "Q125131076",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-production-design",
+              "label": "Best Production Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt26657236",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Godzilla Minus Zero",
+          "original_name": "Godzilla Minus Zero",
+          "year": 2026,
+          "director": [
+            "Takashi Yamazaki"
+          ],
+          "imdb_id": "tt34384661",
+          "wikidata_id": "Q136700760",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-score",
+              "label": "Best Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34384661",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Power Ballad",
+          "original_name": "Power Ballad",
+          "year": 2026,
+          "director": [
+            "John Carney"
+          ],
+          "imdb_id": "tt32267691",
+          "wikidata_id": "Q126285100",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32267691",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Toy Story 5",
+          "original_name": "Toy Story 5",
+          "year": 2026,
+          "director": [
+            "Andrew Stanton"
+          ],
+          "imdb_id": "tt29355505",
+          "wikidata_id": "Q113641997",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-song",
+              "label": "Best Song",
+              "result": "nominee"
+            },
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt29355505",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Extermínio: O Templo dos Ossos",
+          "original_name": "28 Years Later: The Bone Temple",
+          "year": 2026,
+          "director": [
+            "Nia DaCosta"
+          ],
+          "imdb_id": "tt32141377",
+          "wikidata_id": "Q129423731",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-hair-and-makeup",
+              "label": "Best Hair and Makeup",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32141377",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tuner",
+          "original_name": "Tuner",
+          "year": 2025,
+          "director": [
+            "Daniel Roher"
+          ],
+          "imdb_id": "tt33296751",
+          "wikidata_id": "Q130660452",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33296751",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Coyote vs. Acme",
+          "original_name": "Coyote vs. Acme",
+          "year": 2026,
+          "director": [
+            "Dave Green"
+          ],
+          "imdb_id": "tt1756855",
+          "wikidata_id": "Q106392679",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-visual-effects",
+              "label": "Best Visual Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            },
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt1756855",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Furious",
+          "original_name": "Huo zhe yan",
+          "year": 2025,
+          "director": [
+            "Kenji Tanigaki"
+          ],
+          "imdb_id": "tt33311069",
+          "wikidata_id": "Q125948183",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33311069",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Novas Desventuras de Cliff Booth",
+          "original_name": "The Further Mis-Adventures of Cliff Booth",
+          "year": 2026,
+          "director": [
+            "David Fincher"
+          ],
+          "imdb_id": "tt36408401",
+          "wikidata_id": "Q134236545",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36408401",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Homem-Aranha: Um Novo Dia",
+          "original_name": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "director": [
+            "Destin Daniel Cretton"
+          ],
+          "imdb_id": "tt22084616",
+          "wikidata_id": "Q113244935",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-stunt-design",
+              "label": "Best Stunt Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt22084616",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jumpers",
+          "original_name": "Hoppers",
+          "year": 2026,
+          "director": [
+            "Daniel Chong"
+          ],
+          "imdb_id": "tt26443616",
+          "wikidata_id": "Q128798957",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt26443616",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ray Gunn",
+          "original_name": "Ray Gunn",
+          "year": 2026,
+          "director": [
+            "Brad Bird"
+          ],
+          "imdb_id": "tt18270542",
+          "wikidata_id": "Q126722991",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt18270542",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tangles",
+          "original_name": "Tangles",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt22183852",
+          "wikidata_id": "Q139595112",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-feature",
+              "label": "Best Animated Feature",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt22183852",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "As Ovelhas Detetives",
+          "original_name": "The Sheep Detectives",
+          "year": 2026,
+          "director": [
+            "Kyle Balda"
+          ],
+          "imdb_id": "tt32565993",
+          "wikidata_id": "Q126405648",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-comedy",
+              "label": "Best Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32565993",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Terra do Meu Pai",
+          "original_name": "Fatherland",
+          "year": 2026,
+          "director": [
+            "Paweł Pawlikowski"
+          ],
+          "imdb_id": "tt37304295",
+          "wikidata_id": "Q135825188",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37304295",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Minotauro",
+          "original_name": "Minotaur",
+          "year": 2026,
+          "director": [
+            "Andrey Zvyagintsev"
+          ],
+          "imdb_id": "tt37118301",
+          "wikidata_id": "Q137612975",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-foreign-language-film",
+              "label": "Best Foreign Language Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37118301",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "31st Critics' Choice Awards",

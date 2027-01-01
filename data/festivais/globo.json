@@ -2,8 +2,1058 @@
   "id": "globo",
   "label": "Globo de Ouro",
   "kind": "award",
-  "updated_at": "2026-12-01T07:00:25.824Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "84th Golden Globe Awards",
+      "source_url": "https://en.wikipedia.org/wiki/84th_Golden_Globe_Awards",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "All of a Sudden",
+          "original_name": "Soudain",
+          "year": 2026,
+          "director": [
+            "Ryūsuke Hamaguchi"
+          ],
+          "imdb_id": "tt36834996",
+          "wikidata_id": "Q137946980",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36834996",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Club Kid",
+          "original_name": "Club Kid",
+          "year": 2026,
+          "director": [
+            "Jordan Firstman"
+          ],
+          "imdb_id": "tt38058097",
+          "wikidata_id": "Q139042812",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38058097",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fjord",
+          "original_name": "Fjord",
+          "year": 2026,
+          "director": [
+            "Cristian Mungiu"
+          ],
+          "imdb_id": "tt35410859",
+          "wikidata_id": "Q137652478",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35410859",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La Bola Negra",
+          "original_name": "La bola negra",
+          "year": 2026,
+          "director": [
+            "Javier Calvo",
+            "Javier Ambrossi"
+          ],
+          "imdb_id": "tt35511966",
+          "wikidata_id": "Q134548431",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35511966",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Odisseia",
+          "original_name": "The Odyssey",
+          "year": 2026,
+          "director": [
+            "Christopher Nolan"
+          ],
+          "imdb_id": "tt33764258",
+          "wikidata_id": "Q131547207",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            },
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33764258",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amor Possível",
+          "original_name": "Ganeunghan sarang",
+          "year": 2026,
+          "director": [
+            "Chang-Dong Lee"
+          ],
+          "imdb_id": "tt37803364",
+          "wikidata_id": "Q137843740",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-drama",
+              "label": "Best Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37803364",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Debut (filme de 2026)",
+          "original_name": "The Debut",
+          "year": 2026,
+          "director": [
+            "Jesse Eisenberg"
+          ],
+          "imdb_id": "tt34718200",
+          "wikidata_id": "Q133885802",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34718200",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Play Rocky",
+          "original_name": "I Play Rocky",
+          "year": 2026,
+          "director": [
+            "Peter Farrelly"
+          ],
+          "imdb_id": "tt11995650",
+          "wikidata_id": "Q136524973",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt11995650",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Invite",
+          "original_name": "The Invite",
+          "year": 2026,
+          "director": [
+            "Olivia Wilde"
+          ],
+          "imdb_id": "tt14173636",
+          "wikidata_id": "Q134083296",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt14173636",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Obsessão",
+          "original_name": "Obsession",
+          "year": 2025,
+          "director": [
+            "Curry Barker"
+          ],
+          "imdb_id": "tt37287335",
+          "wikidata_id": "Q136163067",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37287335",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Devoradores de Estrelas",
+          "original_name": "Project Hail Mary",
+          "year": 2026,
+          "director": [
+            "Phil Lord",
+            "Chris Miller"
+          ],
+          "imdb_id": "tt12042730",
+          "wikidata_id": "Q107105860",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt12042730",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Wild Horse Nine",
+          "original_name": "Wild Horse Nine",
+          "year": 2026,
+          "director": [
+            "Martin McDonagh"
+          ],
+          "imdb_id": "tt15799564",
+          "wikidata_id": "Q133341572",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-musical-or-comedy",
+              "label": "Best Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-screenplay",
+              "label": "Best Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15799564",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Coyote vs. Acme",
+          "original_name": "Coyote vs. Acme",
+          "year": 2026,
+          "director": [
+            "Dave Green"
+          ],
+          "imdb_id": "tt1756855",
+          "wikidata_id": "Q106392679",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt1756855",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Le Corset",
+          "original_name": "Le corset",
+          "year": 2026,
+          "director": [
+            "Louis Clichy"
+          ],
+          "imdb_id": "tt36639956",
+          "wikidata_id": "Q139623089",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36639956",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ray Gunn",
+          "original_name": "Ray Gunn",
+          "year": 2026,
+          "director": [
+            "Brad Bird"
+          ],
+          "imdb_id": "tt18270542",
+          "wikidata_id": "Q126722991",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt18270542",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tangles",
+          "original_name": "Tangles",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt22183852",
+          "wikidata_id": "Q139595112",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt22183852",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Toy Story 5",
+          "original_name": "Toy Story 5",
+          "year": 2026,
+          "director": [
+            "Andrew Stanton"
+          ],
+          "imdb_id": "tt29355505",
+          "wikidata_id": "Q113641997",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            },
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt29355505",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "O Bosque Selvagem",
+          "original_name": "Wildwood",
+          "year": 2026,
+          "director": [
+            "Travis Knight"
+          ],
+          "imdb_id": "tt2056785",
+          "wikidata_id": "Q123058740",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-animated",
+              "label": "Best Motion Picture – Animated",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt2056785",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Terra do Meu Pai",
+          "original_name": "Fatherland",
+          "year": 2026,
+          "director": [
+            "Paweł Pawlikowski"
+          ],
+          "imdb_id": "tt37304295",
+          "wikidata_id": "Q135825188",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37304295",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Minotauro",
+          "original_name": "Minotaur",
+          "year": 2026,
+          "director": [
+            "Andrey Zvyagintsev"
+          ],
+          "imdb_id": "tt37118301",
+          "wikidata_id": "Q137612975",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-motion-picture-non-english-language",
+              "label": "Best Motion Picture – Non-English Language",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37118301",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Behemoth!",
+          "original_name": "Behemoth!",
+          "year": 2026,
+          "director": [
+            "Tony Gilroy"
+          ],
+          "imdb_id": "tt36415529",
+          "wikidata_id": "Q136706560",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36415529",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Primetime (filme)",
+          "original_name": "Primetime",
+          "year": 2026,
+          "director": [
+            "Lance Oppenheim"
+          ],
+          "imdb_id": "tt34206385",
+          "wikidata_id": "Q133273688",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34206385",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Elsinore (filme)",
+          "original_name": "Elsinore",
+          "year": 2026,
+          "director": [
+            "Simon Stone"
+          ],
+          "imdb_id": "tt37363222",
+          "wikidata_id": "Q137722359",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37363222",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Only Living Pickpocket In New York",
+          "original_name": "The Only Living Pickpocket in New York",
+          "year": 2026,
+          "director": [
+            "Noah Segan"
+          ],
+          "imdb_id": "tt36482679",
+          "wikidata_id": "Q134114136",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-drama",
+              "label": "Best Male Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36482679",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Dia D",
+          "original_name": "Disclosure Day",
+          "year": 2026,
+          "director": [
+            "Steven Spielberg"
+          ],
+          "imdb_id": "tt15047880",
+          "wikidata_id": "Q126683577",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15047880",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rose",
+          "original_name": "Rose",
+          "year": 2026,
+          "director": [
+            "Markus Schleinzer"
+          ],
+          "imdb_id": "tt25399154",
+          "wikidata_id": "Q136458718",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt25399154",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Gentle Monster",
+          "original_name": "Gentle Monster",
+          "year": 2026,
+          "director": [
+            "Marie Kreutzer"
+          ],
+          "imdb_id": "tt37020296",
+          "wikidata_id": "Q136335212",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-drama",
+              "label": "Best Female Actor in a Motion Picture – Drama",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37020296",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Artificial (filme)",
+          "original_name": "Artificial",
+          "year": 2026,
+          "director": [
+            "Luca Guadagnino"
+          ],
+          "imdb_id": "tt37171180",
+          "wikidata_id": "Q135267913",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-male-actor-in-a-motion-picture",
+              "label": "Best Supporting Male Actor in a Motion Picture",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37171180",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Digger",
+          "original_name": "Digger",
+          "year": 2026,
+          "director": [
+            "Alejandro González Iñárritu"
+          ],
+          "imdb_id": "tt31450459",
+          "wikidata_id": "Q129677718",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-male-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Male Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt31450459",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Wicker",
+          "original_name": "Wicker",
+          "year": 2026,
+          "director": [
+            "Eleanor Wilson",
+            "Alex Huston Fischer"
+          ],
+          "imdb_id": "tt29611136",
+          "wikidata_id": "Q136428321",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt29611136",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Acampamento Miasma: Adolescência, sexo e morte",
+          "original_name": "Teenage Sex and Death at Camp Miasma",
+          "year": 2026,
+          "director": [
+            "Jane Schoenbrun"
+          ],
+          "imdb_id": "tt35298123",
+          "wikidata_id": "Q134434223",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35298123",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Drama",
+          "original_name": "The Drama",
+          "year": 2026,
+          "director": [
+            "Kristoffer Borgli"
+          ],
+          "imdb_id": "tt33071426",
+          "wikidata_id": "Q130590402",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-female-actor-in-a-motion-picture-musical-or-comedy",
+              "label": "Best Female Actor in a Motion Picture – Musical or Comedy",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33071426",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tender Loving Care",
+          "original_name": "Tender Loving Care",
+          "year": 2026,
+          "director": [
+            "Mike Leigh"
+          ],
+          "imdb_id": "tt35638092",
+          "wikidata_id": "Q140570558",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-female-actor-in-a-motion-picture",
+              "label": "Best Supporting Female Actor in a Motion Picture",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35638092",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Duna: Parte Três",
+          "original_name": "Dune: Part Three",
+          "year": 2026,
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "imdb_id": "tt31378509",
+          "wikidata_id": "Q124714245",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt31378509",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Backrooms: Um Não-Lugar",
+          "original_name": "Backrooms",
+          "year": 2026,
+          "director": [
+            "Kane Parsons"
+          ],
+          "imdb_id": "tt26657236",
+          "wikidata_id": "Q125131076",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt26657236",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Godzilla Minus Zero",
+          "original_name": "Godzilla Minus Zero",
+          "year": 2026,
+          "director": [
+            "Takashi Yamazaki"
+          ],
+          "imdb_id": "tt34384661",
+          "wikidata_id": "Q136700760",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34384661",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Michael",
+          "original_name": "Michael",
+          "year": 2026,
+          "director": [
+            "Antoine Fuqua"
+          ],
+          "imdb_id": "tt11378946",
+          "wikidata_id": "Q116677364",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt11378946",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Homem-Aranha: Um Novo Dia",
+          "original_name": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "director": [
+            "Destin Daniel Cretton"
+          ],
+          "imdb_id": "tt22084616",
+          "wikidata_id": "Q113244935",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt22084616",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tudo Pode Ser Visto",
+          "original_name": "You Can See Everything",
+          "year": 2026,
+          "director": [
+            "Nathan Fielder",
+            "Lance Oppenheim"
+          ],
+          "imdb_id": "tt45368240",
+          "wikidata_id": "Q141336617",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "cinematic-and-box-office-achievement",
+              "label": "Cinematic and Box Office Achievement",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt45368240",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "83rd Golden Globes",

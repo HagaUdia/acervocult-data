@@ -2,8 +2,1592 @@
   "id": "goya",
   "label": "Goya (Espanha)",
   "kind": "award",
-  "updated_at": "2026-11-16T10:52:36.918Z",
+  "updated_at": "2027-01-01T07:00:11.461Z",
   "editions": [
+    {
+      "year": 2027,
+      "edition": "41st Goya Awards",
+      "source_url": "https://en.wikipedia.org/wiki/41st_Goya_Awards",
+      "first_seen": "2027-01-01T07:00:11.461Z",
+      "films": [
+        {
+          "name": "5 More Minutes",
+          "original_name": "5 minutos más",
+          "year": 2026,
+          "director": [
+            "Javier Ruiz Caldera"
+          ],
+          "imdb_id": "tt38632412",
+          "wikidata_id": "Q136484794",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-film",
+              "label": "Best Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-special-effects",
+              "label": "Best Special Effects",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38632412",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La Bola Negra",
+          "original_name": "La bola negra",
+          "year": 2026,
+          "director": [
+            "Javier Calvo",
+            "Javier Ambrossi"
+          ],
+          "imdb_id": "tt35511966",
+          "wikidata_id": "Q134548431",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-film",
+              "label": "Best Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actor",
+              "label": "Best New Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actress",
+              "label": "Best New Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-art-direction",
+              "label": "Best Art Direction",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-supervision",
+              "label": "Best Production Supervision",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-special-effects",
+              "label": "Best Special Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-makeup-and-hairstyles",
+              "label": "Best Makeup and Hairstyles",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35511966",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "El ser querido",
+          "original_name": "El ser querido",
+          "year": 2026,
+          "director": [
+            "Rodrigo Sorogoyen"
+          ],
+          "imdb_id": "tt33451014",
+          "wikidata_id": "Q132240260",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-film",
+              "label": "Best Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            },
+            {
+              "id": "best-art-direction",
+              "label": "Best Art Direction",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-supervision",
+              "label": "Best Production Supervision",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-special-effects",
+              "label": "Best Special Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-makeup-and-hairstyles",
+              "label": "Best Makeup and Hairstyles",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33451014",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Editor",
+          "original_name": "El Director",
+          "year": 2026,
+          "director": [
+            "Dani de la Orden"
+          ],
+          "imdb_id": "tt38454494",
+          "wikidata_id": "Q138940004",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-film",
+              "label": "Best Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38454494",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Three Goodbyes",
+          "original_name": "Tre ciotole",
+          "year": 2025,
+          "director": [
+            "Isabel Coixet"
+          ],
+          "imdb_id": "tt35705184",
+          "wikidata_id": "Q135436958",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-film",
+              "label": "Best Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35705184",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Amarga Navidad",
+          "original_name": "Amarga Navidad",
+          "year": 2026,
+          "director": [
+            "Pedro Almodóvar"
+          ],
+          "imdb_id": "tt28088049",
+          "wikidata_id": "Q134839394",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-director",
+              "label": "Best Director",
+              "result": "nominee"
+            },
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-art-direction",
+              "label": "Best Art Direction",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-supervision",
+              "label": "Best Production Supervision",
+              "result": "nominee"
+            },
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt28088049",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Balandrau, Where the Fierce Wind Blew",
+          "original_name": "Balandrau, vent salvatge",
+          "year": 2026,
+          "director": [
+            "Fernando Trullols Santiago"
+          ],
+          "imdb_id": "tt35933404",
+          "wikidata_id": "Q138413141",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-special-effects",
+              "label": "Best Special Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35933404",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Bad Father",
+          "original_name": "El mal padre",
+          "year": 2026,
+          "director": [
+            "Roberto Bueso"
+          ],
+          "imdb_id": "tt43662678",
+          "wikidata_id": "Q140694626",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actress",
+              "label": "Best New Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt43662678",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Light",
+          "original_name": "La Luz",
+          "year": 2026,
+          "director": [
+            "Fernando Franco"
+          ],
+          "imdb_id": "tt37676226",
+          "wikidata_id": "Q139582362",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actor",
+              "label": "Best Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37676226",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Calle Málaga",
+          "original_name": "Calle Málaga",
+          "year": 2025,
+          "director": [
+            "Maryam Touzani"
+          ],
+          "imdb_id": "tt32429174",
+          "wikidata_id": "Q135438796",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt32429174",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "This Solitude",
+          "original_name": "Esta soledad",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38349235",
+          "wikidata_id": "Q141015675",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-director",
+              "label": "Best New Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38349235",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Alive",
+          "original_name": "Viva",
+          "year": 2026,
+          "director": [
+            "Aina Clotet"
+          ],
+          "imdb_id": "tt36822560",
+          "wikidata_id": "Q139285779",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-actress",
+              "label": "Best Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actor",
+              "label": "Best New Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-director",
+              "label": "Best New Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36822560",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Better Class",
+          "original_name": "Altas capacidades",
+          "year": 2026,
+          "director": [
+            "Víctor García León"
+          ],
+          "imdb_id": "tt26931994",
+          "wikidata_id": "Q137907148",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actor",
+              "label": "Best Supporting Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt26931994",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pray for Us",
+          "original_name": "Ruega por nosotras",
+          "year": 2026,
+          "director": [
+            "Daniel Monzón"
+          ],
+          "imdb_id": "tt37729109",
+          "wikidata_id": "Q135509074",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actress",
+              "label": "Best New Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-makeup-and-hairstyles",
+              "label": "Best Makeup and Hairstyles",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37729109",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "I Won't Die for Love",
+          "original_name": "Yo no moriré de amor",
+          "year": 2026,
+          "director": [
+            "Marta Matute"
+          ],
+          "imdb_id": "tt29299092",
+          "wikidata_id": "Q137686274",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-supporting-actress",
+              "label": "Best Supporting Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actor",
+              "label": "Best New Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-actress",
+              "label": "Best New Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-screenplay",
+              "label": "Best Original Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-director",
+              "label": "Best New Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt29299092",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Iván & Hadoum",
+          "original_name": "Iván & Hadoum",
+          "year": 2026,
+          "director": [
+            "Ian de la Rosa"
+          ],
+          "imdb_id": "tt27219371",
+          "wikidata_id": "Q137441671",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-new-actor",
+              "label": "Best New Actor",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-director",
+              "label": "Best New Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt27219371",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Corredora",
+          "original_name": "Corredora",
+          "year": 2026,
+          "director": [
+            "Laura Garcia Alonso"
+          ],
+          "imdb_id": "tt36665220",
+          "wikidata_id": "Q138414144",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-new-actress",
+              "label": "Best New Actress",
+              "result": "nominee"
+            },
+            {
+              "id": "best-new-director",
+              "label": "Best New Director",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36665220",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Aida, the Movie",
+          "original_name": "Aída y vuelta",
+          "year": 2026,
+          "director": [
+            "Paco León"
+          ],
+          "imdb_id": "tt33797166",
+          "wikidata_id": "Q131705756",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-adapted-screenplay",
+              "label": "Best Adapted Screenplay",
+              "result": "nominee"
+            },
+            {
+              "id": "best-editing",
+              "label": "Best Editing",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33797166",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Under the Same Sun",
+          "original_name": "Bajo el mismo sol",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt22104178",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-ibero-american-film",
+              "label": "Best Ibero-American Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt22104178",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Red Hangar",
+          "original_name": "Hangar Rojo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37664358",
+          "wikidata_id": "Q138431022",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-ibero-american-film",
+              "label": "Best Ibero-American Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37664358",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Virgin of Quarry Lake",
+          "original_name": "La Virgen de la Tosquera",
+          "year": 2025,
+          "director": [
+            "Laura Casabé"
+          ],
+          "imdb_id": "tt15460036",
+          "wikidata_id": "Q131428552",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-ibero-american-film",
+              "label": "Best Ibero-American Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt15460036",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Flies",
+          "original_name": "Moscas",
+          "year": 2026,
+          "director": [
+            "Fernando Eimbcke"
+          ],
+          "imdb_id": "tt35854741",
+          "wikidata_id": "Q137829298",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-ibero-american-film",
+              "label": "Best Ibero-American Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35854741",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Narciso",
+          "original_name": "Narciso",
+          "year": 2026,
+          "director": [
+            "Marcelo Martinessi"
+          ],
+          "imdb_id": "tt13129406",
+          "wikidata_id": "Q137782651",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-ibero-american-film",
+              "label": "Best Ibero-American Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt13129406",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Coward",
+          "original_name": "Coward",
+          "year": 2026,
+          "director": [
+            "Lukas Dhont"
+          ],
+          "imdb_id": "tt39328391",
+          "wikidata_id": "Q138793955",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-european-film",
+              "label": "Best European Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt39328391",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Terra do Meu Pai",
+          "original_name": "Fatherland",
+          "year": 2026,
+          "director": [
+            "Paweł Pawlikowski"
+          ],
+          "imdb_id": "tt37304295",
+          "wikidata_id": "Q135825188",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-european-film",
+              "label": "Best European Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37304295",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Fjord",
+          "original_name": "Fjord",
+          "year": 2026,
+          "director": [
+            "Cristian Mungiu"
+          ],
+          "imdb_id": "tt35410859",
+          "wikidata_id": "Q137652478",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-european-film",
+              "label": "Best European Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35410859",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Hamnet",
+          "original_name": "Hamnet",
+          "year": 2025,
+          "director": [
+            "Chloé Zhao"
+          ],
+          "imdb_id": "tt14905854",
+          "wikidata_id": "Q122741016",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-european-film",
+              "label": "Best European Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt14905854",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Rose",
+          "original_name": "Rose",
+          "year": 2026,
+          "director": [
+            "Markus Schleinzer"
+          ],
+          "imdb_id": "tt25399154",
+          "wikidata_id": "Q136458718",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-european-film",
+              "label": "Best European Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt25399154",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Evolution",
+          "original_name": "Evolution",
+          "year": 2026,
+          "director": [
+            "Julio Soto Gurpide"
+          ],
+          "imdb_id": "tt6150344",
+          "wikidata_id": "Q142544887",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-film",
+              "label": "Best Animated Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt6150344",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Jasmine & Jambo",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38991864",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-film",
+              "label": "Best Animated Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38991864",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Violinist",
+          "original_name": "The Violinist",
+          "year": 2026,
+          "director": [
+            "Raul Garcia"
+          ],
+          "imdb_id": "tt30388264",
+          "wikidata_id": "Q140319866",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-film",
+              "label": "Best Animated Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt30388264",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Tad and the Magic Lamp",
+          "original_name": "Tadeo Jones y la lámpara maravillosa",
+          "year": 2026,
+          "director": [
+            "Enrique Gato"
+          ],
+          "imdb_id": "tt36164852",
+          "wikidata_id": "Q140770794",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-film",
+              "label": "Best Animated Film",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36164852",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Winnipeg, the Seed of Hope",
+          "original_name": "Winnipeg, el barco de la esperanza",
+          "year": 2026,
+          "director": [
+            "Elio Quiroga",
+            "Beñat Beitia"
+          ],
+          "imdb_id": "tt12097608",
+          "wikidata_id": "Q140011542",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-animated-film",
+              "label": "Best Animated Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt12097608",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Devil Within",
+          "original_name": "Caminando con el diablo",
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36589709",
+          "wikidata_id": "Q138029676",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36589709",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Harvester",
+          "original_name": "Sacamantecas",
+          "year": 2026,
+          "director": [
+            "David Pérez Sañudo"
+          ],
+          "imdb_id": "tt33296229",
+          "wikidata_id": "Q133830798",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-cinematography",
+              "label": "Best Cinematography",
+              "result": "nominee"
+            },
+            {
+              "id": "best-art-direction",
+              "label": "Best Art Direction",
+              "result": "nominee"
+            },
+            {
+              "id": "best-production-supervision",
+              "label": "Best Production Supervision",
+              "result": "nominee"
+            },
+            {
+              "id": "best-special-effects",
+              "label": "Best Special Effects",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-makeup-and-hairstyles",
+              "label": "Best Makeup and Hairstyles",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt33296229",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Arriba tutto",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt37676022",
+          "wikidata_id": "Q141514484",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-art-direction",
+              "label": "Best Art Direction",
+              "result": "nominee"
+            },
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            },
+            {
+              "id": "best-makeup-and-hairstyles",
+              "label": "Best Makeup and Hairstyles",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37676022",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Operation Cronos",
+          "original_name": "Cronos",
+          "year": 2026,
+          "director": [
+            "Fernando González Molina"
+          ],
+          "imdb_id": "tt35223471",
+          "wikidata_id": "Q141301151",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-production-supervision",
+              "label": "Best Production Supervision",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt35223471",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "A Sucker's Born Every Minute",
+          "original_name": "Cada día nace un listo",
+          "year": 2026,
+          "director": [
+            "Arantxa Echevarría"
+          ],
+          "imdb_id": "tt36120484",
+          "wikidata_id": "Q137965082",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-sound",
+              "label": "Best Sound",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36120484",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Another League",
+          "original_name": "Pioneras: solo querían jugar",
+          "year": 2026,
+          "director": [
+            "Marta Díaz de Lope Díaz"
+          ],
+          "imdb_id": "tt36048393",
+          "wikidata_id": "Q137701336",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-costume-design",
+              "label": "Best Costume Design",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36048393",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "El pezón de Elena",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt14742812",
+          "wikidata_id": "Q142839336",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-original-score",
+              "label": "Best Original Score",
+              "result": "nominee"
+            },
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt14742812",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La vida es Verdi",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt39255230",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt39255230",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "All That We Never Were",
+          "original_name": "Todo lo que nunca fuimos",
+          "year": 2026,
+          "director": [
+            "Jorge Alonso"
+          ],
+          "imdb_id": "tt37284855",
+          "wikidata_id": "Q140089198",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-original-song",
+              "label": "Best Original Song",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37284855",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Cara de cona",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt36579641",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-fictional-short-film",
+              "label": "Best Fictional Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36579641",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "In Memoriam",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-fictional-short-film",
+              "label": "Best Fictional Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:in-memoriam",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Ser un hombre",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34387962",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-fictional-short-film",
+              "label": "Best Fictional Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34387962",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Talk Me",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36671959",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-fictional-short-film",
+              "label": "Best Fictional Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36671959",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Una vocal",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt34508590",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-fictional-short-film",
+              "label": "Best Fictional Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt34508590",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "El cuerpo de Cristo",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt38575422",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-animated-short-film",
+              "label": "Best Animated Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38575422",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "The Quinta's Ghost",
+          "original_name": "El fantasma de la Quinta",
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt36627243",
+          "wikidata_id": "Q137585439",
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-animated-short-film",
+              "label": "Best Animated Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt36627243",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pinchu es así",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt38973684",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-animated-short-film",
+              "label": "Best Animated Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38973684",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Pobre marciano",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt37807065",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-animated-short-film",
+              "label": "Best Animated Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37807065",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Porque hoy es sábado",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-animated-short-film",
+              "label": "Best Animated Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:porque-hoy-es-sabado",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Anguita. El hombre de los tres siglos",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43537976",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-documentary-film",
+              "label": "Best Documentary Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt43537976",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Carlos Saura. Ese niño de la fotografía",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt40612301",
+          "wikidata_id": null,
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-documentary-film",
+              "label": "Best Documentary Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt40612301",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Good Valley Stories",
+          "original_name": "Historias del buen valle",
+          "year": 2025,
+          "director": [
+            "José Luis Guerín"
+          ],
+          "imdb_id": "tt37676219",
+          "wikidata_id": "Q136385981",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-documentary-film",
+              "label": "Best Documentary Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37676219",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Flamenco Sketches",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [
+            "Isaki Lacuesta",
+            "Tono Folguera"
+          ],
+          "imdb_id": null,
+          "wikidata_id": "Q142538443",
+          "type": null,
+          "categories": [
+            {
+              "id": "best-documentary-film",
+              "label": "Best Documentary Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "wd:Q142538443",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "La Pietà",
+          "original_name": "La Pietà",
+          "year": 2026,
+          "director": [
+            "Pepe Andreu",
+            "Rafa Molés"
+          ],
+          "imdb_id": "tt40150394",
+          "wikidata_id": "Q139784875",
+          "type": "movie",
+          "categories": [
+            {
+              "id": "best-documentary-film",
+              "label": "Best Documentary Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt40150394",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Abril, hoy no es invierno",
+          "original_name": "Abril, hoy no es invierno",
+          "year": 2025,
+          "director": [
+            "Mabel Lozano"
+          ],
+          "imdb_id": "tt38207399",
+          "wikidata_id": "Q142277002",
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-documentary-short-film",
+              "label": "Best Documentary Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt38207399",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Crónica del cansancio",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-documentary-short-film",
+              "label": "Best Documentary Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:cronica-del-cansancio",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Deprisa deprisa",
+          "original_name": null,
+          "year": 2026,
+          "director": [],
+          "imdb_id": "tt43437675",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-documentary-short-film",
+              "label": "Best Documentary Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt43437675",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "Geratzen den hori",
+          "original_name": null,
+          "year": 2025,
+          "director": [],
+          "imdb_id": "tt37647060",
+          "wikidata_id": null,
+          "type": "short",
+          "categories": [
+            {
+              "id": "best-documentary-short-film",
+              "label": "Best Documentary Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "tt37647060",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        },
+        {
+          "name": "No als poalets",
+          "original_name": null,
+          "year": null,
+          "director": [],
+          "people": [],
+          "imdb_id": null,
+          "wikidata_id": null,
+          "type": null,
+          "categories": [
+            {
+              "id": "best-documentary-short-film",
+              "label": "Best Documentary Short Film",
+              "result": "nominee"
+            }
+          ],
+          "key": "t:no-als-poalets",
+          "first_seen": "2027-01-01T07:00:11.461Z"
+        }
+      ]
+    },
     {
       "year": 2026,
       "edition": "40th Goya Awards",
